@@ -1,0 +1,28 @@
+{
+ "name": "Незер и Сумеречный лес",
+ "icon": "minecraft:blaze_rod",
+ "category": "patchouli:stage3",
+ "sortnum": 7,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:blaze_rod",
+   "text": "Незер: портал из обсидиана. Огненные стержни нужны и техникам (горелки), и магам (зелья).",
+   "link_recipe": false,
+   "title": "Незер"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "twilightforest:twilight_portal_miniature_structure",
+   "text": "Сумеречный лес: вырой яму 2×2 с водой, окружи цветами и брось алмаз — откроется портал.",
+   "link_recipe": false,
+   "title": "Сумеречный лес"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "В Сумеречном лесу боссы идут по порядку: $(gold)Нага → Лич → Гидра$()… Пока босс не побеждён, следующие земли закрыты.$(br2)Ходите группой!",
+   "title": "Порядок боссов"
+  }
+ ]
+}

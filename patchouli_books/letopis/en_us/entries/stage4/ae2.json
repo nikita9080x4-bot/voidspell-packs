@@ -1,0 +1,23 @@
+{
+ "name": "AE2 и PneumaticCraft",
+ "icon": "ae2:controller",
+ "category": "patchouli:stage4",
+ "sortnum": 2,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "ae2:controller",
+   "text": "Applied Energistics 2 — цифровое хранилище: кварц → процессоры → контроллер ME → диски.",
+   "link_recipe": false,
+   "title": "AE2"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "pneumaticcraft:air_compressor",
+   "text": "PneumaticCraft — сжатый воздух: компрессоры, трубы давления, дроны и сборочные линии.",
+   "link_recipe": false,
+   "title": "Пневматика"
+  }
+ ]
+}

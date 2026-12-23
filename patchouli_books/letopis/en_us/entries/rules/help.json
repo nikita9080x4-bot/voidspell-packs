@@ -1,0 +1,14 @@
+{
+ "name": "Если что-то не так",
+ "icon": "minecraft:redstone_torch",
+ "category": "patchouli:rules",
+ "sortnum": 5,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(gold)«Mismatched mod list»$() — не та сборка: обнови моды из лаунчера$(li)$(gold)лагает$() — уменьши дальность прорисовки$(li)$(gold)нет звука/голоса$() — $(key)[V]$() → выбери микрофон$(li)$(gold)пропал предмет$() — проверь могилу",
+   "title": "Частые проблемы"
+  }
+ ]
+}

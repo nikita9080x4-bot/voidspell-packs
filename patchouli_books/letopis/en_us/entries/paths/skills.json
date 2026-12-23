@@ -1,0 +1,21 @@
+{
+ "name": "Навыки",
+ "icon": "minecraft:experience_bottle",
+ "category": "patchouli:paths",
+ "sortnum": 5,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:experience_bottle",
+   "text": "Дерево навыков — клавиша $(key)[K]$(). Очки приходят с опытом и победами в бою. Навыки общие для обоих путей.",
+   "link_recipe": false,
+   "title": "Навыки"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Клавиша $(key)[O]$() показывает твою Предысторию, Путь и Призвание со всеми бонусами.$(br2)Выбора расы на сервере нет — вместо неё призвания.",
+   "title": "Твой облик"
+  }
+ ]
+}

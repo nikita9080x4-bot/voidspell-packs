@@ -1,0 +1,26 @@
+{
+ "name": "Монеты и торговля",
+ "icon": "lightmanscurrency:coin_gold",
+ "category": "patchouli:stage1",
+ "sortnum": 5,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "lightmanscurrency:coin_gold",
+   "text": "Монеты Lightman's Currency: медь → железо → золото → изумруд → алмаз → незерит. Деньги за квесты и торговлю.",
+   "link_recipe": false,
+   "title": "Монеты"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "lightmanscurrency:wallet/wallet_copper",
+   "text": "Кошелёк сам собирает монеты. Открыть — $(key)[V]$() с надетым кошельком."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(gold)Торговый автомат$() — своя лавка, которая торгует, пока тебя нет. $(gold)Банкомат$() меняет и хранит деньги.$(br2)Магам нужны сталь и механизмы, техникам — самоцветы, мана и зелья. Торгуйте!",
+   "title": "Своя лавка"
+  }
+ ]
+}

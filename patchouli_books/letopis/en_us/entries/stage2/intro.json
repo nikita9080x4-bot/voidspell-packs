@@ -1,0 +1,24 @@
+{
+ "name": "О ранней эпохе",
+ "icon": "minecraft:iron_ingot",
+ "category": "patchouli:stage2",
+ "sortnum": 0,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:image",
+   "images": [
+    "tvm:textures/gui/guide/stage2.png"
+   ],
+   "title": "II. Ранняя эпоха",
+   "border": true,
+   "text": "$(o)Великое западное озеро$()"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(8)$(o)Рыбаки говорят: в безлунные ночи Великое озеро отражает не небо, а чёрную трещину.$()$(br2)$(tech)Техник:$() вращение Create, андезитовый сплав, пресс и смеситель, латунь.$(br2)$(mage)Маг:$() самоцветы источника, первая книга заклинаний, цветы и мана Botania.$(br2)$(c:/quests)$(gold)➤ Открыть книгу квестов$(/c)$()",
+   "title": "Цели этапа"
+  }
+ ],
+ "priority": true
+}

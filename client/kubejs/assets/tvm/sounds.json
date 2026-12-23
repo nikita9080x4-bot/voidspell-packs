@@ -1,0 +1,83 @@
+{
+ "intro.l01": {
+  "sounds": [
+   {
+    "name": "tvm:intro/l01",
+    "stream": true,
+    "attenuation_distance": 512
+   }
+  ]
+ },
+ "intro.l02": {
+  "sounds": [
+   {
+    "name": "tvm:intro/l02",
+    "stream": true,
+    "attenuation_distance": 512
+   }
+  ]
+ },
+ "intro.l03": {
+  "sounds": [
+   {
+    "name": "tvm:intro/l03",
+    "stream": true,
+    "attenuation_distance": 512
+   }
+  ]
+ },
+ "intro.l04": {
+  "sounds": [
+   {
+    "name": "tvm:intro/l04",
+    "stream": true,
+    "attenuation_distance": 512
+   }
+  ]
+ },
+ "intro.l05": {
+  "sounds": [
+   {
+    "name": "tvm:intro/l05",
+    "stream": true,
+    "attenuation_distance": 512
+   }
+  ]
+ },
+ "intro.l06": {
+  "sounds": [
+   {
+    "name": "tvm:intro/l06",
+    "stream": true,
+    "attenuation_distance": 512
+   }
+  ]
+ },
+ "intro.l07": {
+  "sounds": [
+   {
+    "name": "tvm:intro/l07",
+    "stream": true,
+    "attenuation_distance": 512
+   }
+  ]
+ },
+ "intro.l08": {
+  "sounds": [
+   {
+    "name": "tvm:intro/l08",
+    "stream": true,
+    "attenuation_distance": 512
+   }
+  ]
+ },
+ "intro.l09": {
+  "sounds": [
+   {
+    "name": "tvm:intro/l09",
+    "stream": true,
+    "attenuation_distance": 512
+   }
+  ]
+ }
+}

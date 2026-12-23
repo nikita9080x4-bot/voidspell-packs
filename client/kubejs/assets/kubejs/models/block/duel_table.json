@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "kubejs:block/duel_table_top",
+    "north": "kubejs:block/duel_table_side",
+    "south": "kubejs:block/duel_table_side",
+    "east": "kubejs:block/duel_table_side",
+    "west": "kubejs:block/duel_table_side",
+    "up": "kubejs:block/duel_table_top",
+    "down": "kubejs:block/duel_table_side"
+  }
+}

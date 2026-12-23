@@ -1,0 +1,75 @@
+{
+ "name": "Союз путей",
+ "icon": "kubejs:harmony_charm",
+ "category": "patchouli:horizons",
+ "sortnum": 5,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Сильные предметы требуют $(tech)Хроно-конденсатор$() (его делают Техники) и $(mage)Эфирный катализатор$() (его делают Маги).$(br2)Торгуйте и объединяйтесь!",
+   "title": "Перекрёстный крафт"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "kubejs:chrono_capacitor",
+   "text": "Латунь, сплав Mekanism, электроника IE, точный механизм.",
+   "title": "Техникам"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "kubejs:aether_catalyst",
+   "text": "Самоцветы, жемчуг маны, эссенция, плита крови, амброзий.",
+   "title": "Магам"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "kubejs:harmony_charm",
+   "text": "Curios или вторая рука: удача, спешка, сопротивление.",
+   "title": "Оберег"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "kubejs:unity_elixir",
+   "text": "Сила, спешка, сопротивление на 5 минут.",
+   "title": "Эликсир"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "kubejs:capsule_compass",
+   "text": "Стрелка к событию.",
+   "title": "Компас"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "kubejs:capsule_beacon",
+   "text": "Капсула упадёт неподалёку.",
+   "title": "Маяк Капсулы"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "kubejs:anomaly_catalyst",
+   "text": "Аномалия рядом с тобой.",
+   "title": "Катализатор"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "kubejs:boss_lure",
+   "text": "Охота на Босса для всех.",
+   "title": "Приманка"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "kubejs:deep_lantern",
+   "text": "Свет во Тьме Глубин.",
+   "title": "Фонарь"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "kubejs:star_engine",
+   "recipe2": "kubejs:rocket_upgrade_t2",
+   "text": "Улучшение ракет.",
+   "title": "Звёздный двигатель"
+  }
+ ]
+}

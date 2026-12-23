@@ -1,0 +1,33 @@
+{
+ "name": "Рыбалка и таверна",
+ "icon": "aquaculture:iron_fishing_rod",
+ "category": "patchouli:horizons",
+ "sortnum": 8,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(gold)Aquaculture 2$(): удочки с крючками, леской и наживкой, десятки рыб, филейные ножи, сокровища и нептуний.$(br2)Трофейная рыба нужна для еженедельных контрактов.",
+   "title": "Рыбалка"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "aquaculture:neptunium_fishing_rod",
+   "text": "Лучшая удочка — из нептуния, редкого улова в океане.",
+   "link_recipe": false,
+   "title": "Нептуний"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(gold)Farmer's, Nether's и Ocean's Delight$(): плиты, котелки, блюда из хоглинов и морепродуктов.$(br2)$(gold)Brewin' and Chewin'$(): бочонок, пиво, медовуха, сыр и пицца. Еда нейтральна — готовят оба пути.",
+   "title": "Кухня"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "brewinandchewin:keg",
+   "text": "В бочонке бродят напитки и зреет сыр. Тепло ускоряет брожение.",
+   "link_recipe": false,
+   "title": "Бочонок"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+[*]
+background:          tvm:textures/gui/quests_bg.png; tile_size=64
+selected_chapter_highlight_1: #70D9A441
+selected_chapter_highlight_2: #30D9A441
+
+text_color:          #F2E6CC
+hover_text_color:    #FFD36B
+disabled_text_color: #8C8070
+
+widget_border:     #8A6A2E
+widget_background: #55140E08
+symbol_in:         #E8B84A
+symbol_out:        #8A6A2E
+
+context_menu:          hollow_rectangle:#B8913A; round_edges + #F0161009; padding=1
+quest_view_background: hollow_rectangle:#C9A24A; round_edges + #F2140E08; padding=1
+quest_view_border:     #C9A24A
+quest_view_title:      #FFD36B
+
+tasks_text_color:                   #8FC3FF
+rewards_text_color:                 #FFC04A
+quest_completed_color:              #D0E8B84A
+quest_started_color:                #C85FD3FF
+quest_not_started_color:            #A0F2E6CC
+quest_locked_color:                 #FF6E665C
+dependency_line_completed_color:    #E8B84A
+dependency_line_uncompleted_color:  #A08C7A5A
+dependency_line_requires_color:     #5FD3FF
+dependency_line_required_for_color: #FFD36B
+dependency_line_selected_speed:     1.0
+dependency_line_thickness:          0.2

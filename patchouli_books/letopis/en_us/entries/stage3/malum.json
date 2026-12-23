@@ -1,0 +1,29 @@
+{
+ "name": "Malum",
+ "icon": "malum:spirit_altar",
+ "category": "patchouli:stage3",
+ "sortnum": 5,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "malum:crude_scythe",
+   "text": "Убивай мобов косой — из них выпадают $(mage)духи$().",
+   "title": "Коса"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Духи бывают священные, тайные, гнилые, земные и другие. На $(gold)алтаре духов$() из них рождаются магические предметы: душевная сталь, освящённое золото, кольца и броня.",
+   "title": "Духи"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "malum:spirit_altar"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "malum:encyclopedia_arcana",
+   "text": "Полный справочник — «Encyclopedia Arcana»."
+  }
+ ]
+}

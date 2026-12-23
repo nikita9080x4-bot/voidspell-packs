@@ -1,0 +1,56 @@
+{
+ "name": "Призвания Мага",
+ "icon": "irons_spellbooks:gold_spell_book",
+ "category": "patchouli:paths",
+ "sortnum": 4,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "На середине пути квест $(gold)«Призвание»$() открывает второй выбор — подкласс. Выбор тоже навсегда.$(br2)Как его получить — в главе $(l:patchouli:stage5/calling)V. Призвание$(/l).",
+   "title": "Шесть призваний"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "irons_spellbooks:gold_spell_book",
+   "text": "$(li)+80 маны$(li)+15% к восстановлению маны$(li)+12% к силе заклинаний",
+   "link_recipe": false,
+   "title": "Арканист"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "botania:livingwood_log",
+   "text": "$(li)иммунитет к яду, даже к «Гневу Природы»$(li)+10% скорости$(li)+15% к магии природы",
+   "link_recipe": false,
+   "title": "Ботаник"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bloodmagic:sacrificialdagger",
+   "text": "$(li)удар лечит на ½ сердца$(li)+4 к здоровью$(li)+15% к магии крови",
+   "link_recipe": false,
+   "title": "Сангвиник"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:wither_skeleton_skull",
+   "text": "$(li)ночное зрение$(li)иммунитет к иссушению и тьме$(li)+15% к тёмной магии",
+   "link_recipe": false,
+   "title": "Оккультист"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "ars_nouveau:source_gem",
+   "text": "$(li)огонь, мороз и молния: −30% урона$(li)+15% к магии огня, льда и молнии",
+   "link_recipe": false,
+   "title": "Элементалист"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:shield",
+   "text": "$(li)+3 брони и +2 прочности брони$(li)урон от магии −25%",
+   "link_recipe": false,
+   "title": "Страж"
+  }
+ ]
+}

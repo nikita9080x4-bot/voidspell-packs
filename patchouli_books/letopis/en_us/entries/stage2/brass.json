@@ -1,0 +1,28 @@
+{
+ "name": "Create: латунь",
+ "icon": "create:brass_ingot",
+ "category": "patchouli:stage2",
+ "sortnum": 2,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "create:andesite_alloy",
+   "text": "Андезит + железный самородок. Основа ранних деталей Create.",
+   "link_recipe": false,
+   "title": "Андезитовый сплав"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(gold)пресс$() над чашей делает пластины$(li)$(gold)смеситель$() смешивает в чаше$(li)$(gold)цинк$() — в рудах на глубине$(li)$(gold)латунь$() = медь + цинк в чаше с нагревом от горелки ифрита",
+   "title": "Путь к латуни"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "create:precision_mechanism",
+   "text": "Точный механизм открывает механический крафтер, поезда и дирижабли. Он же нужен для Призвания.",
+   "link_recipe": false,
+   "title": "Точный механизм"
+  }
+ ]
+}

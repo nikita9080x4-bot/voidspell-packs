@@ -1,0 +1,21 @@
+{
+ "name": "Уют и отдых",
+ "icon": "comforts:sleeping_bag_white",
+ "category": "patchouli:stage1",
+ "sortnum": 4,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "comforts:sleeping_bag_white",
+   "text": "Спальник и гамак из Comforts позволяют поспать в походе, не меняя точку возрождения.",
+   "link_recipe": false,
+   "title": "Comforts"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(gold)Sit$(): ПКМ по ступеньке или плите — сесть$(li)$(gold)Carry On$(): Shift+ПКМ пустой рукой — унести сундук или моба$(li)$(gold)Piggyback$(): Shift+ПКМ по игроку — сесть на плечи$(li)мебель, шляпы, плюшевые игрушки, фотоаппарат",
+   "title": "Мелочи"
+  }
+ ]
+}

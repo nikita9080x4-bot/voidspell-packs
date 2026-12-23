@@ -1,0 +1,46 @@
+{
+ "name": "Как обрести Призвание",
+ "icon": "minecraft:totem_of_undying",
+ "category": "patchouli:stage5",
+ "sortnum": 0,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:image",
+   "images": [
+    "tvm:textures/gui/guide/stage5.png"
+   ],
+   "title": "V. Призвание",
+   "border": true,
+   "text": "$(o)Вишнёвая роща$()"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(tech)Техник$() выполняет квесты:$(li)Точный механизм (Create)$(li)Сталь (IE)$(li)Сплавы (Mekanism)$(br)После них откроется квест $(gold)«Призвание»$().",
+   "title": "Условия"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(mage)Маг$() выполняет квесты:$(li)Манасталь (Botania)$(li)Зачаровывающий аппарат (Ars)$(li)Сфера ученика (Blood)$(li)Кузня свитков (Iron's)$(br)После них откроется квест $(gold)«Призвание»$().",
+   "title": "Условия"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Забери награду квеста — в чате появятся кнопки призваний твоего пути (наведи курсор — увидишь бонусы). Выбор $(l)навсегда$(). Открыть снова — $(key)/tvmchoose_sub$().$(br2)У каждого призвания своя ветка квестов из двух ступеней.$(br2)$(c:/quests)$(gold)➤ Открыть книгу квестов$(/c)$()",
+   "title": "Выбор"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(8)$(o)В вишнёвой роще лепестки порой замирают в воздухе и падают не вниз, а в сторону гор — туда, где стоит купол.$()"
+  },
+  {
+   "type": "patchouli:relations",
+   "entries": [
+    "patchouli:paths/callings_tech",
+    "patchouli:paths/callings_mage"
+   ],
+   "title": "Все призвания"
+  }
+ ],
+ "priority": true
+}

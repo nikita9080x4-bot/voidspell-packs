@@ -1,0 +1,49 @@
+{
+ "name": "Бестиарий",
+ "icon": "minecraft:zombie_head",
+ "category": "patchouli:stage6",
+ "sortnum": 4,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Боссы дают редкую добычу и монеты в квестах «Бестиария». $(l)Ходите группой$() — они сильнее, чем в обычной игре.",
+   "title": "Боссы мира"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "twilightforest:naga_scale",
+   "text": "$(gold)Нага$(), $(gold)Лич$(), $(gold)Гидра$() — Сумеречный лес, строго по порядку.",
+   "link_recipe": false,
+   "title": "Сумеречный лес"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:iron_ingot",
+   "text": "$(gold)Железный Колосс$() — подземелья (одно под деревней!). $(gold)Морозная Пасть$() — снега. $(gold)Умвути$() — саванна.",
+   "link_recipe": false,
+   "title": "Mowzie's Mobs"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:obsidian",
+   "text": "$(gold)Ночной Лич$() — ледяные пустоши. $(gold)Обсидилит$() — Край. $(gold)Перчатка$() — Незер.",
+   "link_recipe": false,
+   "title": "Bosses of Mass Destruction"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:netherite_scrap",
+   "text": "$(gold)Игнис$() и $(gold)Незеритовое чудовище$() — Незер. $(gold)Страж Края$() — Край. $(gold)Левиафан$() — океан.",
+   "link_recipe": false,
+   "title": "Cataclysm"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:echo_shard",
+   "text": "$(gold)Иссушитель$(), $(gold)Эндер-дракон$() и $(gold)Хранитель$() глубокой тьмы — его лучше не будить.",
+   "link_recipe": false,
+   "title": "Ванильные"
+  }
+ ]
+}

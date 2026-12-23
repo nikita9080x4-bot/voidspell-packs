@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "kubejs:block/roulette_table_top",
+    "north": "kubejs:block/roulette_table_side",
+    "south": "kubejs:block/roulette_table_side",
+    "east": "kubejs:block/roulette_table_side",
+    "west": "kubejs:block/roulette_table_side",
+    "up": "kubejs:block/roulette_table_top",
+    "down": "kubejs:block/roulette_table_side"
+  }
+}

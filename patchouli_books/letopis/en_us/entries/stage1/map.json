@@ -1,0 +1,14 @@
+{
+ "name": "Карта и метки",
+ "icon": "minecraft:map",
+ "category": "patchouli:stage1",
+ "sortnum": 7,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(key)[M]$() — карта мира, $(key)[U]$() — список меток, $(key)[B]$() на карте — новая метка, $(key)[Y]$() — настройки миникарты.$(br2)Поставь метку на деревню у колокола — это общий дом.",
+   "title": "Карта Xaero"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "О средней эпохе",
+ "icon": "mekanism:ingot_osmium",
+ "category": "patchouli:stage4",
+ "sortnum": 0,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:image",
+   "images": [
+    "tvm:textures/gui/guide/stage4.png"
+   ],
+   "title": "IV. Средняя эпоха",
+   "border": true,
+   "text": "$(o)Купол над горами$()"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(8)$(o)Купол над горами не отбрасывает тени в полдень. Старики шепчут: он стоит не на горе, а над чем-то.$()$(br2)$(tech)Техник:$() осмий и Mekanism, удвоение руды, схемы, цифровое хранилище AE2.$(br2)$(mage)Маг:$() алтарь крови, сферы и ритуалы, тёмная магия Eidolon.$(br2)$(nat)Все:$() Край и элитры.$(br2)$(c:/quests)$(gold)➤ Открыть книгу квестов$(/c)$()",
+   "title": "Цели этапа"
+  }
+ ],
+ "priority": true
+}

@@ -1,0 +1,35 @@
+{
+ "name": "Что нового",
+ "icon": "minecraft:spyglass",
+ "category": "patchouli:horizons",
+ "sortnum": 0,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Мир стал шире: $(gold)Луна и планеты$(), парящий $(gold)Эфир$(), тёмная $(gold)Иная сторона$(), новые подземелья и Ледяное море.$(br2)Эти миры открыты $(l)обоим путям$().",
+   "title": "Горизонты"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(key)/events$() — события сервера$(li)$(key)/contracts$() — контракты$(li)$(key)/skills$() или $(key)K$() — навыки$(li)$(key)/titles$() — титулы$(li)$(key)/milestones$() — вехи сервера",
+   "title": "Команды"
+  },
+  {
+   "type": "patchouli:relations",
+   "entries": [
+    "patchouli:horizons/space",
+    "patchouli:horizons/skydeep",
+    "patchouli:horizons/events",
+    "patchouli:horizons/contracts",
+    "patchouli:horizons/crosspath",
+    "patchouli:horizons/skills",
+    "patchouli:horizons/titles",
+    "patchouli:horizons/tavern",
+    "patchouli:horizons/dungeons"
+   ],
+   "title": "Записи главы"
+  }
+ ],
+ "priority": true
+}

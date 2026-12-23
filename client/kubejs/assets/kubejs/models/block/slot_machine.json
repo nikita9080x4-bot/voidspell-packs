@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "kubejs:block/slot_machine_front",
+    "north": "kubejs:block/slot_machine_front",
+    "south": "kubejs:block/slot_machine_side",
+    "east": "kubejs:block/slot_machine_side",
+    "west": "kubejs:block/slot_machine_side",
+    "up": "kubejs:block/slot_machine_top",
+    "down": "kubejs:block/slot_machine_top"
+  }
+}

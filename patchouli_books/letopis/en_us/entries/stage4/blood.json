@@ -1,0 +1,25 @@
+{
+ "name": "Blood Magic",
+ "icon": "bloodmagic:altar",
+ "category": "patchouli:stage4",
+ "sortnum": 3,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bloodmagic:blood_altar",
+   "text": "Алтарь крови: ритуальный кинжал наполняет его твоей кровью.",
+   "title": "Алтарь"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)кровь → алтарь → $(mage)эссенция жизни$() в сети души$(li)$(gold)сферы крови$() хранят эссенцию: слабая → ученика → мага$(li)руны усиливают алтарь по уровням$(li)сигилы и ритуалы$(br2)$(warn)Следи за здоровьем при жертвоприношении!$()",
+   "title": "Сила крови"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bloodmagic:guide",
+   "text": "Полный справочник — «Sanguine Scientiem»."
+  }
+ ]
+}

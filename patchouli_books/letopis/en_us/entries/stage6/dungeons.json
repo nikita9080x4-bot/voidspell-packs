@@ -1,0 +1,14 @@
+{
+ "name": "Подземелья",
+ "icon": "minecraft:chest",
+ "category": "patchouli:stage6",
+ "sortnum": 5,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(gold)Dungeons Arise$() — огромные замки, башни и купальни (одна видна с юга от деревни)$(li)$(gold)YUNG's$() — улучшенные подземелья$(li)$(gold)Alex's Caves$() — пять особых пещерных биомов$(br2)Бери факелы, еду и друзей.",
+   "title": "Куда идти"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Occultism",
+ "icon": "occultism:chalk_white",
+ "category": "patchouli:stage3",
+ "sortnum": 4,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "occultism:datura_seeds",
+   "text": "Дурман растёт из семян с травы. Его ягоды открывают взгляд в иной мир.",
+   "link_recipe": false,
+   "title": "Occultism"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Ритуалы рисуются $(gold)мелом$() вокруг $(gold)золотой жертвенной чаши$(), ингредиенты кладутся в малые чаши. Духи-помощники копают, носят и охраняют.$(br2)Позже — хранилище духов: огромный склад в одном блоке.",
+   "title": "Ритуалы"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "occultism:crafting/dictionary_of_spirits",
+   "text": "Полный справочник — «Словарь духов»."
+  }
+ ]
+}

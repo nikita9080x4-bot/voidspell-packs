@@ -1,0 +1,25 @@
+{
+ "name": "Mekanism",
+ "icon": "mekanism:metallurgic_infuser",
+ "category": "patchouli:stage4",
+ "sortnum": 1,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "mekanism:metallurgic_infuser",
+   "text": "Металлургический инфузер — первая машина Mekanism: сталь, сплавы, основа схем.",
+   "title": "Инфузер"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(gold)осмий$() — новая руда в горах$(li)обогатительная камера $(l)удваивает$() руду, дальше — утроение и упятерение$(li)энергия: тепловые, солнечные, ветряные генераторы$(li)схемы: базовая → продвинутая → элитная → совершенная",
+   "title": "Заводы"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(warn)Отключены:$() Мека-инструмент и телепорты.$(br2)Джетпак и МекаКостюм — в главе $(l:patchouli:stage6/flight)Поздней эпохи$(/l).",
+   "title": "Важно"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Рюкзак",
+ "icon": "sophisticatedbackpacks:backpack",
+ "category": "patchouli:stage1",
+ "sortnum": 3,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "sophisticatedbackpacks:backpack",
+   "text": "Открывается клавишей $(key)[B]$(), даже надетый на спину."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Рюкзак улучшается до медного, железного, золотого, алмазного и незеритового.$(br2)В слоты ставятся модули: подбор, переплавка, сортировка, кормление, магнит.",
+   "title": "Улучшения"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Все клавиши",
+ "icon": "minecraft:oak_sign",
+ "category": "patchouli:rules",
+ "sortnum": 4,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(key)I$() Летопись · $(key)P$() квесты$(br)$(key)O$() путь · $(key)K$() навыки$(br)$(key)M$() карта · $(key)U$() метки$(br)$(key)B$() рюкзак · $(key)V$() голос$(br)$(key)C$() книга Ars · $(key)R$() колесо чар$(br)$(key)G$() аксессуары Curios$(br)$(key)W$() Ponder (Create)$(br)$(key)R / U$() в инвентаре — рецепты JEI",
+   "title": "Клавиши"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Многие клавиши заняты сразу несколькими модами. Если что-то не работает — $(gold)Настройки → Управление$(), конфликтующие клавиши подсвечены красным.",
+   "title": "Конфликты"
+  }
+ ]
+}

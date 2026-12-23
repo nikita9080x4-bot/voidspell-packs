@@ -1,0 +1,26 @@
+{
+ "name": "Путь Техники",
+ "icon": "create:cogwheel",
+ "category": "patchouli:paths",
+ "sortnum": 0,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "create:cogwheel",
+   "text": "$(o)Ты слышишь ритм шестерён и чувствуешь, как пар толкает поршни.$()$(br2)Сила техника — в расчёте, металле и движении.",
+   "link_recipe": false,
+   "title": "Путь Техники"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(tech)Открыто:$()$(li)Create и дополнения$(li)дирижабли: Valkyrien Skies, Eureka, Propulsion$(li)Immersive Engineering$(li)Mekanism$(li)PneumaticCraft и AE2$(li)огнестрел TaCZ, джетпаки, МекаКостюм$(br2)$(warn)Закрыто:$() заклинания, алтари, жезлы, мантии и амулеты магов."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Стартовый набор: гаечный ключ и очки инженера Create, молот инженера IE, андезитовый сплав, шестерни, валы и корпуса.$(br2)Первая глава квестов — $(tech)Create$(). Дальше: сталь IE, дирижабли, Mekanism.",
+   "title": "С чего начать"
+  }
+ ],
+ "priority": true
+}

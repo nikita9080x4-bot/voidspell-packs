@@ -1,0 +1,24 @@
+{
+ "name": "Команды",
+ "icon": "minecraft:command_block",
+ "category": "patchouli:rules",
+ "sortnum": 3,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(key)/register$(), $(key)/login$(), $(key)/changepassword$() — пароль$(li)$(key)/guide$() — открыть Летопись$(li)$(key)/quests$() — открыть квесты$(li)$(key)/ftbteams$() — команда для общих квестов",
+   "title": "Для игроков"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(key)/contracts$() — контракты$(li)$(key)/events$() — события$(li)$(key)/titles$() — титулы$(li)$(key)/milestones$() — вехи сервера$(li)$(key)/skills$() — навыки$(li)$(key)/tier$() — твой тир и прогресс",
+   "title": "Горизонты"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Администратор может:$(li)показать вступление заново$(li)сбросить пароль$(li)сменить путь или призвание$(li)$(key)/tvm tier <игрок> info|set 1-4|reset|bypass$() — тиры$(br2)Пиши ему в чат или голосом.",
+   "title": "Администратор"
+  }
+ ]
+}

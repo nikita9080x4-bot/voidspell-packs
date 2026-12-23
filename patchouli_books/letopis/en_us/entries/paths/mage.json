@@ -1,0 +1,26 @@
+{
+ "name": "Путь Магии",
+ "icon": "ars_nouveau:source_gem",
+ "category": "patchouli:paths",
+ "sortnum": 1,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "ars_nouveau:source_gem",
+   "text": "$(o)Ты слышишь шёпот духов и чувствуешь, как мана течёт сквозь мир.$()$(br2)Сила мага — в знании, ритуале и воле.",
+   "link_recipe": false,
+   "title": "Путь Магии"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(mage)Открыто:$()$(li)Ars Nouveau$(li)Botania$(li)Iron's Spells$(li)Blood Magic$(li)Malum$(li)Occultism и Eidolon$(li)драконы Dragon Mounts$(br2)$(warn)Закрыто:$() машины, механизмы, провода, инженерные инструменты и дирижабли."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Стартовый набор: книга заклинаний новичка, жезл из веточек, самоцветы источника и мистические цветы четырёх цветов.$(br2)Первые главы квестов — $(mage)Ars Nouveau$() и $(mage)Botania$().",
+   "title": "С чего начать"
+  }
+ ],
+ "priority": true
+}

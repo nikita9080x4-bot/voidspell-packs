@@ -1,0 +1,41 @@
+{
+ "pack": "VoidSpell",
+ "minecraft": "1.20.1",
+ "forge": "47.4.29",
+ "ref": "main",
+ "variants": [
+  {
+   "id": "lite",
+   "title": "Лёгкая",
+   "subtitle": "Слабый ПК · 4–8 ГБ ОЗУ · встроенная графика",
+   "notes": "Без большой карты мира, дальность 6, быстрая графика, без теней и облаков. Атмосферный звук включён.",
+   "ram_mb": 4096,
+   "min_ram_mb": 3072,
+   "mods": 144,
+   "size": 830923604,
+   "manifest": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/lite.json"
+  },
+  {
+   "id": "standard",
+   "title": "Стандарт",
+   "subtitle": "Средний ПК · 8–16 ГБ ОЗУ · любая видеокарта",
+   "notes": "Полная сборка, сбалансированные настройки, дальность 10, 3D-слои скинов.",
+   "ram_mb": 6144,
+   "min_ram_mb": 4096,
+   "mods": 151,
+   "size": 836676082,
+   "manifest": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/standard.json"
+  },
+  {
+   "id": "ultra",
+   "title": "Ультра",
+   "subtitle": "Мощный ПК · 16+ ГБ ОЗУ · дискретная видеокарта 6+ ГБ",
+   "notes": "Шейдеры Complementary Reimagined (Oculus), дальность 16, максимум эффектов.",
+   "ram_mb": 8192,
+   "min_ram_mb": 6144,
+   "mods": 152,
+   "size": 840095099,
+   "manifest": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/ultra.json"
+  }
+ ]
+}

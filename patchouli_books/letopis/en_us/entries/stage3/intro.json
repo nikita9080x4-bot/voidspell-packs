@@ -1,0 +1,24 @@
+{
+ "name": "О развитии пути",
+ "icon": "create:brass_ingot",
+ "category": "patchouli:stage3",
+ "sortnum": 0,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:image",
+   "images": [
+    "tvm:textures/gui/guide/stage3.png"
+   ],
+   "title": "III. Развитие пути",
+   "border": true,
+   "text": "$(o)Южные горы$()"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(8)$(o)В Южных горах старые шахты иногда гудят без ветра — будто снизу кто-то дышит.$()$(br2)$(tech)Техник:$() сталь Immersive Engineering, электричество, первые дирижабли.$(br2)$(mage)Маг:$() Iron's Spells, Occultism, Malum, Hex Casting.$(br2)$(nat)Все:$() Незер, огненные стержни, Сумеречный лес.$(br2)$(c:/quests)$(gold)➤ Открыть книгу квестов$(/c)$()",
+   "title": "Цели этапа"
+  }
+ ],
+ "priority": true
+}

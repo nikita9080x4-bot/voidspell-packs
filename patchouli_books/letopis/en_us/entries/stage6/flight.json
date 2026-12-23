@@ -1,0 +1,30 @@
+{
+ "name": "Джетпаки и МекаКостюм",
+ "icon": "mekanism:jetpack",
+ "category": "patchouli:stage6",
+ "sortnum": 2,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "ironjetpacks:basic_coil",
+   "text": "Iron Jetpacks: медь → железо → сталь, на энергии FE. $(key)[G]$() — включить, $(key)[H]$() — зависание.",
+   "link_recipe": false,
+   "title": "Джетпаки"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "create_jetpack:jetpack",
+   "text": "Реактивный ранец Create на сжатом воздухе.",
+   "link_recipe": false,
+   "title": "Ранец Create"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "mekanism:mekasuit_bodyarmor",
+   "text": "МекаКостюм с модулем гравитации — полёт и лучшая броня техника.",
+   "link_recipe": false,
+   "title": "МекаКостюм"
+  }
+ ]
+}

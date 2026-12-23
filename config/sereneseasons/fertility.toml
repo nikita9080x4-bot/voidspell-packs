@@ -1,0 +1,6 @@
+# VoidSpell: сезоны чисто атмосферные — фермы игроков не ломаются
+[general]
+	#Whether crops are affected by seasons.
+	seasonal_crops = false
+	#Whether to include tooltips on crops listing which seasons they're fertile in.
+	crop_tooltips = false

@@ -1,0 +1,23 @@
+{
+ "name": "Край",
+ "icon": "minecraft:ender_eye",
+ "category": "patchouli:stage4",
+ "sortnum": 5,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:ender_eye",
+   "text": "Око Края приведёт к крепости с порталом. В Краю — дракон, города и элитры.",
+   "link_recipe": false,
+   "title": "Край"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:nether_star",
+   "text": "Звезда Незера выпадает из Иссушителя. Она нужна для маяка и поздних крафтов — сохрани!",
+   "link_recipe": false,
+   "title": "Звезда Незера"
+  }
+ ]
+}

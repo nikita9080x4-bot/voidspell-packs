@@ -1,0 +1,24 @@
+{
+ "name": "О поздней эпохе",
+ "icon": "minecraft:netherite_ingot",
+ "category": "patchouli:stage6",
+ "sortnum": 0,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:image",
+   "images": [
+    "tvm:textures/gui/guide/stage6.png"
+   ],
+   "title": "VI. Поздняя эпоха",
+   "border": true,
+   "text": "$(o)Северные снежные пики$()"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(tech)Техник:$() огнестрел трёх тиров, джетпаки, МекаКостюм.$(br2)$(mage)Маг:$() драконьи яйца и полёты.$(br2)$(nat)Все:$() боссы мира и сокровища подземелий.$(br2)$(c:/quests)$(gold)➤ Открыть книгу квестов$(/c)$()",
+   "title": "Цели этапа"
+  }
+ ],
+ "priority": true
+}

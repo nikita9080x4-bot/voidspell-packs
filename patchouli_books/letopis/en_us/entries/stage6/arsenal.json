@@ -1,0 +1,20 @@
+{
+ "name": "Арсенал TaCZ",
+ "icon": "tacz:gun_smith_table",
+ "category": "patchouli:stage6",
+ "sortnum": 1,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "tacz:gun_smith_table",
+   "text": "Оружейный верстак: стволы, патроны и обвесы.",
+   "title": "Верстак"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Крафт: латунь Create → сталь IE → сплавы Mekanism.$(br)Носить: $(gold)II$() — пистолеты и старые винтовки, $(gold)III$() — автоматы и дробовики, $(gold)IV$() — M249, AWP, MK14.$(br2)ЛКМ — выстрел, ПКМ — прицел, $(key)[R]$() — перезарядка, $(key)[G]$() — режим огня, $(key)[H]$() — осмотр.",
+   "title": "Тиры"
+  }
+ ]
+}

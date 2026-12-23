@@ -1,0 +1,20 @@
+{
+ "name": "Дирижабли",
+ "icon": "vs_eureka:oak_ship_helm",
+ "category": "patchouli:stage3",
+ "sortnum": 2,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "vs_eureka:oak_ship_helm",
+   "text": "Поставь штурвал на постройку и нажми ПКМ — она станет кораблём с физикой.",
+   "title": "Штурвал"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(gold)шары$() поднимают корабль$(li)$(gold)двигатель$() на топливе толкает$(li)$(gold)якорь$() и балласт держат на месте$(li)Create Propulsion: пропеллеры от вращения, реактивные двигатели, горелки горячего воздуха$(br2)$(warn)Не делай корабли из чужих построек и не строй гигантов.$()",
+   "title": "Как летать"
+  }
+ ]
+}

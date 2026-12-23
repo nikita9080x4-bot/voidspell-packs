@@ -1,0 +1,19 @@
+{
+ "name": "Eidolon",
+ "icon": "eidolon:codex",
+ "category": "patchouli:stage4",
+ "sortnum": 4,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(mage)Eidolon$() — тёмная магия: алтари, молитвы божествам, некромантия и заклинания-песнопения.",
+   "title": "Eidolon"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "eidolon:codex",
+   "text": "Кодекс — справочник Eidolon."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "Вход и пароль",
+ "icon": "minecraft:tripwire_hook",
+ "category": "patchouli:rules",
+ "sortnum": 0,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(li)первый вход: $(key)/register <пароль>$() — от 4 символов$(li)потом каждый раз: $(key)/login <пароль>$()$(li)сменить: $(key)/changepassword <старый> <новый>$()$(br2)Пока не вошёл, нельзя двигаться и писать. Через 3 минуты — кик.",
+   "title": "Пароль"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Забыл пароль — напиши администратору, он сбросит его.$(br2)$(warn)Никому не сообщай пароль$(), даже друзьям.",
+   "title": "Если забыл"
+  }
+ ],
+ "priority": true
+}

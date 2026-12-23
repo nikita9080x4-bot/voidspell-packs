@@ -1,0 +1,28 @@
+{
+ "name": "Летопись Капсулы",
+ "landing_text": "$(o)«Магам и техникам нечего делить.»$()$(br2)Летопись ведёт тебя от Пробуждения до битвы с $(nat)Силой Природы$(). Выбери главу справа или найди нужное через поиск.$(br2)$(key)[I]$() — Летопись, $(key)[P]$() — квесты.",
+ "subtitle": "VoidSpell",
+ "book_texture": "tvm:textures/gui/letopis_book.png",
+ "filler_texture": "tvm:textures/gui/letopis_filler.png",
+ "model": "patchouli:book_brown",
+ "dont_generate_book": false,
+ "show_progress": false,
+ "show_toasts": false,
+ "pause_game": false,
+ "i18n": false,
+ "use_resource_pack": false,
+ "text_overflow_mode": "resize",
+ "header_color": "3A2508",
+ "text_color": "2B2118",
+ "nameplate_color": "FFD36B",
+ "link_color": "8A4B00",
+ "link_hover_color": "C47A00",
+ "macros": {
+  "$(gold)": "$(#9A6400)",
+  "$(tech)": "$(#A44A00)",
+  "$(mage)": "$(#7A2A96)",
+  "$(nat)": "$(#2E7032)",
+  "$(key)": "$(#1F4E8C)",
+  "$(warn)": "$(#A01818)"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Еда и кухня",
+ "icon": "farmersdelight:cooking_pot",
+ "category": "patchouli:stage1",
+ "sortnum": 2,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "farmersdelight:cooking_pot",
+   "text": "Кастрюля Farmer's Delight над костром или плитой готовит блюда с долгими эффектами сытости и восстановления.",
+   "link_recipe": false,
+   "title": "Кастрюля"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "farmersdelight:cooking_pot",
+   "text": "Нож добывает солому и режет продукты на разделочной доске."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Под полоской голода видно $(gold)насыщение$() (AppleSkin): сытные блюда держат его дольше.$(br2)Огород: капуста, томаты, лук и рис — дикие растения найдёшь у воды и на лугах.",
+   "title": "Совет"
+  }
+ ]
+}

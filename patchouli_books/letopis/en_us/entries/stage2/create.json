@@ -1,0 +1,31 @@
+{
+ "name": "Create: вращение",
+ "icon": "create:cogwheel",
+ "category": "patchouli:stage2",
+ "sortnum": 1,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "create:cogwheel",
+   "text": "Всё в Create работает от $(tech)вращения$(): колесо или ветряк → валы и шестерни → машины.",
+   "link_recipe": false,
+   "title": "Create"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "create:crafting/kinetics/water_wheel",
+   "text": "Водяное колесо в текущей воде — бесплатное вращение на старте."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "У источника есть $(gold)мощность (SU)$(), у машин — потребление. Большая + малая шестерня меняют скорость вдвое.$(br2)Наведи на блок Create и зажми $(key)[W]$() — откроется $(gold)Ponder$(): анимированная инструкция к любому блоку.",
+   "title": "Как это работает"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "create:crafting/kinetics/goggles",
+   "text": "Очки инженера показывают нагрузку и скорость сети."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "_comment": "Удалённые настройки лаунчера VoidSpell. Лаунчер читает этот файл из ветки main при каждом запуске — меняйте адрес сервера и сборки здесь, без пересборки лаунчера.",
+  "server": {
+    "name": "VoidSpell",
+    "address": "localhost",
+    "port": 25565,
+    "motd": "Техники ⚙ или ✦ Маги — новая эпоха VoidSpell"
+  },
+  "minecraft": "1.20.1",
+  "forge": "47.4.29",
+  "variants": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/variants.json",
+  "launcher": {
+    "latest": "1.2.1",
+    "page": "https://github.com/nikita9080x4-bot/voidspell-packs/releases/latest"
+  },
+  "links": {
+    "discord": "",
+    "site": "https://github.com/nikita9080x4-bot/voidspell-packs",
+    "elyby": "https://ely.by/skins",
+    "map": ""
+  },
+  "news": [
+    {
+      "date": "2026-12-16",
+      "title": "Баланс и обновление мира",
+      "text": "Огнестрел TaCZ перебалансирован по тирам, улучшена стабильность сервера."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Лаунчер VoidSpell 1.0",
+      "text": "Один клик — и лаунчер сам подберёт сборку под твой ПК: Лёгкую, Стандарт или Ультра с шейдерами."
+    }
+  ],
+  "bugReportUrl": "https://voidspell-reports.nikita9080x4.workers.dev"
+}

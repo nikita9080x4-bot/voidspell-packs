@@ -1,0 +1,31 @@
+{
+ "name": "Iron's Spells",
+ "icon": "irons_spellbooks:iron_spell_book",
+ "category": "patchouli:stage3",
+ "sortnum": 3,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "irons_spellbooks:arcane_essence",
+   "text": "Магическая эссенция — основа всего: чернила, свитки и книги заклинаний.",
+   "link_recipe": false,
+   "title": "Iron's Spells"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "irons_spellbooks:inscription_table",
+   "text": "На столе начертания свитки вписываются в книгу заклинаний."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(key)[R]$() — колесо заклинаний, $(key)[V]$() — сотворить из книги. Свитки находят в подземельях или куют в $(gold)кузне свитков$().$(br2)Магическая броня повышает ману и силу школ.",
+   "title": "Как творить"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "irons_spellbooks:patchouli_book",
+   "text": "Полный справочник Iron's Spells."
+  }
+ ]
+}

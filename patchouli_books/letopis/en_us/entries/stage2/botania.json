@@ -1,0 +1,31 @@
+{
+ "name": "Botania: цветы и мана",
+ "icon": "botania:pure_daisy",
+ "category": "patchouli:stage2",
+ "sortnum": 4,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "botania:white_mystical_flower",
+   "text": "Мистические цветы растут по всему миру. Их лепестки — основа Botania.",
+   "link_recipe": false,
+   "title": "Botania"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "botania:apothecary_default",
+   "text": "Аптекарь: налей воды и брось лепестки с семенами — получится функциональный цветок."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(gold)чистая маргаритка$() превращает камень и дерево в живые$(li)$(gold)эндопламя$() жжёт топливо в ману$(li)$(gold)распределитель$() стреляет маной в $(gold)бассейн$()$(li)в бассейне куётся $(gold)манасталь$()",
+   "title": "Мана"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "botania:lexicon",
+   "text": "Полный справочник — «Лексика Ботании»."
+  }
+ ]
+}

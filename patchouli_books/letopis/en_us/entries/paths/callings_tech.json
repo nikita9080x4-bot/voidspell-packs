@@ -1,0 +1,56 @@
+{
+ "name": "Призвания Техника",
+ "icon": "create:precision_mechanism",
+ "category": "patchouli:paths",
+ "sortnum": 3,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "На середине пути квест $(gold)«Призвание»$() открывает второй выбор — подкласс. Выбор тоже навсегда.$(br2)Как его получить — в главе $(l:patchouli:stage5/calling)V. Призвание$(/l).",
+   "title": "Шесть призваний"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "create:precision_mechanism",
+   "text": "$(li)+3 блока дальности строительства$(li)копание на 15% быстрее",
+   "link_recipe": false,
+   "title": "Архитектор"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "tacz:modern_kinetic_gun",
+   "text": "$(li)+15% урона оружием TaCZ$(li)+2 брони и +1 прочности брони",
+   "link_recipe": false,
+   "title": "Артиллерист"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "create_jetpack:jetpack",
+   "text": "$(li)нет урона от падения$(li)+10% скорости",
+   "link_recipe": false,
+   "title": "Пилот"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "mekanism:basic_energy_cube",
+   "text": "$(li)+4 к здоровью$(li)иммунитет к молнии$(li)огонь и жар −50%",
+   "link_recipe": false,
+   "title": "Промышленник"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "create:cogwheel",
+   "text": "$(li)+2 к удаче (лучше добыча)$(li)копание на 20% быстрее",
+   "link_recipe": false,
+   "title": "Механик"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:iron_chestplate",
+   "text": "$(li)+4 брони и +2 прочности брони$(li)+30% сопротивления отбрасыванию",
+   "link_recipe": false,
+   "title": "Защитник"
+  }
+ ]
+}

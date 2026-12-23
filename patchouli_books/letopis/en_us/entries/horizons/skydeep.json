@@ -1,0 +1,33 @@
+{
+ "name": "Эфир и Иная сторона",
+ "icon": "aether:aether_portal_frame",
+ "category": "patchouli:horizons",
+ "sortnum": 2,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(gold)Эфир$(): рамка портала из светокамня, зажигается ведром воды. Парящие острова, зенит, амброзий и три босса: Слайдер, Королева Валькирий, Дух Солнца.$(br2)$(warn)Возьми парашют$() — падать высоко.",
+   "title": "Эфир"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "aether:zanite_gemstone",
+   "text": "Зенит — главный металл Эфира. Амброзий нужен Магам для Эфирного катализатора.",
+   "link_recipe": false,
+   "title": "Зенит"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(gold)Иная сторона$() (Deeper and Darker): зажги рамку портала в Древнем городе $(gold)Сердцем Глубин$() — оно падает с Хранителя.$(br2)Тёмный мир скалка: резонарий, кристаллы души, Сталкер и элитры души.",
+   "title": "Иная сторона"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "kubejs:deep_lantern",
+   "text": "$(l)Союз путей:$() в руке даёт ночное зрение и снимает Тьму.",
+   "link_recipe": false,
+   "title": "Фонарь Глубин"
+  }
+ ]
+}

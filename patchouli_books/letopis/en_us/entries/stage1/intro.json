@@ -1,0 +1,24 @@
+{
+ "name": "Первые дни",
+ "icon": "minecraft:campfire",
+ "category": "patchouli:stage1",
+ "sortnum": 0,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:image",
+   "images": [
+    "tvm:textures/gui/guide/stage1.png"
+   ],
+   "title": "I. Пробуждение",
+   "border": true,
+   "text": "$(o)Деревня у колокола$()"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)дерево → каменные инструменты$(li)железная кирка$(li)кровать до первой ночи$(li)еда: пшеница, скот, кухня$(li)рюкзак$(li)знакомство с соседями и первые монеты$(br2)$(8)$(o)…а ночью у колодца земля иногда бывает холоднее, чем должна.$()$(br2)$(c:/quests)$(gold)➤ Открыть книгу квестов$(/c)$()",
+   "title": "Цели этапа"
+  }
+ ],
+ "priority": true
+}

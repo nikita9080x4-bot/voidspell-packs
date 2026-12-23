@@ -1,0 +1,6 @@
+{
+ "name": "II. Ранняя эпоха",
+ "description": "$(l)Первые механизмы и первые чары.$() $(tech)Create$() для техника, $(mage)Ars Nouveau$() и $(mage)Botania$() для мага.",
+ "icon": "minecraft:iron_ingot",
+ "sortnum": 3
+}

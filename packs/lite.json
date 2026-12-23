@@ -1,0 +1,3209 @@
+{
+ "id": "lite",
+ "title": "Лёгкая",
+ "subtitle": "Слабый ПК · 4–8 ГБ ОЗУ · встроенная графика",
+ "notes": "Без большой карты мира, дальность 6, быстрая графика, без теней и облаков. Атмосферный звук включён.",
+ "minecraft": "1.20.1",
+ "forge": "47.4.29",
+ "ram_mb": 4096,
+ "min_ram_mb": 3072,
+ "ref": "main",
+ "managed": [
+  "mods",
+  "shaderpacks"
+ ],
+ "files": [
+  {
+   "path": "mods/ad_astra-forge-1.20.1-1.15.21.jar",
+   "sha1": "562b28ad84cde481f857562c7991a8750b814e24",
+   "size": 7508773,
+   "url": "https://cdn.modrinth.com/data/3ufwT9JF/versions/8EwzHQkx/ad_astra-forge-1.20.1-1.15.21.jar",
+   "mirrors": [],
+   "name": "Ad Astra"
+  },
+  {
+   "path": "mods/aether-1.20.1-1.5.2-neoforge.jar",
+   "sha1": "e2fdd161f35ca1b6db774906e88e266d7f12eab6",
+   "size": 39746073,
+   "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/2411kUqF/aether-1.20.1-1.5.2-neoforge.jar",
+   "mirrors": [],
+   "name": "The Aether"
+  },
+  {
+   "path": "mods/alexscaves-2.0.2.jar",
+   "sha1": "a1e5c7b7c7eadda4c8e954acbcbaf75a7b500d53",
+   "size": 74871657,
+   "url": "https://cdn.modrinth.com/data/U6GY0xp0/versions/lC8HHXOF/alexscaves-2.0.2.jar",
+   "mirrors": [],
+   "name": "Alex's Caves"
+  },
+  {
+   "path": "mods/almostunified-forge-1.20.1-0.11.0.jar",
+   "sha1": "24943e5efe95c10367259a7bbd13874ca56ebf0a",
+   "size": 218740,
+   "url": "https://cdn.modrinth.com/data/sdaSaQEz/versions/9qc7KIeg/almostunified-forge-1.20.1-0.11.0.jar",
+   "mirrors": [],
+   "name": "Almost Unified"
+  },
+  {
+   "path": "mods/another_furniture-forge-1.20.1-3.0.4.jar",
+   "sha1": "bffc5f4d6ae0a906222990c9d0fa8a632b2aa8ed",
+   "size": 2463633,
+   "url": "https://cdn.modrinth.com/data/ulloLmqG/versions/S9tNKT5R/another_furniture-forge-1.20.1-3.0.4.jar",
+   "mirrors": [],
+   "name": "Another Furniture"
+  },
+  {
+   "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+   "sha1": "81919356f84eab14258db98924b66c3c38e372b1",
+   "size": 47428,
+   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar",
+   "mirrors": [],
+   "name": "AppleSkin"
+  },
+  {
+   "path": "mods/appliedenergistics2-forge-15.4.12.jar",
+   "sha1": "4e81984691e35c729880a11f72deb52dcc74d41f",
+   "size": 8501298,
+   "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/QRpVsqDI/appliedenergistics2-forge-15.4.12.jar",
+   "mirrors": [],
+   "name": "Applied Energistics 2"
+  },
+  {
+   "path": "mods/Aquaculture-1.20.1-2.5.7.jar",
+   "sha1": "308a0e92401e29bdb9cae24532a3b07a1bf6e757",
+   "size": 601839,
+   "url": "https://cdn.modrinth.com/data/Vl1uNAuy/versions/wNiFoROs/Aquaculture-1.20.1-2.5.7.jar",
+   "mirrors": [],
+   "name": "Aquaculture 2"
+  },
+  {
+   "path": "mods/aquamirae-forge-1.20.1-6.4.0.jar",
+   "sha1": "f802327ab6c738ff3c29e4b39a28c224ee7b29fa",
+   "size": 19073985,
+   "url": "https://cdn.modrinth.com/data/k23mNPhZ/versions/A6aIqoJZ/aquamirae-forge-1.20.1-6.4.0.jar",
+   "mirrors": [],
+   "name": "Aquamirae"
+  },
+  {
+   "path": "mods/architectury-9.2.14-forge.jar",
+   "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+   "size": 580602,
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
+   "mirrors": [],
+   "name": "Architectury API"
+  },
+  {
+   "path": "mods/ars_elemental-1.20.1-0.6.8.0.jar",
+   "sha1": "50b630b6d5ea259c83d736989605ceba32e10f4c",
+   "size": 1459126,
+   "url": "https://mediafilez.forgecdn.net/files/8399/870/ars_elemental-1.20.1-0.6.8.0.jar",
+   "mirrors": [
+    "https://edge.forgecdn.net/files/8399/870/ars_elemental-1.20.1-0.6.8.0.jar"
+   ],
+   "name": "ars-elemental"
+  },
+  {
+   "path": "mods/ars_nouveau-1.20.1-4.12.7-all.jar",
+   "sha1": "6c23a97d771ea7ad43bee9bd71d2f2a1f2084170",
+   "size": 12430237,
+   "url": "https://cdn.modrinth.com/data/TKB6INcv/versions/Hw2aD01e/ars_nouveau-1.20.1-4.12.7-all.jar",
+   "mirrors": [],
+   "name": "Ars Nouveau"
+  },
+  {
+   "path": "mods/artifacts-forge-9.5.20.jar",
+   "sha1": "b4c61542d49b300b76141a3645dbc472aaa092a2",
+   "size": 850972,
+   "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/wvGxoBog/artifacts-forge-9.5.20.jar",
+   "mirrors": [],
+   "name": "Artifacts"
+  },
+  {
+   "path": "mods/athena-forge-1.20.1-3.1.2.jar",
+   "sha1": "2acee24454af859988a691f0506271a465f68f7b",
+   "size": 91808,
+   "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/DULOQFj7/athena-forge-1.20.1-3.1.2.jar",
+   "mirrors": [],
+   "name": "Athena"
+  },
+  {
+   "path": "mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
+   "sha1": "76d6b2d0f2a3c9842587ad20666ba419cd8c1efa",
+   "size": 19499,
+   "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/ihWybkI9/AttributeFix-Forge-1.20.1-21.0.5.jar",
+   "mirrors": [],
+   "name": "AttributeFix"
+  },
+  {
+   "path": "mods/BloodMagic-1.18-1.20.1-3.3.8-50.jar",
+   "sha1": "2b5380bcfebcd475c3389c73cc45e0000692a76a",
+   "size": 15079434,
+   "url": "https://cdn.modrinth.com/data/PbNc6qBY/versions/1YxwR16I/BloodMagic-1.18-1.20.1-3.3.8-50.jar",
+   "mirrors": [],
+   "name": "Blood Magic"
+  },
+  {
+   "path": "mods/BOMD-Forge-1.20.1-1.1.2.jar",
+   "sha1": "232eb28172423cde46e8e1f038c670a01471fa92",
+   "size": 1753623,
+   "url": "https://cdn.modrinth.com/data/hFUzfDsn/versions/2Kw4xPhp/BOMD-Forge-1.20.1-1.1.2.jar",
+   "mirrors": [],
+   "name": "Bosses of Mass Destruction Forge"
+  },
+  {
+   "path": "mods/Botania-1.20.1-456-FORGE.jar",
+   "sha1": "17e0cab4160e86f434cd137a60faeb2594ae4e15",
+   "size": 12226445,
+   "url": "https://cdn.modrinth.com/data/pfjLUfGv/versions/npY4sRWF/Botania-1.20.1-456-FORGE.jar",
+   "mirrors": [],
+   "name": "Botania"
+  },
+  {
+   "path": "mods/botarium-forge-1.20.1-2.3.4.jar",
+   "sha1": "a6928cb03b7c5f81900d3d3c8e8c8f6a89a51a5b",
+   "size": 157633,
+   "url": "https://cdn.modrinth.com/data/2u6LRnMa/versions/O7D6FTfW/botarium-forge-1.20.1-2.3.4.jar",
+   "mirrors": [],
+   "name": "Botarium"
+  },
+  {
+   "path": "mods/BrewinAndChewin-1.20.1-3.2.1.jar",
+   "sha1": "b11a91386ef9da2569b69fd4c229b1c31dcc2eb9",
+   "size": 1206255,
+   "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/9myDFPCD/BrewinAndChewin-1.20.1-3.2.1.jar",
+   "mirrors": [],
+   "name": "Brewin' And Chewin'"
+  },
+  {
+   "path": "mods/caelus-forge-3.2.0+1.20.1.jar",
+   "sha1": "d14e8ee892d4d8764f523ad0e89bdcfc061fb007",
+   "size": 40125,
+   "url": "https://cdn.modrinth.com/data/40FYwb4z/versions/mRry0DgY/caelus-forge-3.2.0%2B1.20.1.jar",
+   "mirrors": [],
+   "name": "Caelus API"
+  },
+  {
+   "path": "mods/canary-mc1.20.1-0.3.3.jar",
+   "sha1": "898abd9e337ef1c677ce93f5589497a09c7e9850",
+   "size": 594191,
+   "url": "https://cdn.modrinth.com/data/qa2H4BS9/versions/lauzXB0n/canary-mc1.20.1-0.3.3.jar",
+   "mirrors": [],
+   "name": "Canary"
+  },
+  {
+   "path": "mods/carryon-forge-1.20.1-2.1.2.7.jar",
+   "sha1": "9999714ca3dd2f2401f0396ca44f3b27c3784c4f",
+   "size": 439457,
+   "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/edGQD16r/carryon-forge-1.20.1-2.1.2.7.jar",
+   "mirrors": [],
+   "name": "Carry On"
+  },
+  {
+   "path": "mods/CerbonsAPI-Forge-1.20.1-1.1.0.jar",
+   "sha1": "83cccb66e679d72345a5194e4ca520f647bc97e6",
+   "size": 241148,
+   "url": "https://cdn.modrinth.com/data/GkIc6rRo/versions/XWZQbKsr/CerbonsAPI-Forge-1.20.1-1.1.0.jar",
+   "mirrors": [],
+   "name": "CERBON's API"
+  },
+  {
+   "path": "mods/Chimes-v2.1.1-1.20.1-Forge.jar",
+   "sha1": "16acabbde469a13d7d0bb348b5173785c81858f3",
+   "size": 12479806,
+   "url": "https://cdn.modrinth.com/data/mjGOuygR/versions/3BBPocXc/Chimes-v2.1.1-1.20.1-Forge.jar",
+   "mirrors": [],
+   "name": "Chimes"
+  },
+  {
+   "path": "mods/chipped-forge-1.20.1-3.0.7.jar",
+   "sha1": "25ee2a0846059d8f21d28b94b7e0229b60cb5499",
+   "size": 15060263,
+   "url": "https://cdn.modrinth.com/data/BAscRYKm/versions/pi3f4er3/chipped-forge-1.20.1-3.0.7.jar",
+   "mirrors": [],
+   "name": "Chipped"
+  },
+  {
+   "path": "mods/Chunky-1.3.146.jar",
+   "sha1": "0b782d12b4ac3b03a94c28f32e9b2d5587d1dd50",
+   "size": 341451,
+   "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4FTDk9wv/Chunky-1.3.146.jar",
+   "mirrors": [],
+   "name": "Chunky"
+  },
+  {
+   "path": "mods/citadel-2.6.3-1.20.1.jar",
+   "sha1": "fb0b1fa96ce28e4be77b38ad95d83c3da7ec8316",
+   "size": 3185275,
+   "url": "https://cdn.modrinth.com/data/jJfV67b1/versions/lTAAe4sZ/citadel-2.6.3-1.20.1.jar",
+   "mirrors": [],
+   "name": "Citadel"
+  },
+  {
+   "path": "mods/cloth-config-11.1.136-forge.jar",
+   "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f",
+   "size": 1181413,
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar",
+   "mirrors": [],
+   "name": "Cloth Config API"
+  },
+  {
+   "path": "mods/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "sha1": "8809c7aa6c71389e9c59abfe5def52c1cb8d4f1c",
+   "size": 20300,
+   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "mirrors": [],
+   "name": "Clumps"
+  },
+  {
+   "path": "mods/comforts-forge-6.4.0+1.20.1.jar",
+   "sha1": "e7b9fe89566bb1ee013e33745f22f309f679536e",
+   "size": 382083,
+   "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/gBDsc134/comforts-forge-6.4.0%2B1.20.1.jar",
+   "mirrors": [],
+   "name": "Comforts"
+  },
+  {
+   "path": "mods/create-1.20.1-6.0.8.jar",
+   "sha1": "b13d912b9247a38d66d11598c121442585a1c1e9",
+   "size": 19170905,
+   "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar",
+   "mirrors": [],
+   "name": "Create"
+  },
+  {
+   "path": "mods/create-new-age-1.2.0+forge-mc1.20.1.jar",
+   "sha1": "d84322b22219888a55ad0520150ad3ef784d208a",
+   "size": 1206077,
+   "url": "https://cdn.modrinth.com/data/FTeXqI9v/versions/7vnwbouk/create-new-age-1.2.0%2Bforge-mc1.20.1.jar",
+   "mirrors": [],
+   "name": "Create: New Age"
+  },
+  {
+   "path": "mods/create_jetpack-forge-4.4.6.jar",
+   "sha1": "066572eef380c5d3d34138110cf0c70c55c487bd",
+   "size": 638327,
+   "url": "https://cdn.modrinth.com/data/UbFnAd4l/versions/Ft2vxKG4/create_jetpack-forge-4.4.6.jar",
+   "mirrors": [],
+   "name": "Create Jetpack"
+  },
+  {
+   "path": "mods/createaddition-1.20.1-1.3.3.jar",
+   "sha1": "c7d464c451fdc2979bc29a67d7eec2a30858af12",
+   "size": 1577313,
+   "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/9LgyB6Yb/createaddition-1.20.1-1.3.3.jar",
+   "mirrors": [],
+   "name": "Create Crafts & Additions"
+  },
+  {
+   "path": "mods/createpropulsion-0.4.1.jar",
+   "sha1": "ea5a4971998855d093ae719ed26a722fb830890e",
+   "size": 4152940,
+   "url": "https://cdn.modrinth.com/data/fmudhH0S/versions/2oBX64AJ/createpropulsion-0.4.1.jar",
+   "mirrors": [],
+   "name": "Create: Propulsion"
+  },
+  {
+   "path": "mods/Cucumber-1.20.1-7.0.16.jar",
+   "sha1": "88a9ec30e4acb5c80a3ae060ad70b79e945293c6",
+   "size": 271462,
+   "url": "https://cdn.modrinth.com/data/Rw1NrDzF/versions/xnLznSfT/Cucumber-1.20.1-7.0.16.jar",
+   "mirrors": [],
+   "name": "Cucumber Library"
+  },
+  {
+   "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+   "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+   "size": 398066,
+   "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar",
+   "mirrors": [],
+   "name": "Curios API"
+  },
+  {
+   "path": "mods/deeperdarker-forge-1.20.1-1.3.3.jar",
+   "sha1": "12f95fa85c62123140d1962702a97a3bb746bbf5",
+   "size": 17844266,
+   "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/e2oirgc2/deeperdarker-forge-1.20.1-1.3.3.jar",
+   "mirrors": [],
+   "name": "Deeper and Darker"
+  },
+  {
+   "path": "mods/domesticationinnovation-1.7.1-1.20.1.jar",
+   "sha1": "8feae4ba8a3ffb117fa7b3b4291a520e2497fa1e",
+   "size": 853614,
+   "url": "https://cdn.modrinth.com/data/h5JyLdjM/versions/SGxCLghg/domesticationinnovation-1.7.1-1.20.1.jar",
+   "mirrors": [],
+   "name": "Domestication Innovation"
+  },
+  {
+   "path": "mods/dragonmounts-1.20.1-1.2.3-beta.jar",
+   "sha1": "85017dc6c3b6b0792be6f078f5d3a71d1667b93a",
+   "size": 575353,
+   "url": "https://cdn.modrinth.com/data/G3EPcczP/versions/NVLJuxL1/dragonmounts-1.20.1-1.2.3-beta.jar",
+   "mirrors": [],
+   "name": "Dragon Mounts: Legacy"
+  },
+  {
+   "path": "mods/eidolon_repraised-1.20.1-0.3.8.15.jar",
+   "sha1": "0567b600fdc0073a6167e8d4834115ac69352e3a",
+   "size": 3822477,
+   "url": "https://cdn.modrinth.com/data/eWX2m1eM/versions/NJrT0yyU/eidolon_repraised-1.20.1-0.3.8.15.jar",
+   "mirrors": [],
+   "name": "Eidolon:Repraised"
+  },
+  {
+   "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+   "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+   "size": 1320675,
+   "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+   "mirrors": [],
+   "name": "Embeddium"
+  },
+  {
+   "path": "mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+   "sha1": "fcff067375cfe917cbf235218f49ceb58e598a5c",
+   "size": 680255,
+   "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/2f5mEUPY/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+   "mirrors": [],
+   "name": "Emotecraft"
+  },
+  {
+   "path": "mods/entityculling-forge-1.12.2-mc1.20.1.jar",
+   "sha1": "f8f6564ad5a3861fbf6751438e8fd830c3da88d9",
+   "size": 1529393,
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar",
+   "mirrors": [],
+   "name": "Entity Culling"
+  },
+  {
+   "path": "mods/etched-3.0.4.jar",
+   "sha1": "6400697aa955f12542e314a3318fa9b428dbe037",
+   "size": 611145,
+   "url": "https://cdn.modrinth.com/data/zi3Fnfmc/versions/k1G15lhE/etched-3.0.4.jar",
+   "mirrors": [],
+   "name": "Etched"
+  },
+  {
+   "path": "mods/eureka-1201-1.6.4.jar",
+   "sha1": "dfcc1df058fbf8535f5e34ebf5f01810db60addc",
+   "size": 467753,
+   "url": "https://cdn.modrinth.com/data/EO8aSHxh/versions/J1B6BA08/eureka-1201-1.6.4.jar",
+   "mirrors": [],
+   "name": "Eureka! Ships! for Valkyrien Skies"
+  },
+  {
+   "path": "mods/exposure-forge-1.20.1-1.9.24.jar",
+   "sha1": "5af123b2ac6e553d7fbd13491487b8e35a9b621d",
+   "size": 2249680,
+   "url": "https://cdn.modrinth.com/data/hB899VmG/versions/vPrmURi1/exposure-forge-1.20.1-1.9.24.jar",
+   "mirrors": [],
+   "name": "Exposure"
+  },
+  {
+   "path": "mods/faewulf_lib-forge-1.20.1-1.4.0.jar",
+   "sha1": "594dbcf19cc864fddca2e50296c4025f2035f5c9",
+   "size": 967412,
+   "url": "https://cdn.modrinth.com/data/q4N9H96q/versions/ocmSZ2t8/faewulf_lib-forge-1.20.1-1.4.0.jar",
+   "mirrors": [],
+   "name": "Faewulf's Lib"
+  },
+  {
+   "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
+   "sha1": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
+   "size": 3311051,
+   "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar",
+   "mirrors": [],
+   "name": "Farmer's Delight"
+  },
+  {
+   "path": "mods/ferritecore-6.0.1-forge.jar",
+   "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+   "size": 123034,
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+   "mirrors": [],
+   "name": "FerriteCore"
+  },
+  {
+   "path": "mods/ftb-library-forge-2001.2.13.jar",
+   "sha1": "a5427d5ff07eb044144ed0b54308370d88bce17e",
+   "size": 780558,
+   "url": "https://mediafilez.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar",
+   "mirrors": [
+    "https://edge.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar"
+   ],
+   "name": "ftb-library"
+  },
+  {
+   "path": "mods/ftb-quests-forge-2001.4.22.jar",
+   "sha1": "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa",
+   "size": 1255469,
+   "url": "https://mediafilez.forgecdn.net/files/8078/538/ftb-quests-forge-2001.4.22.jar",
+   "mirrors": [
+    "https://edge.forgecdn.net/files/8078/538/ftb-quests-forge-2001.4.22.jar"
+   ],
+   "name": "ftb-quests"
+  },
+  {
+   "path": "mods/ftb-teams-forge-2001.3.2.jar",
+   "sha1": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e",
+   "size": 252579,
+   "url": "https://mediafilez.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar",
+   "mirrors": [
+    "https://edge.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar"
+   ],
+   "name": "ftb-teams"
+  },
+  {
+   "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+   "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89",
+   "size": 1045192,
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar",
+   "mirrors": [],
+   "name": "Geckolib"
+  },
+  {
+   "path": "mods/gravestone-forge-1.20.1-1.0.35.jar",
+   "sha1": "9ec9da5da2a5884b6abff5f74a763a4f3e54fa38",
+   "size": 317181,
+   "url": "https://cdn.modrinth.com/data/RYtXKJPr/versions/q9kZE5Xo/gravestone-forge-1.20.1-1.0.35.jar",
+   "mirrors": [],
+   "name": "GraveStone Mod"
+  },
+  {
+   "path": "mods/guideme-20.1.15.jar",
+   "sha1": "3d432fc99cefcfd17a12635d2d220f09a069f1c7",
+   "size": 9414827,
+   "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar",
+   "mirrors": [],
+   "name": "GuideME"
+  },
+  {
+   "path": "mods/hexcasting-forge-1.20.1-0.11.3.jar",
+   "sha1": "7005974f352bae9f34d0d2492e69bf9437f945e0",
+   "size": 3837046,
+   "url": "https://cdn.modrinth.com/data/nTW3yKrm/versions/O6xIFHAg/hexcasting-forge-1.20.1-0.11.3.jar",
+   "mirrors": [],
+   "name": "Hex Casting"
+  },
+  {
+   "path": "mods/ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+   "sha1": "b6e403e0e5be1802268be366ad1a7791f07fb793",
+   "size": 12129396,
+   "url": "https://cdn.modrinth.com/data/tIm2nV03/versions/WUzj4tgJ/ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+   "mirrors": [],
+   "name": "Immersive Engineering"
+  },
+  {
+   "path": "mods/inline-forge-1.20.1-1.0.1.jar",
+   "sha1": "3e893a9b45adbfa72f6c3ea354c4e1a1a0bc0272",
+   "size": 353187,
+   "url": "https://cdn.modrinth.com/data/fin1PX4m/versions/huiPd6Lc/inline-forge-1.20.1-1.0.1.jar",
+   "mirrors": [],
+   "name": "Inline"
+  },
+  {
+   "path": "mods/IronJetpacks-1.20.1-7.0.10.jar",
+   "sha1": "86e4df66c6fc3b4871fa842ef81a88f4f4264b92",
+   "size": 159138,
+   "url": "https://cdn.modrinth.com/data/DWIEOniQ/versions/1rJ3lIL5/IronJetpacks-1.20.1-7.0.10.jar",
+   "mirrors": [],
+   "name": "Iron Jetpacks"
+  },
+  {
+   "path": "mods/irons_lib-1.20.1-2.4.0.jar",
+   "sha1": "30f90c83ac5a2c0f1ccc9a11666a1d5469b524c0",
+   "size": 1152936,
+   "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/GxKHQobH/irons_lib-1.20.1-2.4.0.jar",
+   "mirrors": [],
+   "name": "Iron's Lib"
+  },
+  {
+   "path": "mods/irons_spellbooks-1.20.1-3.16.4.jar",
+   "sha1": "7b41fc23ef37f9fa6f1ba747e5d24dae8ac4c3ed",
+   "size": 15553271,
+   "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/cBUZsds9/irons_spellbooks-1.20.1-3.16.4.jar",
+   "mirrors": [],
+   "name": "Iron's Spells 'n Spellbooks"
+  },
+  {
+   "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
+   "sha1": "d08e64e66521d69e083c8525f1fc507f1c202384",
+   "size": 553487,
+   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar",
+   "mirrors": [],
+   "name": "Jade 🔍"
+  },
+  {
+   "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+   "sha1": "b937806f542099faf1b8df9b88ab425158a55183",
+   "size": 6629966,
+   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar",
+   "mirrors": [],
+   "name": "Just Enough Items (JEI)"
+  },
+  {
+   "path": "mods/kotlinforforge-4.12.0-all.jar",
+   "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22",
+   "size": 7442998,
+   "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar",
+   "mirrors": [],
+   "name": "Kotlin for Forge"
+  },
+  {
+   "path": "mods/kubejs-forge-2001.6.5-build.26.jar",
+   "sha1": "8b0cc9797d4ed00fd2d1002d58960af8b32012ae",
+   "size": 1658792,
+   "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/hVR2xUSr/kubejs-forge-2001.6.5-build.26.jar",
+   "mirrors": [],
+   "name": "KubeJS"
+  },
+  {
+   "path": "mods/L_Enders_Cataclysm-3.31.jar",
+   "sha1": "4f1165cb39521292e826b471b4808bb89f0f4f3f",
+   "size": 73916104,
+   "url": "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar",
+   "mirrors": [],
+   "name": "L_Ender's Cataclysm"
+  },
+  {
+   "path": "mods/lexiconfig-forge-1.4.22-epic.jar",
+   "sha1": "d4f37b22af12aaaf8f9ca857e545b6b5058816da",
+   "size": 67141,
+   "url": "https://cdn.modrinth.com/data/D157Rgyf/versions/mU0i9lAy/lexiconfig-forge-1.4.22-epic.jar",
+   "mirrors": [],
+   "name": "Lexiconfig"
+  },
+  {
+   "path": "mods/lightmanscurrency-1.20.1-2.3.0.6.jar",
+   "sha1": "203a6c9fedc2606095ac80cd561c513c952a3a10",
+   "size": 10445573,
+   "url": "https://cdn.modrinth.com/data/wvMc8AJt/versions/CmqiNDe3/lightmanscurrency-1.20.1-2.3.0.6.jar",
+   "mirrors": [],
+   "name": "Lightman's Currency"
+  },
+  {
+   "path": "mods/lionfishapi-3.0.jar",
+   "sha1": "79d0404f87fa066480b18c844c1e0b1c5f5475f9",
+   "size": 101931,
+   "url": "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar",
+   "mirrors": [],
+   "name": "Lionfish-API"
+  },
+  {
+   "path": "mods/lodestone-1.20.1-1.6.4.1.jar",
+   "sha1": "e6346060ae70cbf103b231d8a1536bcd044c84a8",
+   "size": 670934,
+   "url": "https://cdn.modrinth.com/data/bN3xUWdo/versions/dRIycWqx/lodestone-1.20.1-1.6.4.1.jar",
+   "mirrors": [],
+   "name": "Lodestone"
+  },
+  {
+   "path": "mods/lootr-forge-1.20-0.7.35.94.jar",
+   "sha1": "1ec77a7df8adbf3290a296bf25b8f99f37a60020",
+   "size": 463485,
+   "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/mWTXC1ZX/lootr-forge-1.20-0.7.35.94.jar",
+   "mirrors": [],
+   "name": "Lootr"
+  },
+  {
+   "path": "mods/malum-1.20.1-1.6.7.jar",
+   "sha1": "ecf1d9a6e4e69119f9583f90b9587107a75d8195",
+   "size": 26296223,
+   "url": "https://cdn.modrinth.com/data/jgzwYsAN/versions/U88VbrNU/malum-1.20.1-1.6.7.jar",
+   "mirrors": [],
+   "name": "Malum"
+  },
+  {
+   "path": "mods/mcw-doors-1.1.5-mc1.20.1forge.jar",
+   "sha1": "fe6a9eb2fbc78300a6286fd25854c9f087e689a6",
+   "size": 1246753,
+   "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/n8BlIUm3/mcw-doors-1.1.5-mc1.20.1forge.jar",
+   "mirrors": [],
+   "name": "Macaw's Doors"
+  },
+  {
+   "path": "mods/Mekanism-1.20.1-10.4.16.80.jar",
+   "sha1": "b7f12ae710888b01746507a0aa8cb375f5897158",
+   "size": 12558456,
+   "url": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/uxe1WQp4/Mekanism-1.20.1-10.4.16.80.jar",
+   "mirrors": [],
+   "name": "Mekanism"
+  },
+  {
+   "path": "mods/MekanismGenerators-1.20.1-10.4.16.80.jar",
+   "sha1": "53fa707fd204ca1dd099a08995c2197145ff9a36",
+   "size": 1054586,
+   "url": "https://cdn.modrinth.com/data/OFVYKsAk/versions/Th4Czz4N/MekanismGenerators-1.20.1-10.4.16.80.jar",
+   "mirrors": [],
+   "name": "Mekanism Generators"
+  },
+  {
+   "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar",
+   "sha1": "10e5446b633bd264e5e61de8e115f6dac4d8062d",
+   "size": 387068,
+   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar",
+   "mirrors": [],
+   "name": "MezzConfig"
+  },
+  {
+   "path": "mods/mimimod-1.20.1-4.3.0-forge.jar",
+   "sha1": "fef5b39e19b4609956f0d354775818203ed1fc11",
+   "size": 5901536,
+   "url": "https://cdn.modrinth.com/data/efSTEGLV/versions/2GXOuCi2/mimimod-1.20.1-4.3.0-forge.jar",
+   "mirrors": [],
+   "name": "Musical Instrument Minecraft Interface (MIMI)"
+  },
+  {
+   "path": "mods/modernfix-forge-5.28.9+mc1.20.1.jar",
+   "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9",
+   "size": 1045690,
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar",
+   "mirrors": [],
+   "name": "ModernFix"
+  },
+  {
+   "path": "mods/modonomicon-1.20.1-forge-1.79.3.jar",
+   "sha1": "bf2254dfd0d92345b7c7ed9082afb3e6b542ac2a",
+   "size": 2239688,
+   "url": "https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar",
+   "mirrors": [],
+   "name": "Modonomicon"
+  },
+  {
+   "path": "mods/moonlight-1.20-2.16.39-forge.jar",
+   "sha1": "12405de298c0d6c8ba53effdc5c8f28edee3aadc",
+   "size": 1423451,
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/rF6052yd/moonlight-1.20-2.16.39-forge.jar",
+   "mirrors": [],
+   "name": "Moonlight Lib"
+  },
+  {
+   "path": "mods/mowziesmobs-1.8.2.jar",
+   "sha1": "25ffcd175cc03650e38e60d3cb7b3e038d9d3345",
+   "size": 36033850,
+   "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/acYEfsJa/mowziesmobs-1.8.2.jar",
+   "mirrors": [],
+   "name": "Mowzie's Mobs"
+  },
+  {
+   "path": "mods/nethersdelight-1.20.1-4.0.jar",
+   "sha1": "c6da9c681bf2ec1d7b3e96db739c2b1113f6b838",
+   "size": 366047,
+   "url": "https://cdn.modrinth.com/data/Vv0RM7WN/versions/MTDQhZd2/nethersdelight-1.20.1-4.0.jar",
+   "mirrors": [],
+   "name": "Nether's Delight"
+  },
+  {
+   "path": "mods/obscure_api-18.jar",
+   "sha1": "d395153341a9a732fc80463c475b202d78675e28",
+   "size": 1128392,
+   "url": "https://cdn.modrinth.com/data/fU7jbFHc/versions/7sZmDObM/obscure_api-18.jar",
+   "mirrors": [],
+   "name": "Obscure API"
+  },
+  {
+   "path": "mods/occultism-1.20.1-1.158.0.jar",
+   "sha1": "86e5a091b88add6ec3e7f37ee68ead0b2e162f8e",
+   "size": 3960907,
+   "url": "https://cdn.modrinth.com/data/sbJh4AZw/versions/hs5pHmiU/occultism-1.20.1-1.158.0.jar",
+   "mirrors": [],
+   "name": "Occultism"
+  },
+  {
+   "path": "mods/oceansdelight-1.0.2-1.20.jar",
+   "sha1": "32af985453bde77bfa56d59cdfb11cab5662c8e1",
+   "size": 90353,
+   "url": "https://cdn.modrinth.com/data/DGiq4ZSW/versions/9jLLNENb/oceansdelight-1.0.2-1.20.jar",
+   "mirrors": [],
+   "name": "Ocean's Delight"
+  },
+  {
+   "path": "mods/origins-forge-1.20.1-1.10.0.9-all.jar",
+   "sha1": "71af2b5fa4d2905ab71ca7c488a508dba277f109",
+   "size": 2307868,
+   "url": "https://cdn.modrinth.com/data/jl3m2lR9/versions/vynFXywM/origins-forge-1.20.1-1.10.0.9-all.jar",
+   "mirrors": [],
+   "name": "Origins (Forge)"
+  },
+  {
+   "path": "mods/Patchouli-1.20.1-85-FORGE.jar",
+   "sha1": "d4614507d6e4c7cb464bba5eca891978272062ef",
+   "size": 642732,
+   "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar",
+   "mirrors": [],
+   "name": "Patchouli"
+  },
+  {
+   "path": "mods/paucal-0.6.0+1.20.1-forge.jar",
+   "sha1": "360a748d33bc23674399781992489e10e613e5ea",
+   "size": 283568,
+   "url": "https://cdn.modrinth.com/data/TZo2wHFe/versions/HyBiJPtT/paucal-0.6.0%2B1.20.1-forge.jar",
+   "mirrors": [],
+   "name": "PAUCAL"
+  },
+  {
+   "path": "mods/Pehkui-3.8.2+1.20.1-forge.jar",
+   "sha1": "4bc816efdd8e5e2a97423313674401351710e403",
+   "size": 671605,
+   "url": "https://cdn.modrinth.com/data/t5W7Jfwy/versions/SQpqSgAE/Pehkui-3.8.2%2B1.20.1-forge.jar",
+   "mirrors": [],
+   "name": "Pehkui"
+  },
+  {
+   "path": "mods/perfectplushies-forge-1.20.1-1.13.3.jar",
+   "sha1": "209f46ae9da391eeb91348aebba9f1692f63d6ad",
+   "size": 437616,
+   "url": "https://cdn.modrinth.com/data/L5MLckDN/versions/nFBjecVW/perfectplushies-forge-1.20.1-1.13.3.jar",
+   "mirrors": [],
+   "name": "Perfect Plushies"
+  },
+  {
+   "path": "mods/piggyback-forge-1.20.1-1.1.1.jar",
+   "sha1": "a2dc09f2fbc973f301782bd6c09926315884a2cf",
+   "size": 974507,
+   "url": "https://cdn.modrinth.com/data/yP77bAiA/versions/bEsZeeqZ/piggyback-forge-1.20.1-1.1.1.jar",
+   "mirrors": [],
+   "name": "Piggyback"
+  },
+  {
+   "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+   "sha1": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a",
+   "size": 181437,
+   "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar",
+   "mirrors": [],
+   "name": "playerAnimator"
+  },
+  {
+   "path": "mods/pneumaticcraft-repressurized-6.0.23+mc1.20.1.jar",
+   "sha1": "5cd378106dacafe24e6a8d6d0096ac2c6a0a4d0f",
+   "size": 10790934,
+   "url": "https://cdn.modrinth.com/data/ncAcdgk7/versions/ohRZqkHb/pneumaticcraft-repressurized-6.0.23%2Bmc1.20.1.jar",
+   "mirrors": [],
+   "name": "PneumaticCraft: Repressurized"
+  },
+  {
+   "path": "mods/puffish_skills-0.19.2-1.20-forge.jar",
+   "sha1": "7646e1a377506dcdd6d3b0806321ba429392155a",
+   "size": 646512,
+   "url": "https://cdn.modrinth.com/data/hqQqvaa4/versions/zfbPzmtb/puffish_skills-0.19.2-1.20-forge.jar",
+   "mirrors": [],
+   "name": "Pufferfish's Skills"
+  },
+  {
+   "path": "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "sha1": "597d40920dcc935f963842c817dcc4901862ab14",
+   "size": 136923,
+   "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/DERs8u7v/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "mirrors": [],
+   "name": "Resourceful Config"
+  },
+  {
+   "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "sha1": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
+   "size": 432753,
+   "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/OhsHaCcW/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "mirrors": [],
+   "name": "Resourceful Lib"
+  },
+  {
+   "path": "mods/rhino-forge-2001.2.3-build.10.jar",
+   "sha1": "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1",
+   "size": 1798244,
+   "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/uNALdylI/rhino-forge-2001.2.3-build.10.jar",
+   "mirrors": [],
+   "name": "Rhino"
+  },
+  {
+   "path": "mods/simplehats-forge-1.20.1-0.3.2.jar",
+   "sha1": "569e96c692cc9536d2cfd68a37aeb097dc92c166",
+   "size": 1413531,
+   "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/PH3QFp5w/simplehats-forge-1.20.1-0.3.2.jar",
+   "mirrors": [],
+   "name": "Simple Hats"
+  },
+  {
+   "path": "mods/simplemegaphone-forge-1.0.0-1.20.1.jar",
+   "sha1": "61c49fa865a5aa31d3dcdba10a3a4327f3ebc468",
+   "size": 14128,
+   "url": "https://cdn.modrinth.com/data/skfbT4IB/versions/IP8nWuEm/simplemegaphone-forge-1.0.0-1.20.1.jar",
+   "mirrors": [],
+   "name": "Simple Voice Megaphone"
+  },
+  {
+   "path": "mods/sit-1.20.1-1.3.5.jar",
+   "sha1": "228fa17d1bbacbc3e49c20e6d9b91050011f6ee2",
+   "size": 14510,
+   "url": "https://cdn.modrinth.com/data/VKXzIykF/versions/VWROLSl8/sit-1.20.1-1.3.5.jar",
+   "mirrors": [],
+   "name": "Sit"
+  },
+  {
+   "path": "mods/SmartBrainLib-forge-1.20.1-1.15.jar",
+   "sha1": "366e0f0c7ca746fee327392d3569b31aefd34b5a",
+   "size": 362339,
+   "url": "https://cdn.modrinth.com/data/PuyPazRT/versions/YkeJNm33/SmartBrainLib-forge-1.20.1-1.15.jar",
+   "mirrors": [],
+   "name": "SmartBrainLib"
+  },
+  {
+   "path": "mods/snowyspirit-1.20-3.0.12.jar",
+   "sha1": "98c5d03a00ba29d77b0c04657d90bd1738cb990d",
+   "size": 5357128,
+   "url": "https://cdn.modrinth.com/data/UiFDlI7w/versions/qVcfvRob/snowyspirit-1.20-3.0.12.jar",
+   "mirrors": [],
+   "name": "Snowy Spirit"
+  },
+  {
+   "path": "mods/sophisticatedbackpacks-1.20.1-3.26.23.2270.jar",
+   "sha1": "d1b4615180ff2b3d2baa3cc3a06e117f66eeff2b",
+   "size": 1347473,
+   "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/wqie4yFf/sophisticatedbackpacks-1.20.1-3.26.23.2270.jar",
+   "mirrors": [],
+   "name": "Sophisticated Backpacks"
+  },
+  {
+   "path": "mods/sophisticatedcore-1.20.1-1.5.43.2516.jar",
+   "sha1": "1f4ad349bdf2a3874eb1cdbcef9c803ba8dcf418",
+   "size": 1810419,
+   "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/IkVKJvVg/sophisticatedcore-1.20.1-1.5.43.2516.jar",
+   "mirrors": [],
+   "name": "Sophisticated Core"
+  },
+  {
+   "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+   "sha1": "944b4673bcab118f411d050b2cd6b693262bb664",
+   "size": 206984,
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+   "mirrors": [],
+   "name": "Sound Physics Remastered"
+  },
+  {
+   "path": "mods/spark-1.10.53-forge.jar",
+   "sha1": "231fb325368c0660954f47bfb03493f5246fa4d1",
+   "size": 3114590,
+   "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar",
+   "mirrors": [],
+   "name": "spark"
+  },
+  {
+   "path": "mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+   "sha1": "f80f9eed728966adcfbcc848633e789645057281",
+   "size": 206584,
+   "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/ZKor79dR/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+   "mirrors": [],
+   "name": "SuperMartijn642's Config Lib"
+  },
+  {
+   "path": "mods/supplementaries-1.20-3.1.45-forge.jar",
+   "sha1": "cca362c149570e3926aac82be199d66aaf94928a",
+   "size": 13687393,
+   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/geO7x6Vi/supplementaries-1.20-3.1.45-forge.jar",
+   "mirrors": [],
+   "name": "Supplementaries"
+  },
+  {
+   "path": "mods/tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+   "sha1": "8a92d49ebb38c53eb463a1662997e33e886c7d01",
+   "size": 68743903,
+   "url": "https://cdn.modrinth.com/data/SzzJttH8/versions/AZ6eoM0j/tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+   "mirrors": [],
+   "name": "[TaCZ] Timeless and Classics Zero"
+  },
+  {
+   "path": "mods/twilightforest-1.20.1-4.3.2508-universal.jar",
+   "sha1": "fa3b506a45d3e9c465551cd533fd50c899496e9f",
+   "size": 23332091,
+   "url": "https://mediafilez.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar",
+   "mirrors": [
+    "https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar"
+   ],
+   "name": "the-twilight-forest"
+  },
+  {
+   "path": "mods/valkyrienskies-120-2.4.11.jar",
+   "sha1": "bd3478fcd43d4168950dfa7e77188d7bb12fd43e",
+   "size": 27752937,
+   "url": "https://cdn.modrinth.com/data/V5ujR2yw/versions/pOkdwuUh/valkyrienskies-120-2.4.11.jar",
+   "mirrors": [],
+   "name": "Valkyrien Skies 2"
+  },
+  {
+   "path": "mods/voicechat-forge-1.20.1-2.6.22.jar",
+   "sha1": "ad9179e30cb7b3ffb42b3d9b8e2e9408b473d7fa",
+   "size": 4923439,
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/S11m0QIb/voicechat-forge-1.20.1-2.6.22.jar",
+   "mirrors": [],
+   "name": "Simple Voice Chat"
+  },
+  {
+   "path": "mods/xaerominimap-forge-1.20.1-26.6.0.jar",
+   "sha1": "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa",
+   "size": 2196194,
+   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar",
+   "mirrors": [],
+   "name": "Xaero's Minimap"
+  },
+  {
+   "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+   "sha1": "af584b690f5646c6032002b58abc4591beed3833",
+   "size": 370524,
+   "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar",
+   "mirrors": [],
+   "name": "YUNG's API"
+  },
+  {
+   "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+   "sha1": "324e6921ecd576e44875981466e7f22170b6541a",
+   "size": 222917,
+   "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
+   "mirrors": [],
+   "name": "CustomSkinLoader"
+  },
+  {
+   "path": "mods/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+   "sha1": "43b3e0766a9e7a30651cc01756476657b865b7a2",
+   "size": 402345,
+   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/EjdIWWqG/dynamic-fps-3.11.4%2Bminecraft-1.20.0-forge.jar",
+   "mirrors": [],
+   "name": "Dynamic FPS"
+  },
+  {
+   "path": "mods/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+   "sha1": "aaf4fb2289c085f758032dc0537ba40f10f3df89",
+   "size": 160886,
+   "url": "https://cdn.modrinth.com/data/e0bNACJD/versions/WMrhrybF/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+   "mirrors": [],
+   "name": "Serene Seasons"
+  },
+  {
+   "path": "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+   "sha1": "bba0b08fe76b28b35243fee53f99d54a18153b53",
+   "size": 87551,
+   "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/pYPZ5MNI/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+   "mirrors": [],
+   "name": "GlitchCore"
+  },
+  {
+   "path": "mods/AmbientSounds_FORGE_v6.4.1_mc1.20.1.jar",
+   "sha1": "d58407d37a7079529c0b1185ea973bb0c9761dbd",
+   "size": 54517503,
+   "url": "https://cdn.modrinth.com/data/fM515JnW/versions/4sj0l48C/AmbientSounds_FORGE_v6.4.1_mc1.20.1.jar",
+   "mirrors": [],
+   "name": "AmbientSounds"
+  },
+  {
+   "path": "mods/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
+   "sha1": "a8f6599957530576aa1d36a259fa44bfec5ad932",
+   "size": 1145058,
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/9rOgHPOe/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
+   "mirrors": [],
+   "name": "CreativeCore"
+  },
+  {
+   "path": "mods/Presence Footsteps [FORGE] 1.0.0.jar",
+   "sha1": "91feec51849155988b3a0f61431a655b51d2843a",
+   "size": 5567573,
+   "url": "https://cdn.modrinth.com/data/dLfueQtY/versions/mru6MmJT/Presence%20Footsteps%20%5BFORGE%5D%201.0.0.jar",
+   "mirrors": [],
+   "name": "Presence Footsteps (Forge)"
+  },
+  {
+   "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
+   "sha1": "61952fb248a9689fe46d5ffb223fcc41e31fef1a",
+   "size": 536782,
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
+   "mirrors": [],
+   "name": "waystones-forge-1.20.1-14.1.21.jar"
+  },
+  {
+   "path": "mods/balm-forge-1.20.1-7.3.44.jar",
+   "sha1": "dae7e647fc54609e66e4f910931be65776352b72",
+   "size": 561741,
+   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar",
+   "mirrors": [],
+   "name": "balm-forge-1.20.1-7.3.44.jar"
+  },
+  {
+   "path": "mods/DoggyTalentsNext-1.20.1-1.19.4-beta1.jar",
+   "sha1": "d0c98b8b767f70c3502c3b2f7a70861d1b38b190",
+   "size": 11289622,
+   "url": "https://cdn.modrinth.com/data/oXgmplvv/versions/rLPNhPkU/DoggyTalentsNext-1.20.1-1.19.4-beta1.jar",
+   "mirrors": [],
+   "name": "DoggyTalentsNext-1.20.1-1.19.4-beta1.jar"
+  },
+  {
+   "path": "mods/Ribbits-1.20.1-Forge-3.0.5.jar",
+   "sha1": "5cc73d3399248300a188164406cd801cc4ae00b3",
+   "size": 2223589,
+   "url": "https://cdn.modrinth.com/data/8YcE8y4T/versions/RCsQFeua/Ribbits-1.20.1-Forge-3.0.5.jar",
+   "mirrors": [],
+   "name": "Ribbits-1.20.1-Forge-3.0.5.jar"
+  },
+  {
+   "path": "mods/cosmeticarmorreworked-1.20.1-v1a.jar",
+   "sha1": "afd9fa3fe95e8c086e8d439df403ed1e5ea5cbea",
+   "size": 88752,
+   "url": "https://mediafilez.forgecdn.net/files/4600/191/cosmeticarmorreworked-1.20.1-v1a.jar",
+   "mirrors": [],
+   "name": "cosmeticarmorreworked-1.20.1-v1a.jar"
+  },
+  {
+   "path": "mods/crittersandcompanions-forge-1.20.1-2.7.2.jar",
+   "sha1": "1b9f60ab992604f2751442fd0fb248419b3a2bab",
+   "size": 2113043,
+   "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/fGklnhZz/crittersandcompanions-forge-1.20.1-2.7.2.jar",
+   "mirrors": [],
+   "name": "crittersandcompanions-forge-1.20.1-2.7.2.jar"
+  },
+  {
+   "path": "mods/endrem_forge-5.3.3-R-1.20.1.jar",
+   "sha1": "b4df41de8439e834a493fe59842709ef33ecfa82",
+   "size": 889634,
+   "url": "https://cdn.modrinth.com/data/ZJTGwAND/versions/SQS2aSUl/endrem_forge-5.3.3-R-1.20.1.jar",
+   "mirrors": [],
+   "name": "endrem_forge-5.3.3-R-1.20.1.jar"
+  },
+  {
+   "path": "mods/forbidden_arcanus-1.20.1-2.2.6.jar",
+   "sha1": "eefcb28a80c6a8e42d452b2caf232a49a40f7b3c",
+   "size": 2783387,
+   "url": "https://cdn.modrinth.com/data/MdlnLS7Q/versions/1GswR5qC/forbidden_arcanus-1.20.1-2.2.6.jar",
+   "mirrors": [],
+   "name": "forbidden_arcanus-1.20.1-2.2.6.jar"
+  },
+  {
+   "path": "mods/handcrafted-forge-1.20.1-3.0.6.jar",
+   "sha1": "f1b9a009529134c736c59d6d192d53a4a25e5e5f",
+   "size": 7111059,
+   "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/N7wZwOFy/handcrafted-forge-1.20.1-3.0.6.jar",
+   "mirrors": [],
+   "name": "handcrafted-forge-1.20.1-3.0.6.jar"
+  },
+  {
+   "path": "mods/immersive_melodies-0.8.6+1.20.1-forge.jar",
+   "sha1": "ca2caeafd9c6d13e96b4902d6cd436dd1d414891",
+   "size": 5571601,
+   "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/lnW6kpez/immersive_melodies-0.8.6%2B1.20.1-forge.jar",
+   "mirrors": [],
+   "name": "immersive_melodies-0.8.6+1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/letsdo-API-forge-1.2.15-forge.jar",
+   "sha1": "a261043a45097d861a13a63ebdbb0ca350e06a63",
+   "size": 1440591,
+   "url": "https://cdn.modrinth.com/data/4XJZeZbM/versions/uEaTMht9/letsdo-API-forge-1.2.15-forge.jar",
+   "mirrors": [],
+   "name": "letsdo-API-forge-1.2.15-forge.jar"
+  },
+  {
+   "path": "mods/letsdo-bakery-forge-1.1.15.jar",
+   "sha1": "c5cd44088089fca03f3291b851dcb0d00018fecb",
+   "size": 1539376,
+   "url": "https://cdn.modrinth.com/data/WFwYiVoG/versions/Jo8EwiDR/letsdo-bakery-forge-1.1.15.jar",
+   "mirrors": [],
+   "name": "letsdo-bakery-forge-1.1.15.jar"
+  },
+  {
+   "path": "mods/letsdo-beachparty-forge-2.0.3.jar",
+   "sha1": "7348f2a932c425a23c8950cb2956e11c32afb340",
+   "size": 7463557,
+   "url": "https://cdn.modrinth.com/data/GyKzAh3l/versions/b3xwehb1/letsdo-beachparty-forge-2.0.3.jar",
+   "mirrors": [],
+   "name": "letsdo-beachparty-forge-2.0.3.jar"
+  },
+  {
+   "path": "mods/letsdo-candlelight-forge-1.2.13.jar",
+   "sha1": "1e85017167d6d2bef711f9d367cad87658176821",
+   "size": 2618138,
+   "url": "https://cdn.modrinth.com/data/mPND0Adp/versions/ImuP9F4N/letsdo-candlelight-forge-1.2.13.jar",
+   "mirrors": [],
+   "name": "letsdo-candlelight-forge-1.2.13.jar"
+  },
+  {
+   "path": "mods/mahoutsukai-1.20.1-v1.34.74.jar",
+   "sha1": "b1c6a9adeebe81e1d14da9856e7def4f27c23302",
+   "size": 4025693,
+   "url": "https://cdn.modrinth.com/data/7jOxn6qJ/versions/iP9fAEwX/mahoutsukai-1.20.1-v1.34.74.jar",
+   "mirrors": [],
+   "name": "mahoutsukai-1.20.1-v1.34.74.jar"
+  },
+  {
+   "path": "mods/observable-4.4.2.jar",
+   "sha1": "c8a0ae25512d0cedef478df411c87e43703ae237",
+   "size": 470536,
+   "url": "https://cdn.modrinth.com/data/VYRu7qmG/versions/QtSVNyjm/observable-4.4.2.jar",
+   "mirrors": [],
+   "name": "observable-4.4.2.jar"
+  },
+  {
+   "path": "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+   "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0",
+   "size": 188661,
+   "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/9F4NGhGR/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+   "mirrors": [],
+   "name": "packetfixer-3.3.2-1.18-1.20.4-merged.jar"
+  },
+  {
+   "path": "mods/table_top_craft-forge-1.20.1-6.1.2.jar",
+   "sha1": "c833b6cc08573029670cee326cb684c2ba344818",
+   "size": 1466790,
+   "url": "https://cdn.modrinth.com/data/IO0hAHwQ/versions/TSPHNuY1/table_top_craft-forge-1.20.1-6.1.2.jar",
+   "mirrors": [],
+   "name": "table_top_craft-forge-1.20.1-6.1.2.jar"
+  },
+  {
+   "path": "mods/valhelsia_core-forge-1.20.1-1.1.2.jar",
+   "sha1": "5e88feef805d15ffbe3c0918f53d6ed213a7dc6a",
+   "size": 203313,
+   "url": "https://cdn.modrinth.com/data/HsdNFinx/versions/eP3L8E7C/valhelsia_core-forge-1.20.1-1.1.2.jar",
+   "mirrors": [],
+   "name": "valhelsia_core-forge-1.20.1-1.1.2.jar"
+  },
+  {
+   "path": "mods/xercapaint-1.20.1-3.0.0.jar",
+   "sha1": "cba5dad19f3ffdff9910c1d8fc0daf4533389c9c",
+   "size": 621870,
+   "url": "https://cdn.modrinth.com/data/YOs4tZea/versions/xE7FXVIA/xercapaint-1.20.1-3.0.0.jar",
+   "mirrors": [],
+   "name": "xercapaint-1.20.1-3.0.0.jar"
+  },
+  {
+   "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+   "sha1": "644731e321c53a35a0b3177a3cc6347fe38002f4",
+   "size": 1105891,
+   "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar",
+   "mirrors": [],
+   "name": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar"
+  },
+  {
+   "path": "kubejs/assets/dragonmounts/lang/ru_ru.json",
+   "sha1": "c5295ebba1b8977ec7a8c26d7917a771a1c986d0",
+   "size": 3756,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/dragonmounts/lang/ru_ru.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/ftbquests/ftb_quests_theme.txt",
+   "sha1": "790381e0828a9b11f82dd18a92847eec33275383",
+   "size": 1111,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/ftbquests/ftb_quests_theme.txt",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/blockstates/duel_table.json",
+   "sha1": "e76b80abd6938df371514c31f45d366109a324a4",
+   "size": 81,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/blockstates/duel_table.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/blockstates/roulette_table.json",
+   "sha1": "6b83e9a51809fbabe1cccf863bff3cace8b3e9e9",
+   "size": 85,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/blockstates/roulette_table.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/blockstates/slot_machine.json",
+   "sha1": "e52279ea3fdbf0a955ff7d2808950df92382f1ae",
+   "size": 83,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/blockstates/slot_machine.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/lang/en_us.json",
+   "sha1": "a45afe57a7ba6c7bc5833d550aeba2eaef38471b",
+   "size": 5862,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/lang/en_us.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/lang/ru_ru.json",
+   "sha1": "29d54b575a8dd20cd08a49caa4ec16b179f144c1",
+   "size": 7775,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/lang/ru_ru.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/models/block/duel_table.json",
+   "sha1": "c4b84fa280d53274035b62f44e3e2ac2650c3324",
+   "size": 369,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/models/block/duel_table.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/models/block/roulette_table.json",
+   "sha1": "c83725c0954d2b5c2ddf2157dc348c947b83c83a",
+   "size": 397,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/models/block/roulette_table.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/models/block/slot_machine.json",
+   "sha1": "34399c3734cc38bed7f25346fbeaa9588bfe9da7",
+   "size": 385,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/models/block/slot_machine.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/models/item/archmage_silent_seal.json",
+   "sha1": "6dd0107c9b3218ec4fbf2a153f0d2a38d117b2cc",
+   "size": 95,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/models/item/archmage_silent_seal.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/models/item/duel_table.json",
+   "sha1": "2f99f9e436371c25bc70494f981b057a5ede0141",
+   "size": 42,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/models/item/duel_table.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/models/item/roulette_table.json",
+   "sha1": "aeb4d99515f6440f6c86798d8a40932244ada995",
+   "size": 46,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/models/item/roulette_table.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/models/item/slot_machine.json",
+   "sha1": "f9d253a8e1e81949eac24a1a0bdd1a310c7d748f",
+   "size": 44,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/models/item/slot_machine.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/block/duel_table_side.png",
+   "sha1": "89736fe2bf69a9468cd6829ed702d6866a4b2f4c",
+   "size": 224,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/duel_table_side.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/block/duel_table_top.png",
+   "sha1": "59fec0a7f3654e2052088f4b6061a3af725ed5e6",
+   "size": 234,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/duel_table_top.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/block/roulette_table_side.png",
+   "sha1": "fd46e3d72a0c6a98c6e72a3ccdf93f102edfd3e8",
+   "size": 187,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/roulette_table_side.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/block/roulette_table_top.png",
+   "sha1": "83bc8d8e2bb6090f67fe5c4e4134b90e820e7150",
+   "size": 308,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/roulette_table_top.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/block/slot_machine_front.png",
+   "sha1": "19b75e84054abf521f33d5dc28820c6a6c7ab1fe",
+   "size": 284,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/slot_machine_front.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/block/slot_machine_side.png",
+   "sha1": "7ed1d5d3484af338eb81a1014da7cd3ae03efcf7",
+   "size": 185,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/slot_machine_side.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/block/slot_machine_top.png",
+   "sha1": "454bc0d88cd8ec7b10f26f82df6ae0bfc91e8090",
+   "size": 200,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/slot_machine_top.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/aether_catalyst.png",
+   "sha1": "4fc04edf74d843f5d852320a2c4113e56e07876b",
+   "size": 227,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/aether_catalyst.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/anomaly_catalyst.png",
+   "sha1": "240310bdaf2665dbd5738fab8eb46a15aa1781a9",
+   "size": 270,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/anomaly_catalyst.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/arcane_awakening_crystal.png",
+   "sha1": "3a3ba08117634f54e1c4396666a4af55d483b03c",
+   "size": 259,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/arcane_awakening_crystal.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/archmage_silent_seal.png",
+   "sha1": "61f944cc9adc7936931187177e713838d0bd1e8e",
+   "size": 372,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/archmage_silent_seal.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/astral_crystal.png",
+   "sha1": "4710e9afa791542116d04c351ac90ff8f0372e67",
+   "size": 281,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/astral_crystal.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/aura_notes.png",
+   "sha1": "560d4ab372ea2db14982ea58c71338f83cbd94aa",
+   "size": 200,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/aura_notes.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/aura_petals.png",
+   "sha1": "9becc71297df03cf43cec22767e1314d9dd7ebdf",
+   "size": 201,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/aura_petals.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/aura_sparks.png",
+   "sha1": "b6593e1e5d063be126f6a4d3c41bb66d8f35d214",
+   "size": 197,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/aura_sparks.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/aura_stars.png",
+   "sha1": "bd32f5e361cce497eecf0433a60a83428cf0e3dd",
+   "size": 202,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/aura_stars.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/blood_oath_scroll.png",
+   "sha1": "08ddf5ddc91ecbb6510643da26512c6d829d00e1",
+   "size": 238,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/blood_oath_scroll.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/blue_crystal.png",
+   "sha1": "033b8b6ae88bd86c1f8169c9325561ebc563462e",
+   "size": 271,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/blue_crystal.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/boss_lure.png",
+   "sha1": "8a01318af05e9db25b652772990a250376cf0e37",
+   "size": 224,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/boss_lure.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/capsule_beacon.png",
+   "sha1": "12e92c32cf90205ae5f7312ac4b1e54d57dd0055",
+   "size": 236,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/capsule_beacon.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/capsule_compass.png",
+   "sha1": "b4d06fcde7002bbdd50a50cdce5580da1d876fa1",
+   "size": 283,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/capsule_compass.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/card_common.png",
+   "sha1": "4610ed73ac2112e5e07513ed28e08dee0f413565",
+   "size": 192,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_common.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/card_epic.png",
+   "sha1": "d3358625f28b50c9913e193f6aa4e125570c6078",
+   "size": 191,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_epic.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/card_legendary.png",
+   "sha1": "143ab4479ac85feebc0e6a80a3a7ef5f4b02db82",
+   "size": 193,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_legendary.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/card_pack_basic.png",
+   "sha1": "5d9d65a66dbd5da0ba57b419355b8e99884d4468",
+   "size": 183,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_pack_basic.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/card_pack_holo.png",
+   "sha1": "353b8c249358435a182d08f5c1cd9d63c4fa8f64",
+   "size": 182,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_pack_holo.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/card_rare.png",
+   "sha1": "343c8d633c0e2fa257045e5147e9b979fe19d528",
+   "size": 193,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_rare.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/chrono_capacitor.png",
+   "sha1": "7bb0c15050cb2fdd042a003291bd5f8fe349e5c2",
+   "size": 258,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/chrono_capacitor.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/clear_antidote.png",
+   "sha1": "6eda0d18457dd6ae40b50df1ee80ecc3bf56082a",
+   "size": 239,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/clear_antidote.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/coffee_espresso.png",
+   "sha1": "1aff39d7107df148b706ed4a64f341aae0ef05c1",
+   "size": 146,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/coffee_espresso.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/coffee_latte.png",
+   "sha1": "e0f28e3b6f871b8d0783b4ff0c35c0c4068845e2",
+   "size": 143,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/coffee_latte.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/combo_cafe.png",
+   "sha1": "72457aa6d811c3625fef5ff54ddca5d4d399e426",
+   "size": 233,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/combo_cafe.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/combo_gift.png",
+   "sha1": "af71e68e1e05769641021baaa6136db393d6e229",
+   "size": 235,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/combo_gift.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/combo_street.png",
+   "sha1": "8903b353b991593a13400857c510dc9343c1e92c",
+   "size": 235,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/combo_street.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/deep_lantern.png",
+   "sha1": "0364fc8305e622af8761a2046f1cfaa71c7dac0e",
+   "size": 209,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/deep_lantern.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/drink_bubble_tea.png",
+   "sha1": "c90969746b9ea6852c3c584169f47bc0715a1bbb",
+   "size": 184,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/drink_bubble_tea.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/elixir_giant.png",
+   "sha1": "d627adef4164cd38e0a9ef74ba0b949b02bc0c43",
+   "size": 202,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/elixir_giant.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/elixir_mini.png",
+   "sha1": "9a1bdb2cb4a5b4d51dccdbedc67afcb92f80c378",
+   "size": 196,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/elixir_mini.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/elixir_normal.png",
+   "sha1": "b36299e71e4e64c0cfa5e616704a798599ec3d36",
+   "size": 201,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/elixir_normal.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/energy_berry.png",
+   "sha1": "7eaf3718b04f278fd462dc0535ab18e75c89af83",
+   "size": 194,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/energy_berry.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/energy_classic.png",
+   "sha1": "2f5a7b624d6f1fcb783ef75bf0aff19d16081f9d",
+   "size": 211,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/energy_classic.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/energy_mana.png",
+   "sha1": "354b1189e1c844af1f91186092b2f5f1feeb8284",
+   "size": 195,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/energy_mana.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/energy_techno.png",
+   "sha1": "9a02604bf32a0761c2f37387a9d3297bbb1fbc35",
+   "size": 194,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/energy_techno.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/ether_pollen.png",
+   "sha1": "722baa22a4ab0a84f46d395aeb99fa3929e073f6",
+   "size": 222,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ether_pollen.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/forbidden_brew.png",
+   "sha1": "8e0f1ba31e92b47c9731ba8aaa22054984f6f95e",
+   "size": 227,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/forbidden_brew.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/harmony_charm.png",
+   "sha1": "9247dc97105ed0f074cb096e310712f273e56dfe",
+   "size": 214,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/harmony_charm.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/harmony_core.png",
+   "sha1": "f0ea68c7d911ed184b4a401059bb1260e99ee377",
+   "size": 345,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/harmony_core.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_academy_boots.png",
+   "sha1": "b9a375b216b6647e1829e823832e33225ff7f5ac",
+   "size": 141,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_academy_boots.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_academy_chestplate.png",
+   "sha1": "e3d57d5740e59e6c3e8fd6acee1854c537e96fbf",
+   "size": 191,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_academy_chestplate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_academy_helmet.png",
+   "sha1": "38c400652e65330d6e020fb321c3ee38bf090c6a",
+   "size": 131,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_academy_helmet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_academy_leggings.png",
+   "sha1": "d6c4e478fbd60ddf57d5542f56eee22373e547d9",
+   "size": 145,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_academy_leggings.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_barista_boots.png",
+   "sha1": "dc4d7f44a911345498ce6fca2cf9c3f01665fa4d",
+   "size": 148,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_barista_boots.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_barista_chestplate.png",
+   "sha1": "e53fcb4e54647298c08da959a47bd44cae3f4034",
+   "size": 185,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_barista_chestplate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_barista_helmet.png",
+   "sha1": "da0c43a8087d623ff50c7c38584d63bbb65d1eaa",
+   "size": 155,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_barista_helmet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_barista_leggings.png",
+   "sha1": "2042308f63012a6e31e5940c15db2a70ff1224cb",
+   "size": 145,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_barista_leggings.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_chef_boots.png",
+   "sha1": "fa2cc5ec9bf6b4b61e86ec81ffdd6dfe06f8c7ea",
+   "size": 143,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_chef_boots.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_chef_chestplate.png",
+   "sha1": "a7792eda93136b6d16a91b1bede9b5ea6f48882b",
+   "size": 185,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_chef_chestplate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_chef_helmet.png",
+   "sha1": "b1a782b280febf7a119826961cabd1c267ad2e56",
+   "size": 153,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_chef_helmet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_chef_leggings.png",
+   "sha1": "572c9e44acb4d669b6e8cb12343fd146cb2b54de",
+   "size": 133,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_chef_leggings.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_cyber_tech_boots.png",
+   "sha1": "4130e35526e4751c322a125ae72c167654dbebbe",
+   "size": 144,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_cyber_tech_boots.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_cyber_tech_chestplate.png",
+   "sha1": "470a32d9bdac838c24b19b9e6b361bd88fd61f7d",
+   "size": 191,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_cyber_tech_chestplate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_cyber_tech_helmet.png",
+   "sha1": "f3528c42018a03f6e9aff71d61c711c4af0dc06e",
+   "size": 132,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_cyber_tech_helmet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_cyber_tech_leggings.png",
+   "sha1": "ec991fff54d62fc270a916d1d216bce1881c92fe",
+   "size": 148,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_cyber_tech_leggings.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_ninja_boots.png",
+   "sha1": "b03d351093eb2024f30e886207ae2e18ff19b3fe",
+   "size": 154,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_ninja_boots.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_ninja_chestplate.png",
+   "sha1": "1c41011e25af512d969028c435917f95c1d38bc2",
+   "size": 225,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_ninja_chestplate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_ninja_helmet.png",
+   "sha1": "de5fd17e0f1c66aa9863aa22191d8931c9a08e5b",
+   "size": 152,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_ninja_helmet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_ninja_leggings.png",
+   "sha1": "49f12f64d91158267099012745aa71f72ea14aa4",
+   "size": 141,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_ninja_leggings.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_pajama_boots.png",
+   "sha1": "56cdf18d028805607d176cbf67aa81e0d06ebc72",
+   "size": 144,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pajama_boots.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_pajama_chestplate.png",
+   "sha1": "3f5abdd2f310670554e82b84dd7f4c866d9e9d3d",
+   "size": 215,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pajama_chestplate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_pajama_helmet.png",
+   "sha1": "d47bbed73c5fba142314c7fc779f5c0b2e1afad3",
+   "size": 162,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pajama_helmet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_pajama_leggings.png",
+   "sha1": "ab9f6c96aa39d633258253e98532c9012c893f0c",
+   "size": 148,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pajama_leggings.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_pirate_boots.png",
+   "sha1": "a7e0bc6d16e03ad0fcd163f8743238504e71b4e8",
+   "size": 154,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pirate_boots.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_pirate_chestplate.png",
+   "sha1": "affbef1c559d64752e5f10d4c904c637af81b4ca",
+   "size": 216,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pirate_chestplate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_pirate_helmet.png",
+   "sha1": "2e4c12ac6ffd6d1769067ffe5d183234853d528d",
+   "size": 155,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pirate_helmet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_pirate_leggings.png",
+   "sha1": "33a76cca7dc47736f063d2c609dc621430a932a8",
+   "size": 148,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pirate_leggings.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_streetwear_boots.png",
+   "sha1": "e67df7103b79998fdcbf6a775395919ad4044365",
+   "size": 149,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_streetwear_boots.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_streetwear_chestplate.png",
+   "sha1": "aa9feb80fa0d195d27e1922f568b8f1792ffbd36",
+   "size": 197,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_streetwear_chestplate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_streetwear_helmet.png",
+   "sha1": "ef8ade299625acd1c86673403b8bdc096f8114d9",
+   "size": 142,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_streetwear_helmet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_streetwear_leggings.png",
+   "sha1": "f57762551eea1437e9b5b537c4845bea0d63075d",
+   "size": 150,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_streetwear_leggings.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_suit_boots.png",
+   "sha1": "a117fcb5a9531225e5c5ebdd9c1b1f424a95f811",
+   "size": 153,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_suit_boots.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_suit_chestplate.png",
+   "sha1": "13a6f9b1092bd7c72091864b2d1f34e85f71aef4",
+   "size": 191,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_suit_chestplate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_suit_helmet.png",
+   "sha1": "056778ff52bab0460f7aca6ba1ed236a2205d87d",
+   "size": 136,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_suit_helmet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_suit_leggings.png",
+   "sha1": "5444ec0c17337cd12c8fbee64927ad68e029a8a9",
+   "size": 141,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_suit_leggings.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_void_mage_boots.png",
+   "sha1": "c722eb8e9691bbb60c7341687329682921a6ac84",
+   "size": 148,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_void_mage_boots.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_void_mage_chestplate.png",
+   "sha1": "bac4de0704818dac8e43747962f0e58aaf960438",
+   "size": 203,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_void_mage_chestplate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_void_mage_helmet.png",
+   "sha1": "255492ccfd233e2cbb2c0428d17b8d59d1f79f2f",
+   "size": 155,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_void_mage_helmet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/outfit_void_mage_leggings.png",
+   "sha1": "12b30ae2aaeca1fe63dc0473bca0c32127865626",
+   "size": 147,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_void_mage_leggings.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/pollen_pouch.png",
+   "sha1": "f757842d92ae9f70014f8d9cd79d20fa4ea1d689",
+   "size": 225,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/pollen_pouch.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/pure_concentrate.png",
+   "sha1": "9c8b8ba916410c0194194cdc1d923ea31a4af9d7",
+   "size": 222,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/pure_concentrate.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/raw_reagent.png",
+   "sha1": "a94a0cf567e51118d74e9fefd841d4afeb6fc8aa",
+   "size": 211,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/raw_reagent.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/relic_cache.png",
+   "sha1": "1aabb074f1d22a97add8d40c66f53d5f02f10c82",
+   "size": 200,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/relic_cache.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/ritual_ether_night.png",
+   "sha1": "6ef349ce05ddf3a7ee96ea19022b9a46b66c9897",
+   "size": 245,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_ether_night.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/ritual_harvest_blessing.png",
+   "sha1": "aa0ca0a26297f4ba7f519d221f9a0d15f9fd7b85",
+   "size": 249,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_harvest_blessing.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/ritual_mist_veil.png",
+   "sha1": "021c7deb0cab1bcd0092f17dd7155699d39be07c",
+   "size": 245,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_mist_veil.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/ritual_storm_seal.png",
+   "sha1": "34092e17daab8099c07c207cf1d4ff03b1455536",
+   "size": 231,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_storm_seal.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/roulette_revolver.png",
+   "sha1": "35edbecc0864b31a9e0dde4a56c4d81d7a9de8d6",
+   "size": 219,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/roulette_revolver.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/school_focus.png",
+   "sha1": "d39fbf5980a7eed6bf66de2238825b6116be90b4",
+   "size": 215,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/school_focus.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/shawarma_classic.png",
+   "sha1": "c003e03084f6bf5832973be515d1f987afede0fe",
+   "size": 272,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/shawarma_classic.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/shawarma_royal.png",
+   "sha1": "ea79d585269284f7d698d4b8cff33a5c84aec51e",
+   "size": 272,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/shawarma_royal.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/shawarma_spicy.png",
+   "sha1": "a72edeec4410c06b89db8d7da9f45bd0ec6ee955",
+   "size": 275,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/shawarma_spicy.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/star_engine.png",
+   "sha1": "c90623c1d67a97b8f857b7a7bf7501e785ad5f16",
+   "size": 258,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/star_engine.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/street_burger.png",
+   "sha1": "1c3ed9a4f42df5d754741d95242b943c55bf3066",
+   "size": 189,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/street_burger.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/synth_brick.png",
+   "sha1": "c85349c4338f7552efe3a3057d21f7b9577012a5",
+   "size": 172,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/synth_brick.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/synth_powder.png",
+   "sha1": "a4e31c5bc6cfd0777a5e16e1a5fe29bfd6a58165",
+   "size": 201,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/synth_powder.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/tea_matcha.png",
+   "sha1": "506103177b1ce025ea875d8b821b3f6367468ce2",
+   "size": 144,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/tea_matcha.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/tech_reforge_module.png",
+   "sha1": "c6a216553c824ecca2622e7c0e989ef988193886",
+   "size": 220,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/tech_reforge_module.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/unity_elixir.png",
+   "sha1": "232118b9fa45f5a5189b773004fb5260bc0d4d0a",
+   "size": 250,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/unity_elixir.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/void_token.png",
+   "sha1": "2fd0b5837c64104b98b1e9c52a4e6c0d8f861592",
+   "size": 273,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/void_token.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_academy_layer_1.png",
+   "sha1": "76d24c00be48942aadb113eb4443746c9d361629",
+   "size": 295,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_academy_layer_1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_academy_layer_2.png",
+   "sha1": "bf5b8f46c43531aab2a214d4b7f5810c14608fed",
+   "size": 193,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_academy_layer_2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_barista_layer_1.png",
+   "sha1": "ea3e89cad33e01d264cdecfa9674933e645bb20d",
+   "size": 316,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_barista_layer_1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_barista_layer_2.png",
+   "sha1": "4fed798a092350132bea75566bb3d940cbe06293",
+   "size": 196,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_barista_layer_2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_chef_layer_1.png",
+   "sha1": "969ca1bdbf95e8405341aea62c35c42af170c343",
+   "size": 308,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_chef_layer_1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_chef_layer_2.png",
+   "sha1": "393d0f8276200ce190e0671a24a496ca1f231e0f",
+   "size": 191,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_chef_layer_2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_cyber_tech_layer_1.png",
+   "sha1": "2f1a22e93d4194ac621b79dacff9149bbd099c81",
+   "size": 310,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_cyber_tech_layer_1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_cyber_tech_layer_2.png",
+   "sha1": "06de105add1db2fd2b540a4d03a04d280acd09c9",
+   "size": 201,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_cyber_tech_layer_2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_ninja_layer_1.png",
+   "sha1": "612d6f5a7def9df69ab890da52739223a20f3fcc",
+   "size": 359,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_ninja_layer_1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_ninja_layer_2.png",
+   "sha1": "c0eeb50dae9bfbea814edaf3d3fb6934b2ac9bbd",
+   "size": 204,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_ninja_layer_2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_pajama_layer_1.png",
+   "sha1": "778e7744c269e14403941662be36bf31b244d9e2",
+   "size": 325,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_pajama_layer_1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_pajama_layer_2.png",
+   "sha1": "9d59c9940afa5239b3838b00ac71dea8039866e7",
+   "size": 194,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_pajama_layer_2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_pirate_layer_1.png",
+   "sha1": "b2ff76b22a850b94e52e136457fa9b1b5591e9c5",
+   "size": 371,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_pirate_layer_1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_pirate_layer_2.png",
+   "sha1": "706ec295896a24fadba4f771be898f13eb3c7cea",
+   "size": 194,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_pirate_layer_2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_streetwear_layer_1.png",
+   "sha1": "22815a55013f216071e6c12a09ff339ca2372936",
+   "size": 333,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_streetwear_layer_1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_streetwear_layer_2.png",
+   "sha1": "31017c0b4618e1056be619451902ac440beb157b",
+   "size": 190,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_streetwear_layer_2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_suit_layer_1.png",
+   "sha1": "8d8a7d01091147848229e6e41bcfd7b193879b8d",
+   "size": 336,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_suit_layer_1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_suit_layer_2.png",
+   "sha1": "a207a61db5952e0c4739fda3033513022b91f9d9",
+   "size": 194,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_suit_layer_2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_void_mage_layer_1.png",
+   "sha1": "54e54e7944841cad7ff79a7d85c9bf70427d997a",
+   "size": 306,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_void_mage_layer_1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/models/armor/outfit_void_mage_layer_2.png",
+   "sha1": "c85a6b1643c24eaf39cab267c07787c7c717ed6c",
+   "size": 194,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/models/armor/outfit_void_mage_layer_2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/sounds.json",
+   "sha1": "4e7a09103624236df7fed33ed5106a04f13e9c30",
+   "size": 1163,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/sounds.json",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/sounds/intro/l01.ogg",
+   "sha1": "27d00a93d3ea6f82ac7988b6725c17ef778182d9",
+   "size": 211231,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/sounds/intro/l01.ogg",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/sounds/intro/l02.ogg",
+   "sha1": "ffeee89979ccfb8e4c32955278a4848bc150deed",
+   "size": 99610,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/sounds/intro/l02.ogg",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/sounds/intro/l03.ogg",
+   "sha1": "413370b3486063ee596ddeb1312c97580611433e",
+   "size": 224261,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/sounds/intro/l03.ogg",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/sounds/intro/l04.ogg",
+   "sha1": "014c1c66e52111699e39da398eefcb0c5c65111e",
+   "size": 147963,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/sounds/intro/l04.ogg",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/sounds/intro/l05.ogg",
+   "sha1": "5c26dadb4a0d85615f9c13451056bb202cf80938",
+   "size": 138491,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/sounds/intro/l05.ogg",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/sounds/intro/l06.ogg",
+   "sha1": "65388e1cf421e7d9e78e04c13cc53235fae60559",
+   "size": 202938,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/sounds/intro/l06.ogg",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/sounds/intro/l07.ogg",
+   "sha1": "9dd7919ad5bebc3fa49e09adf291538d61bf4e0e",
+   "size": 94975,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/sounds/intro/l07.ogg",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/sounds/intro/l08.ogg",
+   "sha1": "36ac4803bc352d1847134741aabe5f44b992981c",
+   "size": 156011,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/sounds/intro/l08.ogg",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/sounds/intro/l09.ogg",
+   "sha1": "9e093242ed269a7ec96046694d608d7b794d93a0",
+   "size": 182513,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/sounds/intro/l09.ogg",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/letopis_book.png",
+   "sha1": "1be9db30f6f255863a484e535d094a76392bb95f",
+   "size": 21776,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/letopis_book.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/letopis_filler.png",
+   "sha1": "99a3f7c5bd267f91db33996e587606ce0bb352f5",
+   "size": 14204,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/letopis_filler.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/quests_bg.png",
+   "sha1": "828e1666d885f0dec37e5b6efb8eaf3875473bf8",
+   "size": 8277,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/quests_bg.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/guide/lore.png",
+   "sha1": "b5b0adb3da7921fface1a166b5a4e7db36815ab5",
+   "size": 223381,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/guide/lore.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/guide/stage1.png",
+   "sha1": "f1791b8c7bb38e25af46ccbdf54668acbb4b997f",
+   "size": 282091,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/guide/stage1.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/guide/stage2.png",
+   "sha1": "e4702daf69258ec01207da4b85f57c01a7e802d2",
+   "size": 206096,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/guide/stage2.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/guide/stage3.png",
+   "sha1": "654be143a76234911ea840be021ac3c70c0c0435",
+   "size": 151427,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/guide/stage3.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/guide/stage4.png",
+   "sha1": "16d3c62f6b2e2766759125942a8c8d8604088cdd",
+   "size": 146028,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/guide/stage4.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/guide/stage5.png",
+   "sha1": "db0c94ab6f7e3dad15ca2ee51b386411301ab6bf",
+   "size": 233809,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/guide/stage5.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/guide/stage6.png",
+   "sha1": "f99e1e7941cac8cd3c0fdc0772e1cae01f97c3da",
+   "size": 209302,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/guide/stage6.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/guide/stage7.png",
+   "sha1": "9531a1ad5c5e18d8e5109631304ca39cbe1231bb",
+   "size": 175749,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/guide/stage7.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_common_explore.png",
+   "sha1": "11b2f42087015ca5bf06d8f74aacf85dfbd3a9a5",
+   "size": 20435,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_common_explore.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_common_trade.png",
+   "sha1": "27080adaee17d3ba4fc178fd06f92104c04636ee",
+   "size": 21027,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_common_trade.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_first_days.png",
+   "sha1": "3b286716a7f70ee5d46504d66e8d14e8b457031d",
+   "size": 15462,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_first_days.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_guide_bestiary.png",
+   "sha1": "958e6868c44286f95b6cf0f937f35048f7d970b3",
+   "size": 16323,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_guide_bestiary.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_hz_hunt.png",
+   "sha1": "d7ffc249e9d1de6e207f5a895cf52dde186ffd9f",
+   "size": 17122,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_hz_hunt.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_hz_skydeep.png",
+   "sha1": "bf930f467b4c09a4a4255bccc9e5236a8b167f6e",
+   "size": 21047,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_hz_skydeep.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_hz_space.png",
+   "sha1": "2e3648b6c3abeaa5acb9c5a521e780d8066e377f",
+   "size": 19506,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_hz_space.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_hz_tavern.png",
+   "sha1": "a4a8d26f5df2f4939e53b5cb7ea3047367ff1d2e",
+   "size": 22765,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_hz_tavern.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_hz_trade.png",
+   "sha1": "e0d201aaf6d77ea17ded6a8e947de4a6698b4e23",
+   "size": 21932,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_hz_trade.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_intro.png",
+   "sha1": "c9e70d8eac54b0ddcd574b17b01369d2163005bb",
+   "size": 19545,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_intro.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_mage_ars.png",
+   "sha1": "50b4a3c7f310b0068dc3d77711523e4b5ca3ecf1",
+   "size": 17071,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_mage_ars.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_mage_blood.png",
+   "sha1": "b2c8300d2a162ec12c4382b171b4168b17054636",
+   "size": 19613,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_mage_blood.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_mage_botania.png",
+   "sha1": "858a7589b1950890d07dcb4cb6270b37522b8e1c",
+   "size": 13497,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_mage_botania.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_mage_calling.png",
+   "sha1": "c814b1fee66e01d0e1dea806a90015ff2f9e2622",
+   "size": 16635,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_mage_calling.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_mage_dragons.png",
+   "sha1": "babe3f035911c28ef934c9071b6f7b6e452bdb75",
+   "size": 15909,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_mage_dragons.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_mage_hex.png",
+   "sha1": "dffc4c645221e448a9c93a2f2f356c4827f0da69",
+   "size": 17673,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_mage_hex.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_mage_irons.png",
+   "sha1": "aa68d035f3f6662a8fbb4e985afeb4d6c245037c",
+   "size": 15985,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_mage_irons.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_mage_malum.png",
+   "sha1": "deefd01d9d39ed20e1df69fc7a966485bc6796c7",
+   "size": 13398,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_mage_malum.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_mage_occult.png",
+   "sha1": "596c3e89eb6d9b3f4cffc4851082627e8224de8c",
+   "size": 15019,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_mage_occult.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_tech_arms.png",
+   "sha1": "f0dde9b594b55573b1e44696c1d9225f71cfa4d5",
+   "size": 18397,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_tech_arms.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_tech_calling.png",
+   "sha1": "67298ae2d0b1b45eea7003e41909ca476f4dc84a",
+   "size": 17325,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_tech_calling.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_tech_create.png",
+   "sha1": "74ba6854a5f27e0af0f31564b277f3f91c097b14",
+   "size": 12763,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_tech_create.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_tech_ie.png",
+   "sha1": "7e2a58666112dbbfb8393cdcda10b0389fad6607",
+   "size": 17196,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_tech_ie.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_tech_mek.png",
+   "sha1": "763e9cbdf46750465e0b5ca1c12537f6d83951de",
+   "size": 17957,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_tech_mek.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/quests/banner_tech_sky.png",
+   "sha1": "f7b6f5fab7d077e66c2760b3832a679f9f0d6c80",
+   "size": 16193,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/quests/banner_tech_sky.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/client_scripts/tvm_hide.js",
+   "sha1": "2ce4ca7c50a0069e64151499e8e6063c3a0538f4",
+   "size": 141,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/client_scripts/tvm_hide.js",
+   "once": false
+  },
+  {
+   "path": "kubejs/client_scripts/tvm_keys.js",
+   "sha1": "a6b411c67a51b09c6b860fe780f2d6b4f4e7f3bb",
+   "size": 2075,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/client_scripts/tvm_keys.js",
+   "once": false
+  },
+  {
+   "path": "kubejs/client_scripts/tvm_tooltips.js",
+   "sha1": "ad9b60b7cd54de44ee78d735b1783c4a400cf467",
+   "size": 31050,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/client_scripts/tvm_tooltips.js",
+   "once": false
+  },
+  {
+   "path": "kubejs/config/client.properties",
+   "sha1": "f9972092499b2036298693fe655791d9c1446d9a",
+   "size": 375,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/config/client.properties",
+   "once": false
+  },
+  {
+   "path": "kubejs/config/common.properties",
+   "sha1": "dc1cf975bafcc4605f3cc309f3a7a3da2a153d76",
+   "size": 342,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/config/common.properties",
+   "once": false
+  },
+  {
+   "path": "kubejs/config/tvm_keys_done.txt",
+   "sha1": "b2b9d0da803c96ccdd098b0aa79b4c1f0c95fa9f",
+   "size": 17,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/config/tvm_keys_done.txt",
+   "once": false
+  },
+  {
+   "path": "kubejs/startup_scripts/tvm_archmage_seal_startup.js",
+   "sha1": "79affe8e16fb1e1936006105fe43c2119d7ff462",
+   "size": 1753,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/startup_scripts/tvm_archmage_seal_startup.js",
+   "once": false
+  },
+  {
+   "path": "kubejs/startup_scripts/tvm_combat_startup.js",
+   "sha1": "a53c91eebf4f567d10b9de99152403591f291187",
+   "size": 1572,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/startup_scripts/tvm_combat_startup.js",
+   "once": false
+  },
+  {
+   "path": "kubejs/startup_scripts/tvm_guide_key.js",
+   "sha1": "ea514f5504d3c691480c7609ca5bc8ec72eff2ff",
+   "size": 526,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/startup_scripts/tvm_guide_key.js",
+   "once": false
+  },
+  {
+   "path": "kubejs/startup_scripts/tvm_startup.js",
+   "sha1": "0b5299ce2fad595e0c35627e2ba15a4614a61ec9",
+   "size": 20569,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/startup_scripts/tvm_startup.js",
+   "once": false
+  },
+  {
+   "path": "kubejs/startup_scripts/tvm_tiers_data.js",
+   "sha1": "877aa854b34436cb2f0a2f3cff520e40d502423d",
+   "size": 10507,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/startup_scripts/tvm_tiers_data.js",
+   "once": false
+  },
+  {
+   "path": "config/canary.properties",
+   "sha1": "1e8e081cb42db921caea5020d7273bfe0b439b70",
+   "size": 441,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/canary.properties",
+   "once": false
+  },
+  {
+   "path": "config/carryon-common.toml",
+   "sha1": "fe9ef183c6b304694862e329203ed0a672fe2532",
+   "size": 7613,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/carryon-common.toml",
+   "once": false
+  },
+  {
+   "path": "config/hexcasting-common.toml",
+   "sha1": "0c723544ac5ac201536d9de71b20d7014476ca2c",
+   "size": 833,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/hexcasting-common.toml",
+   "once": false
+  },
+  {
+   "path": "config/voicechat-client-note.txt",
+   "sha1": "dcf001c4bdcb2d61c699671e94078ee8fa910c02",
+   "size": 203,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/voicechat-client-note.txt",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/bronze.json",
+   "sha1": "5bf70619a0e73c762922612d27db617b4d60bb09",
+   "size": 553,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/bronze.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/copper.json",
+   "sha1": "53762b77d78be7788d1bba9fb5a03696cfb5e816",
+   "size": 554,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/copper.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/creative.json",
+   "sha1": "8a7ad110235e611d76e9f640525cebd8cb7ff803",
+   "size": 526,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/creative.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/diamond.json",
+   "sha1": "bf5087f570a6bc76ed5e5ea2c9748550d9688b55",
+   "size": 554,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/diamond.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/electrum.json",
+   "sha1": "43c715d2ac23e83fbe21715d1247f0389c55d8d7",
+   "size": 558,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/electrum.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/emerald.json",
+   "sha1": "de9268f037f8726d657b45914c0f71d72a4da5e3",
+   "size": 553,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/emerald.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/gold.json",
+   "sha1": "7621a828af4208e5eecd7cd8169f4abaed844170",
+   "size": 551,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/gold.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/invar.json",
+   "sha1": "b126690f688e575ecfcad1b3a4af1f8343d9ca9e",
+   "size": 553,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/invar.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/iron.json",
+   "sha1": "63249456fed067ba23daf89d32c389e212a32622",
+   "size": 550,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/iron.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/platinum.json",
+   "sha1": "3744050500091166afb40e07ccf97df855d8d7d2",
+   "size": 561,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/platinum.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/silver.json",
+   "sha1": "68dafcbfc2f8c4d618d25d869807800339fadc6c",
+   "size": 553,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/silver.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/steel.json",
+   "sha1": "8a1423fc05d8acdd012158fa4d9e0f2b7b260985",
+   "size": 557,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/steel.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/stone.json",
+   "sha1": "9e8e27ac5419e22881b66cef397f7e9eda3e7ee2",
+   "size": 541,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/stone.json",
+   "once": false
+  },
+  {
+   "path": "config/ironjetpacks/jetpacks/wood.json",
+   "sha1": "0e4f7f7be2c345a13b3db9457b11564e23fe25fd",
+   "size": 544,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/config/ironjetpacks/jetpacks/wood.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/book.json",
+   "sha1": "8d182f4f49ca31ebb92a82eb806edfb75074bd80",
+   "size": 1086,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/book.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/categories/horizons.json",
+   "sha1": "eecfa322dff39d5b6cabda62bd035273e7c32e1f",
+   "size": 301,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/categories/horizons.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/categories/paths.json",
+   "sha1": "0d8bd5d1a8949914790631c8d120f0702a9d929f",
+   "size": 435,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/categories/paths.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/categories/prologue.json",
+   "sha1": "a31e07d518519551e961252e39ef7b181743ef1e",
+   "size": 370,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/categories/prologue.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/categories/rules.json",
+   "sha1": "06840a19b6573bb533ac37efd1ca075c3d8f0bba",
+   "size": 202,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/categories/rules.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/categories/stage1.json",
+   "sha1": "eca72997f6ab8bf39222f662664cc26c8acb554e",
+   "size": 320,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/categories/stage1.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/categories/stage2.json",
+   "sha1": "1bd7f042e690dacb557fdb11fd23f905a02d8812",
+   "size": 274,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/categories/stage2.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/categories/stage3.json",
+   "sha1": "80686bab354022ea63a822d022a3286afff638a8",
+   "size": 264,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/categories/stage3.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/categories/stage4.json",
+   "sha1": "370c43a134f0e8aee9bc5b9869428cf0ca065b13",
+   "size": 280,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/categories/stage4.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/categories/stage5.json",
+   "sha1": "bf254292f22303a1f52b37eb3883ff1b016146e7",
+   "size": 255,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/categories/stage5.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/categories/stage6.json",
+   "sha1": "40bb1701fa116bca5e612be1dbe75d8723d2dd27",
+   "size": 261,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/categories/stage6.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/horizons/contracts.json",
+   "sha1": "831a67425db5c8025e1cdc64c5724bcef20a7873",
+   "size": 1314,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/horizons/contracts.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/horizons/crosspath.json",
+   "sha1": "5490fce1ced2bd0c493a7113bb4a0961ea82555a",
+   "size": 2416,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/horizons/crosspath.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/horizons/dungeons.json",
+   "sha1": "9757af019be73733063c64b759cf5e604be63233",
+   "size": 969,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/horizons/dungeons.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/horizons/events.json",
+   "sha1": "acce0667cf44680701d35895364d09af6899a87f",
+   "size": 1675,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/horizons/events.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/horizons/overview.json",
+   "sha1": "861d09c1473255b4444a5f8fc2b8150e4c29dfd2",
+   "size": 1271,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/horizons/overview.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/horizons/skills.json",
+   "sha1": "e3582a1b5c33e2ec61b1c3d32d90b8ab593673c3",
+   "size": 1044,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/horizons/skills.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/horizons/skydeep.json",
+   "sha1": "0954ffead48a3f583b6a8df2906fe5f6a284280c",
+   "size": 1576,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/horizons/skydeep.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/horizons/space.json",
+   "sha1": "c36ca8cf330212276b62eeddd7de5e562c4058b8",
+   "size": 1553,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/horizons/space.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/horizons/tavern.json",
+   "sha1": "6d9a7a9240d2432f4c1241f896f7975f7e527613",
+   "size": 1441,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/horizons/tavern.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/horizons/titles.json",
+   "sha1": "f270921a5d714c1a0e51f35b8dd7ede35e8193d4",
+   "size": 958,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/horizons/titles.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/paths/callings_mage.json",
+   "sha1": "fcc6f3a9b5aaee55263abf232a80c6567ef689a8",
+   "size": 2179,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/paths/callings_mage.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/paths/callings_tech.json",
+   "sha1": "cc4d9d86fe75f07a7ca9652bc4dff3b9cfcf3d1d",
+   "size": 2053,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/paths/callings_tech.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/paths/law.json",
+   "sha1": "892b4aca2d4d514605bfceb303338a3ee496ca7d",
+   "size": 1315,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/paths/law.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/paths/mage.json",
+   "sha1": "a7c0ac4de932547f15e41f0cce3b27bb9a2b0aa1",
+   "size": 1274,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/paths/mage.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/paths/skills.json",
+   "sha1": "1b337b94197d6c63307839e8615f66beab9052db",
+   "size": 825,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/paths/skills.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/paths/tech.json",
+   "sha1": "156293029296d7d88a45e1e491327c5e97fcc331",
+   "size": 1380,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/paths/tech.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/prologue/capsule.json",
+   "sha1": "314ef2cc1214a896e1186426ec8bd392220ac8a7",
+   "size": 1109,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/prologue/capsule.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/prologue/lore.json",
+   "sha1": "3f8d24969dc35371ffe69aaee815bc8a4233bb69",
+   "size": 2224,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/prologue/lore.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/prologue/welcome.json",
+   "sha1": "faae7b32912398582cc937caf446246b87dd0920",
+   "size": 1731,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/prologue/welcome.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/rules/commands.json",
+   "sha1": "6ffd7ca0499c42c401add7e02670678491b4735c",
+   "size": 1274,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/rules/commands.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/rules/help.json",
+   "sha1": "54a688667a4901e2257d1cf3a0bc1c9802f5f43d",
+   "size": 635,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/rules/help.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/rules/keys.json",
+   "sha1": "01b9cb28bf9da09f5aa8013834b6a98854a66387",
+   "size": 1003,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/rules/keys.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/rules/login.json",
+   "sha1": "d8ab12fb591d3506e7f6e117611affdd0d4db006",
+   "size": 881,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/rules/login.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/rules/rules.json",
+   "sha1": "14c9a3bf36ff64dfb4e8c5a94ea2261e627b6b60",
+   "size": 880,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/rules/rules.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/rules/tiers.json",
+   "sha1": "e8ddfff22358932791dce8db74751df64ed8cc7e",
+   "size": 2502,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/rules/tiers.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage1/backpack.json",
+   "sha1": "e320d9181284df13424e5378584597eacaa165e7",
+   "size": 726,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage1/backpack.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage1/comfort.json",
+   "sha1": "2de75603df70b62bcaadce4e270f5d511bed6145",
+   "size": 901,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage1/comfort.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage1/food.json",
+   "sha1": "60bfce1373b2e211adb344df46bf3403cada0bdb",
+   "size": 1080,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage1/food.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage1/intro.json",
+   "sha1": "1b0bdff13e2d7f4cc991ad0ea6f9f09be9dc89a9",
+   "size": 958,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage1/intro.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage1/map.json",
+   "sha1": "6d3bb587740f69c42df349f0c4cc4a9b4cf980aa",
+   "size": 530,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage1/map.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage1/tools.json",
+   "sha1": "c6cfa003ae1f7ad889ca08e3a350f07656cf9f87",
+   "size": 1133,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage1/tools.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage1/trade.json",
+   "sha1": "c06f353e9b57aa46e0e58b71c690b8b57046562c",
+   "size": 1167,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage1/trade.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage1/voice.json",
+   "sha1": "9a1fa110dfab54a4d60ed7d0cb6a1ecfe7f25c73",
+   "size": 1033,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage1/voice.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage2/ars.json",
+   "sha1": "01d45d67e7a6c576e7315b86bc154d556d7dd3d4",
+   "size": 1511,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage2/ars.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage2/botania.json",
+   "sha1": "0351be3ad6d1eb47bbc16662a5870e44ca6e5657",
+   "size": 1270,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage2/botania.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage2/brass.json",
+   "sha1": "3a451b2ac64011e4e1c5a0aa8b0ec6f1407d4ff5",
+   "size": 1169,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage2/brass.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage2/create.json",
+   "sha1": "63cd3e96a90885f90ce4dc793b4869588e9bc63f",
+   "size": 1335,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage2/create.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage2/intro.json",
+   "sha1": "d418c79860209ebe4de552a0880c100411408c80",
+   "size": 1008,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage2/intro.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage3/airships.json",
+   "sha1": "17a92e12c98cb710818193d9fa9622714ca0c815",
+   "size": 973,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage3/airships.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage3/explore.json",
+   "sha1": "610cf146efab8a2b47ceda3c8083cc52fb5d1069",
+   "size": 1160,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage3/explore.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage3/hex.json",
+   "sha1": "d24842078ebdbb44493db85d6426227f45b4a4c4",
+   "size": 2019,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage3/hex.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage3/ie.json",
+   "sha1": "2cca9820b6ae0bdd5504b6fded4fc2cbb157ce6f",
+   "size": 1255,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage3/ie.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage3/intro.json",
+   "sha1": "4c6335d522b2d47fa8f9926a79703eed9474047e",
+   "size": 991,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage3/intro.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage3/irons.json",
+   "sha1": "04d504281c2874f2573f97876f2c32386f51e4f3",
+   "size": 1205,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage3/irons.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage3/malum.json",
+   "sha1": "5ea6cdd2f86dd89aa702bd837b8594a4bce8d41c",
+   "size": 954,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage3/malum.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage3/occultism.json",
+   "sha1": "cc708f472e7374cd554fa6c3961777afbcf0afe5",
+   "size": 1044,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage3/occultism.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage4/ae2.json",
+   "sha1": "82b2056c28873ae2145c0e092dad0989c2dfb3b7",
+   "size": 729,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage4/ae2.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage4/blood.json",
+   "sha1": "8a2c0bbdfb31baa7715608e498babb37b19e41d0",
+   "size": 1011,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage4/blood.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage4/eidolon.json",
+   "sha1": "c540392bb5d19ae4f5ac2c7050199fb03ead9cb3",
+   "size": 508,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage4/eidolon.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage4/end.json",
+   "sha1": "4e99f2fc84501588ae4300b44b0f87ed015e8389",
+   "size": 735,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage4/end.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage4/intro.json",
+   "sha1": "b54c9727be4e5f1b91df3b8cae53928eb382230e",
+   "size": 1041,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage4/intro.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage4/mekanism.json",
+   "sha1": "2c92388a758a46e3b3f01cd17ef757947caea5e9",
+   "size": 1185,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage4/mekanism.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage5/calling.json",
+   "sha1": "89df0523383c6dbc273b0b469e3c5c0d0d09b88c",
+   "size": 2077,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage5/calling.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage6/arsenal.json",
+   "sha1": "f7454a9e7d33ab36cc76cb345eb24c1c4bd00ee8",
+   "size": 858,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage6/arsenal.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage6/bosses.json",
+   "sha1": "6ce253cd4c41f5d865ef95937a6eb0c84484fdec",
+   "size": 2022,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage6/bosses.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage6/dragons.json",
+   "sha1": "644c136ab4d23867023f2faf1390b8c67916a8d4",
+   "size": 1289,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage6/dragons.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage6/dungeons.json",
+   "sha1": "c4e787e3d84de535f9b11c65825c69510cae9f15",
+   "size": 584,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage6/dungeons.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage6/flight.json",
+   "sha1": "4bf25d007a1d80e8f6cd627efce0e9429721f789",
+   "size": 978,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage6/flight.json",
+   "once": false
+  },
+  {
+   "path": "patchouli_books/letopis/en_us/entries/stage6/intro.json",
+   "sha1": "488dac093a17aaa2f8495bd1eba4363033de7602",
+   "size": 834,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/patchouli_books/letopis/en_us/entries/stage6/intro.json",
+   "once": false
+  },
+  {
+   "path": "config/waystones-common.toml",
+   "sha1": "60f7552881dcbcdbac93b5786012c6cb4f08dff6",
+   "size": 5972,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/config/waystones-common.toml",
+   "once": false
+  },
+  {
+   "path": "config/sereneseasons/fertility.toml",
+   "sha1": "819bd15216a0858dc0cd8bd7b1a6ee192bb2b2d1",
+   "size": 291,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/config/sereneseasons/fertility.toml",
+   "once": false
+  },
+  {
+   "path": "options.txt",
+   "sha1": "7c2d0627c9e6687959b3e3eef05096394a760180",
+   "size": 411,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/lite/options.txt",
+   "once": true
+  }
+ ]
+}

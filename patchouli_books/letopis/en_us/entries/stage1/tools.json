@@ -1,0 +1,28 @@
+{
+ "name": "Инструменты и ночь",
+ "icon": "minecraft:iron_pickaxe",
+ "category": "patchouli:stage1",
+ "sortnum": 1,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:iron_pickaxe",
+   "text": "Железо найдёшь в горах у деревни и в пещерах. Железная кирка нужна обоим путям.",
+   "link_recipe": false,
+   "title": "Железная кирка"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "minecraft:white_bed",
+   "text": "Ночью в новом мире опасно: монстры здесь умнее обычного. Кровать сохраняет точку возрождения.",
+   "link_recipe": false,
+   "title": "Первая ночь"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "После смерти вещи остаются в $(gold)могиле$() на месте гибели — вернись и открой её.$(br2)Деревню не разоряй: жители нужны всем для торговли.",
+   "title": "Если погиб"
+  }
+ ]
+}

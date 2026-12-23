@@ -1,0 +1,33 @@
+{
+ "name": "Ars Nouveau: глифы",
+ "icon": "ars_nouveau:novice_spell_book",
+ "category": "patchouli:stage2",
+ "sortnum": 3,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "ars_nouveau:novice_spell_book",
+   "text": "Книга заклинаний открывается клавишей $(key)[C]$(). Заклинание = $(mage)форма$() + $(mage)эффекты$() + усилители.",
+   "link_recipe": false,
+   "title": "Ars Nouveau"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(gold)форма$(): проекция, касание, на себя$(li)$(gold)эффект$(): огонь, лечение, разрушение, прыжок…$(li)$(gold)усилители$(): сила, длительность, область$(br2)Мана восстанавливается сама. Новые глифы вписываются на $(gold)столе писаря$().",
+   "title": "Как творить"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "ars_nouveau:source_jar",
+   "text": "$(mage)Источник$() — энергия магических блоков. Его дают связки: вулканическая, агрономическая и другие.",
+   "link_recipe": false,
+   "title": "Источник"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "ars_nouveau:worn_notebook",
+   "text": "Полный справочник Ars Nouveau — «Потрёпанный блокнот»."
+  }
+ ]
+}

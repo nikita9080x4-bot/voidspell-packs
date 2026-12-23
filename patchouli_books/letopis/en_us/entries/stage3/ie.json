@@ -1,0 +1,30 @@
+{
+ "name": "Immersive Engineering",
+ "icon": "immersiveengineering:hammer",
+ "category": "patchouli:stage3",
+ "sortnum": 1,
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "immersiveengineering:crafting/hammer",
+   "text": "Молот инженера собирает мультиблоки: ПКМ по центральному блоку готовой конструкции.",
+   "title": "Молот"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)$(gold)коксовая печь$(): уголь → кокс$(li)$(gold)доменная печь$(): железо + кокс → $(l)сталь$()$(li)энергия: ветряки, водяные колёса, дизель$(li)провода тянутся катушками между коннекторами",
+   "title": "Путь к стали"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "immersiveengineering:crafting/cokebrick",
+   "text": "Кирпичи коксовой печи: 3×3×3, молотом по центру."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "immersiveengineering:crafting/manual",
+   "text": "Полный справочник — «Инженерное руководство»."
+  }
+ ]
+}
