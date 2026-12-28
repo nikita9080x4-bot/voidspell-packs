@@ -1347,758 +1347,814 @@
   },
   {
    "path": "kubejs/assets/kubejs/textures/block/duel_table_side.png",
-   "sha1": "89736fe2bf69a9468cd6829ed702d6866a4b2f4c",
-   "size": 224,
+   "sha1": "0ad874812168241e077a74192e9ba18faa5394dc",
+   "size": 300,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/duel_table_side.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/block/duel_table_top.png",
-   "sha1": "59fec0a7f3654e2052088f4b6061a3af725ed5e6",
-   "size": 234,
+   "sha1": "237efbf4d7cb28b19b851e907c3e474555ae1c2a",
+   "size": 413,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/duel_table_top.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/block/roulette_table_side.png",
-   "sha1": "fd46e3d72a0c6a98c6e72a3ccdf93f102edfd3e8",
-   "size": 187,
+   "sha1": "648a5a593cadd6ac0a12ffc2c73889e872cb7e4c",
+   "size": 305,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/roulette_table_side.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/block/roulette_table_top.png",
-   "sha1": "83bc8d8e2bb6090f67fe5c4e4134b90e820e7150",
-   "size": 308,
+   "sha1": "0d1276f5a12e42cceda74482370b67640f637eaa",
+   "size": 426,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/roulette_table_top.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/block/slot_machine_front.png",
-   "sha1": "19b75e84054abf521f33d5dc28820c6a6c7ab1fe",
-   "size": 284,
+   "sha1": "09b6c34e85868dab926fd4c53180c7ab99014fbc",
+   "size": 405,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/slot_machine_front.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/block/slot_machine_side.png",
-   "sha1": "7ed1d5d3484af338eb81a1014da7cd3ae03efcf7",
-   "size": 185,
+   "sha1": "8f52e0f38375bf28753754eac2cd677c3d50453e",
+   "size": 289,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/slot_machine_side.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/block/slot_machine_top.png",
-   "sha1": "454bc0d88cd8ec7b10f26f82df6ae0bfc91e8090",
-   "size": 200,
+   "sha1": "c6d5170c79c3019de6e349fff6b3748ae300e363",
+   "size": 371,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/block/slot_machine_top.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/aether_catalyst.png",
-   "sha1": "4fc04edf74d843f5d852320a2c4113e56e07876b",
-   "size": 227,
+   "sha1": "c268d5a434b84f592f95765d13d55e3fbaa7b20e",
+   "size": 456,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/aether_catalyst.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/anomaly_catalyst.png",
-   "sha1": "240310bdaf2665dbd5738fab8eb46a15aa1781a9",
-   "size": 270,
+   "sha1": "2624985e148e4bbcae0033d449bdf75c1fe41363",
+   "size": 481,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/anomaly_catalyst.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/arcane_awakening_crystal.png",
-   "sha1": "3a3ba08117634f54e1c4396666a4af55d483b03c",
-   "size": 259,
+   "sha1": "b96c2d4beab539ac0e26117433daf365dcc9b414",
+   "size": 414,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/arcane_awakening_crystal.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/archmage_silent_seal.png",
-   "sha1": "61f944cc9adc7936931187177e713838d0bd1e8e",
-   "size": 372,
+   "sha1": "54b9ccda4e73ee2cdb9ad40f2fc4ecf9d9c96b51",
+   "size": 511,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/archmage_silent_seal.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/astral_crystal.png",
-   "sha1": "4710e9afa791542116d04c351ac90ff8f0372e67",
-   "size": 281,
+   "sha1": "620efe052bd0df0c940713d45425329c4ef9f249",
+   "size": 534,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/astral_crystal.png",
    "once": false
   },
   {
+   "path": "kubejs/assets/kubejs/textures/item/astral_crystal.png.mcmeta",
+   "sha1": "c053c4aa633c05586f8545032686844f63e60fe0",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/astral_crystal.png.mcmeta",
+   "once": false
+  },
+  {
    "path": "kubejs/assets/kubejs/textures/item/aura_notes.png",
-   "sha1": "560d4ab372ea2db14982ea58c71338f83cbd94aa",
-   "size": 200,
+   "sha1": "212dd326b39e42586a40ff51588cccb1ec284c73",
+   "size": 302,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/aura_notes.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/aura_petals.png",
-   "sha1": "9becc71297df03cf43cec22767e1314d9dd7ebdf",
-   "size": 201,
+   "sha1": "723da51cd008ef7fccc1ab40feb727aded7a7676",
+   "size": 344,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/aura_petals.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/aura_sparks.png",
-   "sha1": "b6593e1e5d063be126f6a4d3c41bb66d8f35d214",
-   "size": 197,
+   "sha1": "be992334f6e9fc4a1a1ff894ba689cc24a7d6b07",
+   "size": 324,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/aura_sparks.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/aura_stars.png",
-   "sha1": "bd32f5e361cce497eecf0433a60a83428cf0e3dd",
-   "size": 202,
+   "sha1": "3638583e21bf313646654912017f9567999c266c",
+   "size": 316,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/aura_stars.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/blood_oath_scroll.png",
-   "sha1": "08ddf5ddc91ecbb6510643da26512c6d829d00e1",
-   "size": 238,
+   "sha1": "5e73d1b2b4bec9d518e384b6ed6128d3ac3b5260",
+   "size": 440,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/blood_oath_scroll.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/blue_crystal.png",
-   "sha1": "033b8b6ae88bd86c1f8169c9325561ebc563462e",
-   "size": 271,
+   "sha1": "31979d552ed9c0016937688ba83fc2844fdbb322",
+   "size": 349,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/blue_crystal.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/boss_lure.png",
-   "sha1": "8a01318af05e9db25b652772990a250376cf0e37",
-   "size": 224,
+   "sha1": "10710bde77354f1706adfcf37b00e02511f04038",
+   "size": 419,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/boss_lure.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/capsule_beacon.png",
-   "sha1": "12e92c32cf90205ae5f7312ac4b1e54d57dd0055",
-   "size": 236,
+   "sha1": "0e3486fd371883422b2100665a9f21157a359e57",
+   "size": 422,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/capsule_beacon.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/capsule_compass.png",
-   "sha1": "b4d06fcde7002bbdd50a50cdce5580da1d876fa1",
-   "size": 283,
+   "sha1": "28fc8a1e64466c190ba255a5e989592558e4a949",
+   "size": 481,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/capsule_compass.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/card_common.png",
-   "sha1": "4610ed73ac2112e5e07513ed28e08dee0f413565",
-   "size": 192,
+   "sha1": "2423263810065f128fa504e7b498210cdb0a4ed2",
+   "size": 323,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_common.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/card_epic.png",
-   "sha1": "d3358625f28b50c9913e193f6aa4e125570c6078",
-   "size": 191,
+   "sha1": "f01586fa4478a7fd8cabc967c9bf6160fd9a5f7d",
+   "size": 418,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_epic.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/card_legendary.png",
-   "sha1": "143ab4479ac85feebc0e6a80a3a7ef5f4b02db82",
-   "size": 193,
+   "sha1": "4eda0fdb07653481c430f7521ee7771cfadf154e",
+   "size": 424,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_legendary.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/card_pack_basic.png",
-   "sha1": "5d9d65a66dbd5da0ba57b419355b8e99884d4468",
-   "size": 183,
+   "sha1": "80ef0a15ede4ef8455284515eb4bbe4b5b5c6644",
+   "size": 304,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_pack_basic.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/card_pack_holo.png",
-   "sha1": "353b8c249358435a182d08f5c1cd9d63c4fa8f64",
-   "size": 182,
+   "sha1": "de15da1cd5808e96b2cc88ad35326c1d7a7a2da4",
+   "size": 1049,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_pack_holo.png",
    "once": false
   },
   {
+   "path": "kubejs/assets/kubejs/textures/item/card_pack_holo.png.mcmeta",
+   "sha1": "51e7b0cca959243407d81364d3cdfb3041eab887",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_pack_holo.png.mcmeta",
+   "once": false
+  },
+  {
    "path": "kubejs/assets/kubejs/textures/item/card_rare.png",
-   "sha1": "343c8d633c0e2fa257045e5147e9b979fe19d528",
-   "size": 193,
+   "sha1": "077df66d7533d05c102baacb69d16c6d4fc0b4af",
+   "size": 352,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/card_rare.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/chrono_capacitor.png",
-   "sha1": "7bb0c15050cb2fdd042a003291bd5f8fe349e5c2",
-   "size": 258,
+   "sha1": "ac07a41fb058167817454bac58fbf1e7a0e39f6b",
+   "size": 477,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/chrono_capacitor.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/clear_antidote.png",
-   "sha1": "6eda0d18457dd6ae40b50df1ee80ecc3bf56082a",
-   "size": 239,
+   "sha1": "074ca31174a0e679a79b38ccfb6e2166d2e7a477",
+   "size": 338,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/clear_antidote.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/coffee_espresso.png",
-   "sha1": "1aff39d7107df148b706ed4a64f341aae0ef05c1",
-   "size": 146,
+   "sha1": "d7b16d175b1e2a30ec5ff0ca01bbd5207cff55f3",
+   "size": 329,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/coffee_espresso.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/coffee_latte.png",
-   "sha1": "e0f28e3b6f871b8d0783b4ff0c35c0c4068845e2",
-   "size": 143,
+   "sha1": "c5d4484dc31baa1387908d4de8884ffb591ddbb9",
+   "size": 326,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/coffee_latte.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/combo_cafe.png",
-   "sha1": "72457aa6d811c3625fef5ff54ddca5d4d399e426",
-   "size": 233,
+   "sha1": "06acd936e6de2f50a75f81845229872ad7f29728",
+   "size": 398,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/combo_cafe.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/combo_gift.png",
-   "sha1": "af71e68e1e05769641021baaa6136db393d6e229",
-   "size": 235,
+   "sha1": "de558e04dfa8bcd9caebd473bae78c5d7eab8d29",
+   "size": 403,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/combo_gift.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/combo_street.png",
-   "sha1": "8903b353b991593a13400857c510dc9343c1e92c",
-   "size": 235,
+   "sha1": "6be084abaf01330c191541624eae09c1a39c2353",
+   "size": 390,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/combo_street.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/deep_lantern.png",
-   "sha1": "0364fc8305e622af8761a2046f1cfaa71c7dac0e",
-   "size": 209,
+   "sha1": "bb68b5a62bbfa752670891c34e87ee807315847c",
+   "size": 373,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/deep_lantern.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/drink_bubble_tea.png",
-   "sha1": "c90969746b9ea6852c3c584169f47bc0715a1bbb",
-   "size": 184,
+   "sha1": "130f6449a2a736d1d9f84c441fdc69ac7af1db09",
+   "size": 415,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/drink_bubble_tea.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/elixir_giant.png",
-   "sha1": "d627adef4164cd38e0a9ef74ba0b949b02bc0c43",
-   "size": 202,
+   "sha1": "fc7ddf16cde5ececdfd4b85516c5acbd99b77b68",
+   "size": 313,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/elixir_giant.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/elixir_mini.png",
-   "sha1": "9a1bdb2cb4a5b4d51dccdbedc67afcb92f80c378",
-   "size": 196,
+   "sha1": "67813f4b3f443c1148d4ff4114e4e2b8d60dd7f7",
+   "size": 316,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/elixir_mini.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/elixir_normal.png",
-   "sha1": "b36299e71e4e64c0cfa5e616704a798599ec3d36",
-   "size": 201,
+   "sha1": "e30d2046a3793d23c3da2974ae25e40b7f7a3572",
+   "size": 318,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/elixir_normal.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/energy_berry.png",
-   "sha1": "7eaf3718b04f278fd462dc0535ab18e75c89af83",
-   "size": 194,
+   "sha1": "f683aff598b92abf0597f8355cca1684666f98f3",
+   "size": 289,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/energy_berry.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/energy_classic.png",
-   "sha1": "2f5a7b624d6f1fcb783ef75bf0aff19d16081f9d",
-   "size": 211,
+   "sha1": "befdca7decfdbe0092ae327dd078639114448c97",
+   "size": 309,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/energy_classic.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/energy_mana.png",
-   "sha1": "354b1189e1c844af1f91186092b2f5f1feeb8284",
-   "size": 195,
+   "sha1": "6213c3cc891159846b8f1d4983acc16a916ce8ae",
+   "size": 370,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/energy_mana.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/energy_techno.png",
-   "sha1": "9a02604bf32a0761c2f37387a9d3297bbb1fbc35",
-   "size": 194,
+   "sha1": "0ccb37e6607c7eaeee86626986bc066b7d13ee13",
+   "size": 346,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/energy_techno.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/ether_pollen.png",
-   "sha1": "722baa22a4ab0a84f46d395aeb99fa3929e073f6",
-   "size": 222,
+   "sha1": "f4a1bf06de3766b4d2c55b263d84dd035b0dd012",
+   "size": 410,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ether_pollen.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/forbidden_brew.png",
-   "sha1": "8e0f1ba31e92b47c9731ba8aaa22054984f6f95e",
-   "size": 227,
+   "sha1": "e503d762d0ef24cd967e16724d9d2ebec81f5788",
+   "size": 347,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/forbidden_brew.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/harmony_charm.png",
-   "sha1": "9247dc97105ed0f074cb096e310712f273e56dfe",
-   "size": 214,
+   "sha1": "615def35fbb6160e1f79cf9d452f91539fb55b53",
+   "size": 454,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/harmony_charm.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/harmony_core.png",
-   "sha1": "f0ea68c7d911ed184b4a401059bb1260e99ee377",
-   "size": 345,
+   "sha1": "33d3bf7bb253b594d007a69919285ee142026e5b",
+   "size": 638,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/harmony_core.png",
    "once": false
   },
   {
+   "path": "kubejs/assets/kubejs/textures/item/harmony_core.png.mcmeta",
+   "sha1": "c9beb0ab276081fb14028916c455e9a39a1cecc8",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/harmony_core.png.mcmeta",
+   "once": false
+  },
+  {
    "path": "kubejs/assets/kubejs/textures/item/outfit_academy_boots.png",
-   "sha1": "b9a375b216b6647e1829e823832e33225ff7f5ac",
-   "size": 141,
+   "sha1": "76f810cb373a86141fdf5ff74265589b41613b4b",
+   "size": 314,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_academy_boots.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_academy_chestplate.png",
-   "sha1": "e3d57d5740e59e6c3e8fd6acee1854c537e96fbf",
-   "size": 191,
+   "sha1": "82c575fb3b6094ef6c4b1a99d8fdbf078bb44383",
+   "size": 420,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_academy_chestplate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_academy_helmet.png",
-   "sha1": "38c400652e65330d6e020fb321c3ee38bf090c6a",
-   "size": 131,
+   "sha1": "d02c86a0e29127e16813575fe0bcbf6e12414dde",
+   "size": 240,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_academy_helmet.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_academy_leggings.png",
-   "sha1": "d6c4e478fbd60ddf57d5542f56eee22373e547d9",
-   "size": 145,
+   "sha1": "6f39f9b42d8081fc8c56b7c2a68f7806dde17fcb",
+   "size": 288,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_academy_leggings.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_barista_boots.png",
-   "sha1": "dc4d7f44a911345498ce6fca2cf9c3f01665fa4d",
-   "size": 148,
+   "sha1": "a36e9964ff5a949f5b771a3c26826dc30d9709ee",
+   "size": 327,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_barista_boots.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_barista_chestplate.png",
-   "sha1": "e53fcb4e54647298c08da959a47bd44cae3f4034",
-   "size": 185,
+   "sha1": "545c74936e0b51927c2fd1a53e7ef5b6898e0e64",
+   "size": 431,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_barista_chestplate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_barista_helmet.png",
-   "sha1": "da0c43a8087d623ff50c7c38584d63bbb65d1eaa",
-   "size": 155,
+   "sha1": "bdc080db8054266370b50183d4d6273fc0cd8586",
+   "size": 241,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_barista_helmet.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_barista_leggings.png",
-   "sha1": "2042308f63012a6e31e5940c15db2a70ff1224cb",
-   "size": 145,
+   "sha1": "947fea4e737f4f272459da60725e0c81b091ab5d",
+   "size": 341,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_barista_leggings.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_chef_boots.png",
-   "sha1": "fa2cc5ec9bf6b4b61e86ec81ffdd6dfe06f8c7ea",
-   "size": 143,
+   "sha1": "40412d1bcff49c71541a32fbac6f10d89659cc3f",
+   "size": 308,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_chef_boots.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_chef_chestplate.png",
-   "sha1": "a7792eda93136b6d16a91b1bede9b5ea6f48882b",
-   "size": 185,
+   "sha1": "22a952932e6c29cd3345a2323e3679d8a143de26",
+   "size": 406,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_chef_chestplate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_chef_helmet.png",
-   "sha1": "b1a782b280febf7a119826961cabd1c267ad2e56",
-   "size": 153,
+   "sha1": "2a5de37f4ec20d43a53f42a7dc2e53b3d4f00575",
+   "size": 258,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_chef_helmet.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_chef_leggings.png",
-   "sha1": "572c9e44acb4d669b6e8cb12343fd146cb2b54de",
-   "size": 133,
+   "sha1": "7820c1763cc3efb96f96c5d12f88155881c72a0a",
+   "size": 322,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_chef_leggings.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_cyber_tech_boots.png",
-   "sha1": "4130e35526e4751c322a125ae72c167654dbebbe",
-   "size": 144,
+   "sha1": "82aa7222b1d40cd68b1c0cb0fe876f41a610bc30",
+   "size": 349,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_cyber_tech_boots.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_cyber_tech_chestplate.png",
-   "sha1": "470a32d9bdac838c24b19b9e6b361bd88fd61f7d",
-   "size": 191,
+   "sha1": "f83ef1c90f5fc351b9bbfd0dedcdcd695ec637d5",
+   "size": 422,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_cyber_tech_chestplate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_cyber_tech_helmet.png",
-   "sha1": "f3528c42018a03f6e9aff71d61c711c4af0dc06e",
-   "size": 132,
+   "sha1": "dc9396ce827f159140639cd6346cf559e1595822",
+   "size": 324,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_cyber_tech_helmet.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_cyber_tech_leggings.png",
-   "sha1": "ec991fff54d62fc270a916d1d216bce1881c92fe",
-   "size": 148,
+   "sha1": "95241ee41d5e8881d792c3145c7261b249c535eb",
+   "size": 304,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_cyber_tech_leggings.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_ninja_boots.png",
-   "sha1": "b03d351093eb2024f30e886207ae2e18ff19b3fe",
-   "size": 154,
+   "sha1": "c015569c5a75e7cff7a6afb9a2416ef1d1e49d6e",
+   "size": 306,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_ninja_boots.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_ninja_chestplate.png",
-   "sha1": "1c41011e25af512d969028c435917f95c1d38bc2",
-   "size": 225,
+   "sha1": "0c54f1582fe29c91b1788b59fbea2a8cd98ebedc",
+   "size": 413,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_ninja_chestplate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_ninja_helmet.png",
-   "sha1": "de5fd17e0f1c66aa9863aa22191d8931c9a08e5b",
-   "size": 152,
+   "sha1": "2b3df1cab04099b5d21b8c0eefcb735584d49f20",
+   "size": 333,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_ninja_helmet.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_ninja_leggings.png",
-   "sha1": "49f12f64d91158267099012745aa71f72ea14aa4",
-   "size": 141,
+   "sha1": "57c0f7d59df2ef94d33c632e7ed8f5c56934c4a5",
+   "size": 386,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_ninja_leggings.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_pajama_boots.png",
-   "sha1": "56cdf18d028805607d176cbf67aa81e0d06ebc72",
-   "size": 144,
+   "sha1": "a13b480e2ed5d3297ef2d7265529d8dabc5f41b9",
+   "size": 288,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pajama_boots.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_pajama_chestplate.png",
-   "sha1": "3f5abdd2f310670554e82b84dd7f4c866d9e9d3d",
-   "size": 215,
+   "sha1": "9e5714b69becba027a0dfff69f03446ec38cc5d9",
+   "size": 423,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pajama_chestplate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_pajama_helmet.png",
-   "sha1": "d47bbed73c5fba142314c7fc779f5c0b2e1afad3",
-   "size": 162,
+   "sha1": "b985b7f67eee23fb848b6a260f6679ab1c793f86",
+   "size": 297,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pajama_helmet.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_pajama_leggings.png",
-   "sha1": "ab9f6c96aa39d633258253e98532c9012c893f0c",
-   "size": 148,
+   "sha1": "bc31bd7562406032e1aab9a0e6e4b9ba5a56e9a0",
+   "size": 353,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pajama_leggings.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_pirate_boots.png",
-   "sha1": "a7e0bc6d16e03ad0fcd163f8743238504e71b4e8",
-   "size": 154,
+   "sha1": "0ae27c2957a114fce014116be00c94cbeea0f039",
+   "size": 392,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pirate_boots.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_pirate_chestplate.png",
-   "sha1": "affbef1c559d64752e5f10d4c904c637af81b4ca",
-   "size": 216,
+   "sha1": "3e8d8c3153c183d98bfd0f83c1a667316ed8f9de",
+   "size": 441,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pirate_chestplate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_pirate_helmet.png",
-   "sha1": "2e4c12ac6ffd6d1769067ffe5d183234853d528d",
-   "size": 155,
+   "sha1": "cdc3e0536d6769a0dfb7cac02caa7fc7b39801ed",
+   "size": 275,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pirate_helmet.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_pirate_leggings.png",
-   "sha1": "33a76cca7dc47736f063d2c609dc621430a932a8",
-   "size": 148,
+   "sha1": "9b40aba9142f9a13253adfcc33fed57dbf4e7ba1",
+   "size": 308,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_pirate_leggings.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_streetwear_boots.png",
-   "sha1": "e67df7103b79998fdcbf6a775395919ad4044365",
-   "size": 149,
+   "sha1": "52d3d7599a9be075f532d4b6b74010868b3c3acc",
+   "size": 353,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_streetwear_boots.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_streetwear_chestplate.png",
-   "sha1": "aa9feb80fa0d195d27e1922f568b8f1792ffbd36",
-   "size": 197,
+   "sha1": "0a426c24272b0a9f79db9a483521bb0373c9b538",
+   "size": 456,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_streetwear_chestplate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_streetwear_helmet.png",
-   "sha1": "ef8ade299625acd1c86673403b8bdc096f8114d9",
-   "size": 142,
+   "sha1": "405a622f4bcc6e4236ecaee229c59436168974f5",
+   "size": 319,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_streetwear_helmet.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_streetwear_leggings.png",
-   "sha1": "f57762551eea1437e9b5b537c4845bea0d63075d",
-   "size": 150,
+   "sha1": "d85fa8abfa6c60c47a5793f8f60cfee6c04d4892",
+   "size": 399,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_streetwear_leggings.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_suit_boots.png",
-   "sha1": "a117fcb5a9531225e5c5ebdd9c1b1f424a95f811",
-   "size": 153,
+   "sha1": "7d48d5b8a58abde070bda9acbd31debcccbe0a93",
+   "size": 321,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_suit_boots.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_suit_chestplate.png",
-   "sha1": "13a6f9b1092bd7c72091864b2d1f34e85f71aef4",
-   "size": 191,
+   "sha1": "234d5d1cdb8bebe12397caf8750ff4d1c1e516a7",
+   "size": 398,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_suit_chestplate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_suit_helmet.png",
-   "sha1": "056778ff52bab0460f7aca6ba1ed236a2205d87d",
-   "size": 136,
+   "sha1": "ab3429138b7046df7f45794ef8a53d629d2200ca",
+   "size": 256,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_suit_helmet.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_suit_leggings.png",
-   "sha1": "5444ec0c17337cd12c8fbee64927ad68e029a8a9",
-   "size": 141,
+   "sha1": "90aec1c0663cfdfed1a01ae5ecdad206de8969f1",
+   "size": 286,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_suit_leggings.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_void_mage_boots.png",
-   "sha1": "c722eb8e9691bbb60c7341687329682921a6ac84",
-   "size": 148,
+   "sha1": "8b1d11791c304707b464feec44e00c3d8bd48e61",
+   "size": 343,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_void_mage_boots.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_void_mage_chestplate.png",
-   "sha1": "bac4de0704818dac8e43747962f0e58aaf960438",
-   "size": 203,
+   "sha1": "3e10bb3dd089baad9b4ba6a7da72c24717e290d0",
+   "size": 450,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_void_mage_chestplate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_void_mage_helmet.png",
-   "sha1": "255492ccfd233e2cbb2c0428d17b8d59d1f79f2f",
-   "size": 155,
+   "sha1": "3bfde47890d39cf82e2891b6587cbeff7d073e0f",
+   "size": 250,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_void_mage_helmet.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/outfit_void_mage_leggings.png",
-   "sha1": "12b30ae2aaeca1fe63dc0473bca0c32127865626",
-   "size": 147,
+   "sha1": "0191ceafd5972ba65dafc004d2058878824f4c8d",
+   "size": 328,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/outfit_void_mage_leggings.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/pollen_pouch.png",
-   "sha1": "f757842d92ae9f70014f8d9cd79d20fa4ea1d689",
-   "size": 225,
+   "sha1": "b38518bbf769ab205c44b393db92f22f8663d43c",
+   "size": 404,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/pollen_pouch.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/pure_concentrate.png",
-   "sha1": "9c8b8ba916410c0194194cdc1d923ea31a4af9d7",
-   "size": 222,
+   "sha1": "8ee1ce572666fa8646472ca53ac7ea1465055162",
+   "size": 337,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/pure_concentrate.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/raw_reagent.png",
-   "sha1": "a94a0cf567e51118d74e9fefd841d4afeb6fc8aa",
-   "size": 211,
+   "sha1": "601a1a21572d72f9297ec7d5fe17b07ec5796f3a",
+   "size": 351,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/raw_reagent.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/relic_cache.png",
-   "sha1": "1aabb074f1d22a97add8d40c66f53d5f02f10c82",
-   "size": 200,
+   "sha1": "444ae2bb73c109b8de64ec9dfda11824fba5498e",
+   "size": 427,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/relic_cache.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/ritual_ether_night.png",
-   "sha1": "6ef349ce05ddf3a7ee96ea19022b9a46b66c9897",
-   "size": 245,
+   "sha1": "0669773b6bb7821b5e99ddd461f129b6be8dcf1e",
+   "size": 577,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_ether_night.png",
    "once": false
   },
   {
+   "path": "kubejs/assets/kubejs/textures/item/ritual_ether_night.png.mcmeta",
+   "sha1": "16f0e1a73abd5c2c5ce809fe99dbfdc6f9e5dee9",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_ether_night.png.mcmeta",
+   "once": false
+  },
+  {
    "path": "kubejs/assets/kubejs/textures/item/ritual_harvest_blessing.png",
-   "sha1": "aa0ca0a26297f4ba7f519d221f9a0d15f9fd7b85",
-   "size": 249,
+   "sha1": "4fde0f18a4a28aaf26d8d07d8a82bda4c6456ac5",
+   "size": 478,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_harvest_blessing.png",
    "once": false
   },
   {
+   "path": "kubejs/assets/kubejs/textures/item/ritual_harvest_blessing.png.mcmeta",
+   "sha1": "16f0e1a73abd5c2c5ce809fe99dbfdc6f9e5dee9",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_harvest_blessing.png.mcmeta",
+   "once": false
+  },
+  {
    "path": "kubejs/assets/kubejs/textures/item/ritual_mist_veil.png",
-   "sha1": "021c7deb0cab1bcd0092f17dd7155699d39be07c",
-   "size": 245,
+   "sha1": "c87af9f24ae9c411ec1d285ed82b675e0215f16f",
+   "size": 537,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_mist_veil.png",
    "once": false
   },
   {
+   "path": "kubejs/assets/kubejs/textures/item/ritual_mist_veil.png.mcmeta",
+   "sha1": "837d0d377c1af45918b23b9cca33ffa85f747ff9",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_mist_veil.png.mcmeta",
+   "once": false
+  },
+  {
    "path": "kubejs/assets/kubejs/textures/item/ritual_storm_seal.png",
-   "sha1": "34092e17daab8099c07c207cf1d4ff03b1455536",
-   "size": 231,
+   "sha1": "35b6642f9cef006b8bfb9c7ef128829bbdf3be5c",
+   "size": 526,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_storm_seal.png",
    "once": false
   },
   {
+   "path": "kubejs/assets/kubejs/textures/item/ritual_storm_seal.png.mcmeta",
+   "sha1": "c9beb0ab276081fb14028916c455e9a39a1cecc8",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/ritual_storm_seal.png.mcmeta",
+   "once": false
+  },
+  {
    "path": "kubejs/assets/kubejs/textures/item/roulette_revolver.png",
-   "sha1": "35edbecc0864b31a9e0dde4a56c4d81d7a9de8d6",
-   "size": 219,
+   "sha1": "3287030facc531554c0bea591c8e0e3cb6d991b0",
+   "size": 352,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/roulette_revolver.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/school_focus.png",
-   "sha1": "d39fbf5980a7eed6bf66de2238825b6116be90b4",
-   "size": 215,
+   "sha1": "f0befe0bddee4a3d66ae98cea33e131c64bc23f7",
+   "size": 408,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/school_focus.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/shawarma_classic.png",
-   "sha1": "c003e03084f6bf5832973be515d1f987afede0fe",
-   "size": 272,
+   "sha1": "2683e6ddd2b466004f083649cb9e032d2b643bab",
+   "size": 343,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/shawarma_classic.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/shawarma_royal.png",
-   "sha1": "ea79d585269284f7d698d4b8cff33a5c84aec51e",
-   "size": 272,
+   "sha1": "5cc885b0c9d4c010858df0c841e53d2e7e02de6a",
+   "size": 347,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/shawarma_royal.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/shawarma_spicy.png",
-   "sha1": "a72edeec4410c06b89db8d7da9f45bd0ec6ee955",
-   "size": 275,
+   "sha1": "19900e75ff6e4070181b73e091e6885185c5ad53",
+   "size": 381,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/shawarma_spicy.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/star_engine.png",
-   "sha1": "c90623c1d67a97b8f857b7a7bf7501e785ad5f16",
-   "size": 258,
+   "sha1": "11e2e0a64cff61f1f33f50f8b1fa368f80d3425e",
+   "size": 466,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/star_engine.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/street_burger.png",
-   "sha1": "1c3ed9a4f42df5d754741d95242b943c55bf3066",
-   "size": 189,
+   "sha1": "e49d073a55932ca82fb543978964df96bd3a79ed",
+   "size": 505,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/street_burger.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/synth_brick.png",
-   "sha1": "c85349c4338f7552efe3a3057d21f7b9577012a5",
-   "size": 172,
+   "sha1": "d7ed34a90adb7cb76226127897a253e97796d46f",
+   "size": 321,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/synth_brick.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/synth_powder.png",
-   "sha1": "a4e31c5bc6cfd0777a5e16e1a5fe29bfd6a58165",
-   "size": 201,
+   "sha1": "604907961495678979b2f7cbedacc711454d9838",
+   "size": 314,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/synth_powder.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/tea_matcha.png",
-   "sha1": "506103177b1ce025ea875d8b821b3f6367468ce2",
-   "size": 144,
+   "sha1": "8f5fcf89c36241e5a38e341ec806ccc94d1cc45d",
+   "size": 311,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/tea_matcha.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/tech_reforge_module.png",
-   "sha1": "c6a216553c824ecca2622e7c0e989ef988193886",
-   "size": 220,
+   "sha1": "d2e19060427afd141657817331386cf1acab8afd",
+   "size": 387,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/tech_reforge_module.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/unity_elixir.png",
-   "sha1": "232118b9fa45f5a5189b773004fb5260bc0d4d0a",
-   "size": 250,
+   "sha1": "6d9e1a74ca27fd5367998387ea28a7f5bfd87759",
+   "size": 378,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/unity_elixir.png",
    "once": false
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/void_token.png",
-   "sha1": "2fd0b5837c64104b98b1e9c52a4e6c0d8f861592",
-   "size": 273,
+   "sha1": "d6501362b1ee9fb498d40f89378eab740114f2c4",
+   "size": 770,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/void_token.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/void_token.png.mcmeta",
+   "sha1": "837d0d377c1af45918b23b9cca33ffa85f747ff9",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/void_token.png.mcmeta",
    "once": false
   },
   {
