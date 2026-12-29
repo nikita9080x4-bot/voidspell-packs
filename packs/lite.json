@@ -1439,8 +1439,8 @@
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/armor_regen_amulet.png",
-   "sha1": "41e8a551b25b1697272779c5d66f7a3858979975",
-   "size": 262,
+   "sha1": "82ec545eca52d5b7c71ae3e46a108bb2fbc984ca",
+   "size": 425,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/armor_regen_amulet.png",
    "once": false
   },
@@ -1621,8 +1621,8 @@
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/dark_dash_amulet.png",
-   "sha1": "a7e80e635e013ca7f315c4f625d7ce668057120f",
-   "size": 253,
+   "sha1": "638194c535f8ed43f02c3eea519b3859c905e899",
+   "size": 432,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/dark_dash_amulet.png",
    "once": false
   },
@@ -1718,24 +1718,31 @@
    "once": false
   },
   {
-   "path": "kubejs/assets/kubejs/textures/item/heat_amulet.png",
-   "sha1": "72c0460146b035894e21571b3bb62db9c554b40c",
-   "size": 257,
-   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/heat_amulet.png",
-   "once": false
-  },
-  {
-   "path": "kubejs/assets/kubejs/textures/item/miner_amulet.png",
-   "sha1": "1c87bd5c8ceb1a4f73ff506ff1b3f8d1654529e4",
-   "size": 259,
-   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/miner_amulet.png",
-   "once": false
-  },
-  {
    "path": "kubejs/assets/kubejs/textures/item/harmony_core.png.mcmeta",
    "sha1": "c9beb0ab276081fb14028916c455e9a39a1cecc8",
    "size": 69,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/harmony_core.png.mcmeta",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/heat_amulet.png",
+   "sha1": "db3ce952f4e027c846425c2ca3a771f5053db813",
+   "size": 523,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/heat_amulet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/heat_amulet.png.mcmeta",
+   "sha1": "837d0d377c1af45918b23b9cca33ffa85f747ff9",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/heat_amulet.png.mcmeta",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/miner_amulet.png",
+   "sha1": "a87401dfdb71f3b829b6cad47c562caec932e368",
+   "size": 462,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/miner_amulet.png",
    "once": false
   },
   {
@@ -2020,9 +2027,16 @@
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/overload_amulet.png",
-   "sha1": "d8355348788ba60a25919dc0661da4d45416c6e1",
-   "size": 261,
+   "sha1": "ac0189fb7a1db85c33a4eed54d290403b9a2b36f",
+   "size": 503,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/overload_amulet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/overload_amulet.png.mcmeta",
+   "sha1": "51e7b0cca959243407d81364d3cdfb3041eab887",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/overload_amulet.png.mcmeta",
    "once": false
   },
   {
@@ -2055,9 +2069,16 @@
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/rewind_amulet.png",
-   "sha1": "a885ecb42574c1fd07d101e203b665442bb54e8d",
-   "size": 258,
+   "sha1": "9ee96eaf0dea05e23519dca531881ec571735d37",
+   "size": 554,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/rewind_amulet.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/kubejs/textures/item/rewind_amulet.png.mcmeta",
+   "sha1": "c9beb0ab276081fb14028916c455e9a39a1cecc8",
+   "size": 69,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/rewind_amulet.png.mcmeta",
    "once": false
   },
   {
@@ -2132,8 +2153,8 @@
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/second_breath_amulet.png",
-   "sha1": "00fafb67d924cc8991000c0d5907cbd7c92dc899",
-   "size": 254,
+   "sha1": "f755057bf0592614da6ddbded736682729f9bd81",
+   "size": 410,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/second_breath_amulet.png",
    "once": false
   },
@@ -2160,8 +2181,8 @@
   },
   {
    "path": "kubejs/assets/kubejs/textures/item/silence_amulet.png",
-   "sha1": "5874a7e17cb8ad90b4a5261b1a28955c541c8ab5",
-   "size": 261,
+   "sha1": "d5bc3bab28b046ca57c69a5b8a21cd724ce25835",
+   "size": 366,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/kubejs/textures/item/silence_amulet.png",
    "once": false
   },
