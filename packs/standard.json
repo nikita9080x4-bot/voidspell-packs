@@ -2846,8 +2846,8 @@
   },
   {
    "path": "kubejs/startup_scripts/tvm_tiers_data.js",
-   "sha1": "6f4b0e93635f95daf0694e9d40cd256b2ccef8a3",
-   "size": 12118,
+   "sha1": "9ca21749e4d403d7ce727c2e704423ad26520e16",
+   "size": 12290,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/startup_scripts/tvm_tiers_data.js",
    "once": false
   },

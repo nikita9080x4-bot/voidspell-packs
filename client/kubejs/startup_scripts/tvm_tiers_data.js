@@ -16,12 +16,12 @@ global.TVT = {
   },
   // глава FTB Quests (filename) -> эпоха (как в tools/quests.py STAGES)
   chapters: {
-    intro: 's1', first_days: 's1', common_trade: 's1',
+    intro: 's1', first_days: 's1', common_trade: 's1', common_world: 's1',
     tech_create: 's2', mage_ars: 's2', mage_botania: 's2',
-    tech_ie: 's3', tech_sky: 's3', mage_irons: 's3', mage_occult: 's3', mage_malum: 's3', mage_hex: 's3', common_explore: 's3',
-    tech_mek: 's4', mage_blood: 's4',
+    tech_ie: 's3', tech_sky: 's3', tech_create_energy: 's3', mage_irons: 's3', mage_occult: 's3', mage_malum: 's3', mage_hex: 's3', mage_eidolon: 's3', common_explore: 's3', common_amulets: 's3',
+    tech_mek: 's4', tech_ae2: 's4', tech_pneumatic: 's4', mage_blood: 's4', mage_ars_elemental: 's4',
     tech_calling: 's5', mage_calling: 's5',
-    tech_arms: 's6', mage_dragons: 's6', guide_bestiary: 's6'
+    tech_arms: 's6', mage_dragons: 's6', mage_endgame: 's6', guide_bestiary: 's6'
   },
   unlocks: {
     2: 'средняя броня и оружие (незерит, сталь Immersive Engineering, Манастиль и Элементиум, Эфир и Сумеречный лес), пистолеты и старые винтовки TaCZ, базовые джетпаки, штурвал Eureka, книги и жезлы среднего уровня, Artifacts',
