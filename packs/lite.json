@@ -3412,10 +3412,10 @@
    "once": false
   },
   {
-   "path": "config/traveloptics-armors.toml",
-   "sha1": "72ae70cbbd0228c26ee1a07972640d7221b027e6",
-   "size": 1770,
-   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/config/traveloptics-armors.toml",
+   "path": "config/traveloptics/traveloptics-armors.toml",
+   "sha1": "362288aa6084d632b1ebc78ba6124850d843ef9d",
+   "size": 4136,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/config/traveloptics/traveloptics-armors.toml",
    "once": false
   },
   {
