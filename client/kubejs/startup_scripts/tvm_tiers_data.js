@@ -16,7 +16,7 @@ global.TVT = {
   },
   // глава FTB Quests (filename) -> эпоха (как в tools/quests.py STAGES)
   chapters: {
-    intro: 's1', first_days: 's1', common_trade: 's1', common_world: 's1',
+    intro: 's1', first_days: 's1', common_trade: 's1',
     tech_create: 's2', mage_ars: 's2', mage_botania: 's2',
     tech_ie: 's3', tech_sky: 's3', tech_create_energy: 's3', mage_irons: 's3', mage_occult: 's3', mage_malum: 's3', mage_hex: 's3', mage_eidolon: 's3', common_explore: 's3', common_amulets: 's3',
     tech_mek: 's4', tech_ae2: 's4', tech_pneumatic: 's4', mage_blood: 's4', mage_ars_elemental: 's4',

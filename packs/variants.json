@@ -12,7 +12,7 @@
    "ram_mb": 4096,
    "min_ram_mb": 3072,
    "mods": 147,
-   "size": 830943792,
+   "size": 874470355,
    "manifest": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/lite.json"
   },
   {
@@ -23,7 +23,7 @@
    "ram_mb": 6144,
    "min_ram_mb": 4096,
    "mods": 154,
-   "size": 836696270,
+   "size": 880222833,
    "manifest": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/standard.json"
   },
   {
@@ -34,7 +34,7 @@
    "ram_mb": 8192,
    "min_ram_mb": 6144,
    "mods": 155,
-   "size": 840115287,
+   "size": 883641850,
    "manifest": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/ultra.json"
   }
  ]
