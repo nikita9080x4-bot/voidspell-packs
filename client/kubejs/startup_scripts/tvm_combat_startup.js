@@ -28,3 +28,30 @@ ForgeEvents.onEvent('com.tacz.guns.api.event.common.EntityHurtByGunEvent$Pre', e
   if (global.tvtCheckCaster && !global.tvtCheckCaster(a)) { e.setCanceled(true); return }
   try { if (a.getTags().contains('tvm_sub_artillerist')) e.setBaseAmount(e.getBaseAmount() * 1.15) } catch (err) {}
 })
+
+// Баланс PvP (29.12.2026): сеты Hazen 'n Stuff дают +120–150% силы заклинаний без конфига.
+// В PvP (игрок -> игрок) магический урон снижается на 6% за каждый элемент брони hazennstuff (до −24% за полный сет).
+ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingHurtEvent', e => {
+  try {
+    let target = e.getEntity()
+    if (target == null || !target.isPlayer() || target.isFake() || target.level.isClientSide()) return
+    let src = e.getSource()
+    if (src == null) return
+    let att = src.getEntity()
+    if (att == null || !att.isPlayer() || att.isFake() || att == target) return
+    let msg = String(src.getMsgId() || '').toLowerCase()
+    if (msg == 'player' || msg == 'mob' || msg == 'arrow' || msg == 'trident' || msg == 'fall' || msg.indexOf('bullet') >= 0) return
+    let count = 0
+    let armor = att.getArmorSlots()
+    for (let st of armor) {
+      if (st != null && !st.isEmpty()) {
+        let id = String(st.getItem().arch$registryName ? st.getItem().arch$registryName() : st.id)
+        if (id.indexOf('hazennstuff:') == 0) count++
+      }
+    }
+    if (count > 0) {
+      let mult = Math.max(0.76, 1.0 - 0.06 * count)
+      e.setAmount(e.getAmount() * mult)
+    }
+  } catch (err) {}
+})

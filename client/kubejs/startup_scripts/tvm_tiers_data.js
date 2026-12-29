@@ -39,6 +39,8 @@ global.TVT_RULES = [
   [4, /^bosses_of_mass_destruction:earthdive_spear$/],
   [4, /^cataclysm:(cursium_(helmet|chestplate|leggings|boots)|ignitium_(helmet|chestplate|leggings|boots|elytra_chestplate)|monstrous_helm|infernal_forge|void_forge|the_incinerator|the_annihilator|the_immolator|void_assault_shoulder_weapon|wither_assault_shoulder_weapon|laser_gatling|soul_render|meat_shredder|gauntlet_of_(bulwark|guard|maelstrom)|astrape|ceraunus|tidal_claws|cursed_bow|bulwark_of_the_flame|azure_sea_shield)$/],
   [4, /^ars_nouveau:creative_spell_book$/],
+  [4, /^traveloptics:(abyssal_hide_armor_(hat|robe|leggings|boots)|tectonic_crest_armor_(helmet|chestplate|leggings|boots)|cursed_wraithguard_(crown|chestplate|spectral_wrapping|boots)|forlorn_harbinger_(hood|robe|leggings|boots)|riptide_sovereign_(hat|fincloak|leggings|boots)|mechanized_exoskeleton_(helmet|chestplate|leggings|boots)|codex_of_the_crushing_depths|archive_of_abyssal_secrets|chronicles_of_the_firelord|the_accused_codex|tome_of_abyssal_flora|staff_of_the_storm_empress|wand_of_final_light|titanlord_scepter(_retro|_tectonic)?|(abyssal_tidecaller|cursed_wraithblade|gauntlet_of_extinction|mechanized_wraithblade|trident_of_the_eternal_maelstrom|voidstrike_reaper)(_level_(one|two|three))?)$/],
+  [4, /^hazennstuff:(pyrium_(helmet|chestplate|leggings|boots)|pyrium_battlemage_(helmet|chestplate|leggings|boots)|legionnaire_(ruler|commander)_(helmet|chestplate|leggings|boots)|atlas_(helmet|chestplate|leggings|boots)|fireblossom_battlemage_(helmet|crown|chestplate|leggings|boots)|true_nights_edge|divine_greatsword|divine_scepter|enderconic_scepter|fireblossom_rapier|legionnaire_warlock_axe|war_flaming_lance|grimoire_staff|white_lily_staff)$/],
   // ---------- Тир III: мастерство ----------
   [3, /^mekanism:(jetpack|jetpack_armored|free_runners|free_runners_armored|electric_bow|hdpe_elytra)$/],
   [3, /^ad_astra:(tier_[12]_rocket|space_(helmet|suit|pants|boots)|netherite_space_(helmet|suit|pants|boots)|jet_suit(_helmet|_pants|_boots)?)$/],
@@ -60,6 +62,8 @@ global.TVT_RULES = [
   [3, /^create_jetpack:netherite_jetpack$/],
   [3, /^eidolon:bonelord_(helm|chestplate|greaves)$/],
   [3, /^malum:(malignant_stronghold_(helmet|chestplate|leggings|boots)|tyrving|staff_of_the_auric_flame|weight_of_worlds)$/],
+  [3, /^traveloptics:(primordial_crest_armor_(helmet|chestplate|leggings|boots)|deepling_mage_armor_(helmet|robe|leggings|boots)|kyrexi_claws)$/],
+  [3, /^hazennstuff:((blazeborne|cryogenic_ruler|thunder_prowler|creaking_sorcerer|ender_dragon|flesh_mass|seraph|alchemist_supreme|infestation|mithril_battlemage)_(helmet|chestplate|leggings|boots)|ancient_warriors_axe|blade_of_grass|frostburn_dagger|nights_edge|obsidian_claymore|thorn_chakram)$/],
   [3, /^kubejs:harmony_charm$/],
   // ---------- Тир II: освоение ----------
   [2, /^minecraft:(netherite_(helmet|chestplate|leggings|boots|sword|axe|pickaxe|shovel|hoe)|elytra)$/],

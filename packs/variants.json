@@ -11,7 +11,7 @@
    "notes": "Без большой карты мира, дальность 6, быстрая графика, без теней и облаков. Атмосферный звук включён.",
    "ram_mb": 4096,
    "min_ram_mb": 3072,
-   "mods": 144,
+   "mods": 147,
    "size": 830943792,
    "manifest": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/lite.json"
   },
@@ -22,7 +22,7 @@
    "notes": "Полная сборка, сбалансированные настройки, дальность 10, 3D-слои скинов.",
    "ram_mb": 6144,
    "min_ram_mb": 4096,
-   "mods": 151,
+   "mods": 154,
    "size": 836696270,
    "manifest": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/standard.json"
   },
@@ -33,7 +33,7 @@
    "notes": "Шейдеры Complementary Reimagined (Oculus), дальность 16, максимум эффектов.",
    "ram_mb": 8192,
    "min_ram_mb": 6144,
-   "mods": 152,
+   "mods": 155,
    "size": 840115287,
    "manifest": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/packs/ultra.json"
   }
