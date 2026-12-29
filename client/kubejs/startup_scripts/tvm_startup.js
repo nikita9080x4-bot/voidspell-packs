@@ -280,4 +280,12 @@ StartupEvents.registry('item', e => {
 // Печать Тихого Мага — уникальный артефакт (без крафта, только /give)
 StartupEvents.registry('item', e => {
   e.create('archmage_silent_seal').displayName('Печать Тихого Мага').rarity('epic').maxStackSize(1).fireResistant(true)
+  e.create('dark_dash_amulet').displayName('Амулет Тёмного Рывка').rarity('rare').maxStackSize(1)
+  e.create('rewind_amulet').displayName('Амулет Отката').rarity('rare').maxStackSize(1)
+  e.create('silence_amulet').displayName('Амулет Тишины').rarity('rare').maxStackSize(1)
+  e.create('miner_amulet').displayName('Амулет Рудокопа').rarity('rare').maxStackSize(1)
+  e.create('heat_amulet').displayName('Амулет Жара').rarity('rare').maxStackSize(1)
+  e.create('armor_regen_amulet').displayName('Амулет Регенерации Брони').rarity('rare').maxStackSize(1)
+  e.create('second_breath_amulet').displayName('Амулет Второго Дыхания').rarity('rare').maxStackSize(1)
+  e.create('overload_amulet').displayName('Амулет Перегрузки').rarity('rare').maxStackSize(1)
 })

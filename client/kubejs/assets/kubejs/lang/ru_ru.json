@@ -104,5 +104,15 @@
   "item.kubejs.ritual_ether_night": "Печать эфирной ночи",
   "item.kubejs.ritual_harvest_blessing": "Печать благословения урожая",
   "item.kubejs.ritual_mist_veil": "Печать туманной завесы",
-  "item.kubejs.archmage_silent_seal": "Печать Тихого Мага"
+  "item.kubejs.archmage_silent_seal": "Печать Тихого Мага",
+  "key.tvm.dark_dash": "Тёмный рывок",
+  "item.kubejs.dark_dash_amulet": "Амулет Тёмного Рывка",
+  "key.tvm.amulet_ability": "Способность амулета",
+  "item.kubejs.rewind_amulet": "Амулет Отката",
+  "item.kubejs.silence_amulet": "Амулет Тишины",
+  "item.kubejs.miner_amulet": "Амулет Рудокопа",
+  "item.kubejs.heat_amulet": "Амулет Жара",
+  "item.kubejs.armor_regen_amulet": "Амулет Регенерации Брони",
+  "item.kubejs.second_breath_amulet": "Амулет Второго Дыхания",
+  "item.kubejs.overload_amulet": "Амулет Перегрузки"
 }

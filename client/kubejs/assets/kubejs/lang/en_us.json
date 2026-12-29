@@ -104,5 +104,15 @@
   "item.kubejs.ritual_ether_night": "Ether Night Ritual Seal",
   "item.kubejs.ritual_harvest_blessing": "Harvest Blessing Seal",
   "item.kubejs.ritual_mist_veil": "Mist Veil Ritual Seal",
-  "item.kubejs.archmage_silent_seal": "Seal of the Silent Mage"
+  "item.kubejs.archmage_silent_seal": "Seal of the Silent Mage",
+  "key.tvm.dark_dash": "Dark Dash",
+  "item.kubejs.dark_dash_amulet": "Amulet of the Dark Dash",
+  "key.tvm.amulet_ability": "Amulet Ability",
+  "item.kubejs.rewind_amulet": "Amulet of Rewind",
+  "item.kubejs.silence_amulet": "Amulet of Silence",
+  "item.kubejs.miner_amulet": "Miner's Amulet",
+  "item.kubejs.heat_amulet": "Amulet of Heat",
+  "item.kubejs.armor_regen_amulet": "Amulet of Armor Regeneration",
+  "item.kubejs.second_breath_amulet": "Amulet of Second Breath",
+  "item.kubejs.overload_amulet": "Amulet of Overload"
 }

@@ -433,7 +433,59 @@ ItemEvents.tooltip(e => {
     Text.blue('−30% урона от огня, яда и иссушения'),
     Text.blue('Тихий реген вне боя: 0.5 сердца / 3 сек'),
     Text.green('+10% скорости, +2 удачи, +1.5 блока дальности'),
-    Text.gold('Не выпадает при смерти')
+    Text.gold('Не выпадает при смерти'),
+    Text.darkGray('Тёмный рывок [F7]: рывок вперёд на 6 блоков'),
+    Text.darkGray('Во время рывка вы неуязвимы и проходите сквозь существ')
   ])
 })
 
+
+// Амулет Тёмного Рывка
+ItemEvents.tooltip(e => {
+  e.add('kubejs:dark_dash_amulet', [
+    Text.gray('Слот: Талисман (Curios)'),
+    Text.darkPurple('Тёмный рывок [F7]: рывок вперёд на 6 блоков'),
+    Text.darkPurple('Во время рывка вы неуязвимы и проходите сквозь существ'),
+    Text.gray('Перезарядка: 2 сек')
+  ])
+})
+
+// Самописные амулеты
+ItemEvents.tooltip(e => {
+  const slot = Text.gray('Слоты: Талисман, Ожерелье или Пояс (Curios)')
+  e.add('kubejs:rewind_amulet', [
+    slot,
+    Text.aqua('Откат [F8]: возвращает туда, где вы были 2 сек назад'),
+    Text.gray('Перезарядка: 20 сек')
+  ])
+  e.add('kubejs:silence_amulet', [
+    slot,
+    Text.aqua('Бесшумные шаги: вас не слышно и не чувствуют вибрации'),
+    Text.aqua('Мобы замечают вас с вдвое меньшего расстояния')
+  ])
+  e.add('kubejs:miner_amulet', [
+    slot,
+    Text.gold('Эхо [F8]: на 6 сек отмечает руды и андезит в радиусе 8 блоков'),
+    Text.gold('Все отметки выглядят одинаково'),
+    Text.gray('Перезарядка: 30 сек')
+  ])
+  e.add('kubejs:heat_amulet', [
+    slot,
+    Text.red('Защищает от огня и лавы, пока есть заряд (30 сек защиты)'),
+    Text.gray('Заряд восстанавливается вне огня за 90 сек')
+  ])
+  e.add('kubejs:armor_regen_amulet', [
+    slot,
+    Text.green('Вне боя медленно чинит надетую броню')
+  ])
+  e.add('kubejs:second_breath_amulet', [
+    slot,
+    Text.lightPurple('Спасает от смертельного удара, оставляя 2 сердца'),
+    Text.gray('Перезарядка: 10 мин')
+  ])
+  e.add('kubejs:overload_amulet', [
+    slot,
+    Text.blue('Перегрузка [F8]: 8 сек огнестрел стреляет и перезаряжается быстрее'),
+    Text.gray('Перезарядка: 45 сек после окончания')
+  ])
+})
