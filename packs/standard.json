@@ -2453,6 +2453,13 @@
    "once": false
   },
   {
+   "path": "kubejs/assets/tvm/font/gui.json",
+   "sha1": "710c393163bf5927e16a225aade005440701993d",
+   "size": 1298,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/font/gui.json",
+   "once": false
+  },
+  {
    "path": "kubejs/assets/tvm/sounds/intro/l01.ogg",
    "sha1": "27d00a93d3ea6f82ac7988b6725c17ef778182d9",
    "size": 211231,
@@ -2516,6 +2523,34 @@
    "once": false
   },
   {
+   "path": "kubejs/assets/tvm/textures/gui/calling_confirm_mage.png",
+   "sha1": "60ffa81054c25a6c9573528d83cf39478aadf1d9",
+   "size": 1395,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/calling_confirm_mage.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/calling_confirm_tech.png",
+   "sha1": "d6c89fd1e31126559a5b1e9e006c16b3820bcffa",
+   "size": 1385,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/calling_confirm_tech.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/calling_select_mage.png",
+   "sha1": "758451c3cc46f075c1a160273b67a745a59f8f54",
+   "size": 1305,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/calling_select_mage.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/calling_select_tech.png",
+   "sha1": "e6c5d51d4bea2865ae8c6566d9fea0f1e09c007a",
+   "size": 1300,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/calling_select_tech.png",
+   "once": false
+  },
+  {
    "path": "kubejs/assets/tvm/textures/gui/letopis_book.png",
    "sha1": "1be9db30f6f255863a484e535d094a76392bb95f",
    "size": 21776,
@@ -2527,6 +2562,27 @@
    "sha1": "99a3f7c5bd267f91db33996e587606ce0bb352f5",
    "size": 14204,
    "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/letopis_filler.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/path_confirm_mage.png",
+   "sha1": "7534254ea1ad05e6fbcd53197f98f0e520ba9661",
+   "size": 2121,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/path_confirm_mage.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/path_confirm_tech.png",
+   "sha1": "0ea6ba0467d24e0d7f1880b9764961a00630d3f4",
+   "size": 2028,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/path_confirm_tech.png",
+   "once": false
+  },
+  {
+   "path": "kubejs/assets/tvm/textures/gui/path_select.png",
+   "sha1": "0c1915d834b70a88d52302842d209ffd219b4281",
+   "size": 2976,
+   "url": "https://raw.githubusercontent.com/nikita9080x4-bot/voidspell-packs/main/client/kubejs/assets/tvm/textures/gui/path_select.png",
    "once": false
   },
   {

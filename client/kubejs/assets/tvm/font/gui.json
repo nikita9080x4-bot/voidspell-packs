@@ -1,0 +1,75 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": -8,
+        "": -1,
+        "": -176
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "tvm:gui/path_select.png",
+      "ascent": 13,
+      "height": 136,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "tvm:gui/path_confirm_tech.png",
+      "ascent": 13,
+      "height": 136,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "tvm:gui/path_confirm_mage.png",
+      "ascent": 13,
+      "height": 136,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "tvm:gui/calling_select_tech.png",
+      "ascent": 13,
+      "height": 136,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "tvm:gui/calling_select_mage.png",
+      "ascent": 13,
+      "height": 136,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "tvm:gui/calling_confirm_tech.png",
+      "ascent": 13,
+      "height": 136,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "tvm:gui/calling_confirm_mage.png",
+      "ascent": 13,
+      "height": 136,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}
